@@ -258,7 +258,7 @@ export class RollingBarrel {
     this.z = cfg.z;
     this.hp = cfg.hp;
     this.maxHp = cfg.hp;
-    this.rewardType = cfg.rewardType;
+    this.rewardType = cfg.rewardType; // 'weapon' | 'soldiers'
     this.rewardValue = cfg.rewardValue;
     this.speed = cfg.speed || 2.5;
     this.radius = 0.95;
@@ -268,6 +268,7 @@ export class RollingBarrel {
     this.group = new THREE.Group();
     this.group.position.set(this.x, 0, this.z);
 
+    // 滾動木桶本體（橫躺圓柱體，滾動更有真實假廣告味）
     this.roller = new THREE.Group();
     this.roller.position.y = 0.85;
 
@@ -289,10 +290,12 @@ export class RollingBarrel {
 
     this.group.add(this.roller);
 
+    // 桶子上方懸浮 3D 武器／小兵預覽模型
     this.preview = this.buildPreviewModel();
     this.preview.position.set(0, 2.05, 0);
     this.group.add(this.preview);
 
+    // 血量與獎勵名稱看板
     let rewardLabel = '';
     let rewardColor = '#facc15';
     if (this.rewardType === 'weapon') {
@@ -401,16 +404,19 @@ export class GiantBoss {
     const darkMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.4, metalness: 0.6 });
     const glowMat = new THREE.MeshBasicMaterial({ color: 0xfef08a });
 
+    // 軀幹
     const torso = new THREE.Mesh(new THREE.BoxGeometry(2.5, 2.3, 1.5), this.armorMat);
     torso.position.y = 2.4;
     torso.castShadow = true;
     this.group.add(torso);
 
+    // 胸口核心發光體
     const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.48, 0), glowMat);
     core.position.set(0, 2.5, 0.8);
     this.core = core;
     this.group.add(core);
 
+    // 頭部與惡魔雙角
     const head = new THREE.Mesh(new THREE.BoxGeometry(1.25, 1.15, 1.15), darkMat);
     head.position.y = 4.15;
     this.group.add(head);
@@ -431,6 +437,7 @@ export class GiantBoss {
     rightHorn.rotation.z = -0.45;
     this.group.add(leftHorn, rightHorn);
 
+    // 肩甲與巨臂
     this.leftArm = new THREE.Group();
     this.leftArm.position.set(-1.75, 3.2, 0);
     const armMeshL = new THREE.Mesh(new THREE.BoxGeometry(0.85, 2.1, 0.85), this.armorMat);
@@ -445,6 +452,7 @@ export class GiantBoss {
     this.rightArm.add(armMeshR);
     this.group.add(this.rightArm);
 
+    // 雙腿
     this.leftLeg = new THREE.Mesh(new THREE.BoxGeometry(0.9, 1.4, 1.0), darkMat);
     this.leftLeg.position.set(-0.68, 0.7, 0);
     this.rightLeg = new THREE.Mesh(new THREE.BoxGeometry(0.9, 1.4, 1.0), darkMat);
@@ -460,24 +468,34 @@ export class GiantBoss {
     return this.hp <= 0;
   }
 
-  update(dt, elapsed, playerZ) {
+  update(dt, elapsed, playerZ, playerX = 0) {
     if (this.dead) return;
 
-    if (playerZ < this.z + 48) {
+    if (playerZ < this.z + 50) {
       this.engaged = true;
     }
 
+    const clashing = playerZ <= this.z + 2.6;
+
     if (this.engaged) {
-      this.z += 2.6 * dt;
-      const stomp = Math.sin(elapsed * 7);
-      this.leftArm.rotation.x = stomp * 0.55;
-      this.rightArm.rotation.x = -stomp * 0.55;
+      // 尚未貼身時往前逼近；一旦與軍團短兵相接就死死擋在橋中央對撞，絕不讓玩家穿過去
+      if (!clashing) {
+        this.z += 2.8 * dt;
+      }
+      // 橫向主動攔截玩家軍團
+      const targetX = THREE.MathUtils.clamp(playerX * 0.75, -2.6, 2.6);
+      this.x = THREE.MathUtils.lerp(this.x, targetX, Math.min(1, dt * 4.5));
+
+      const stompSpeed = clashing ? 16 : 7;
+      const stomp = Math.sin(elapsed * stompSpeed);
+      this.leftArm.rotation.x = clashing ? -0.9 + stomp * 0.85 : stomp * 0.55;
+      this.rightArm.rotation.x = clashing ? -0.9 - stomp * 0.85 : -stomp * 0.55;
       this.leftLeg.position.y = 0.7 + Math.max(0, stomp) * 0.28;
       this.rightLeg.position.y = 0.7 + Math.max(0, -stomp) * 0.28;
       this.group.position.y = Math.abs(stomp) * 0.14;
     }
 
-    this.core.rotation.z = elapsed * 3;
+    this.core.rotation.z = elapsed * (clashing ? 8 : 3);
 
     if (this.flash > 0) {
       this.flash = Math.max(0, this.flash - dt * 10);
@@ -486,6 +504,7 @@ export class GiantBoss {
       this.armorMat.color.setHex(0x991b1b);
     }
 
+    this.group.position.x = this.x;
     this.group.position.z = this.z;
   }
 

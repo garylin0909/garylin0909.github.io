@@ -49,23 +49,28 @@ export const WEAPONS = {
   },
 };
 
+// 產生關卡配置：結合精心設計的前三關與無限動態關卡
 export function buildStageData(stageNum) {
   if (stageNum === 1) {
     return {
       stage: 1,
       initialSoldiers: 4,
       length: 290,
-      bossHp: 850,
+      bossHp: 1150,
       gates: [
+        // 第一組：經典假廣告抉擇 — 右側紅門射幾發就會翻正且更高！
         { z: -38, lane: 'left', op: 'add', value: 5, shootable: true, step: 1 },
         { z: -38, lane: 'right', op: 'add', value: -6, shootable: true, step: 2 },
 
+        // 第二組：固定倍數 vs 可射擊門
         { z: -102, lane: 'left', op: 'mul', value: 2, shootable: false, step: 0 },
         { z: -102, lane: 'right', op: 'add', value: -10, shootable: true, step: 2 },
 
+        // 第三組：高成長負數門 vs 保守正數門
         { z: -172, lane: 'left', op: 'add', value: -18, shootable: true, step: 3 },
         { z: -172, lane: 'right', op: 'add', value: 12, shootable: true, step: 1 },
 
+        // 終點前衝刺倍數門
         { z: -236, lane: 'left', op: 'div', value: 2, shootable: false, step: 0 },
         { z: -236, lane: 'right', op: 'mul', value: 2, shootable: false, step: 0 },
       ],
@@ -91,7 +96,7 @@ export function buildStageData(stageNum) {
       stage: 2,
       initialSoldiers: 5,
       length: 330,
-      bossHp: 2400,
+      bossHp: 2800,
       gates: [
         { z: -38, lane: 'left', op: 'add', value: -12, shootable: true, step: 2 },
         { z: -38, lane: 'right', op: 'add', value: 6, shootable: true, step: 1 },
@@ -124,6 +129,7 @@ export function buildStageData(stageNum) {
     };
   }
 
+  // 第 3 關起：千人軍團規模動態關卡（展示大量數字成長與 InstancedMesh 高效能）
   const scale = 1 + (stageNum - 2) * 0.55;
   const length = 350;
   const gates = [];

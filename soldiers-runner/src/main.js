@@ -49,6 +49,7 @@ class BridgeRunnerGame {
     this.shooterCursor = 0;
     this.cameraShake = 0;
     this.peakSoldiers = 4;
+    this.bossClashAccum = 0;
 
     // 輸入狀態
     this.keys = { left: false, right: false };
@@ -525,9 +526,9 @@ class BridgeRunnerGame {
         continue;
       }
 
-      // 4. 子彈命中終點 Boss
+      // 4. 子彈命中終點 Boss（加寬近身判定厚度避免貼臉開火穿隧）
       if (this.boss && !this.boss.dead) {
-        if (Math.abs(b.z - this.boss.z) < 1.5 && Math.abs(b.x - this.boss.x) < 1.85) {
+        if (b.z <= this.boss.z + 1.8 && b.z >= this.boss.z - 2.2 && Math.abs(b.x - this.boss.x) < 2.15) {
           hit = true;
           sfx.hitTarget();
           this.particles.burst(b.x, 1.5 + Math.random() * 1.6, this.boss.z + 0.8, 0xfacc15, 3, 5);
@@ -649,19 +650,47 @@ class BridgeRunnerGame {
       }
     }
 
-    // 4. Boss 近身碾壓軍團
+    // 4. Boss 終點死鬥對撞（雙方死死卡住互撞互扣血，直到一方歸零為止，絕不可繞過或穿過）
     if (this.boss && !this.boss.dead) {
-      if (Math.abs(pz - this.boss.z) < 2.2) {
-        // 停止前進，展開死鬥並每秒碾壓士兵
-        this.bossCrushTimer = (this.bossCrushTimer || 0) + 1;
-        if (this.bossCrushTimer % 8 === 0) {
-          const loss = Math.max(1, Math.ceil(this.crowd.logicalCount * 0.08));
-          this.cameraShake = 0.22;
-          this.particles.burst(px, 1.1, pz - 0.8, 0xef4444, 10, 7);
-          this.spawnFloatingText(px, 2.3, pz, `-${loss}`, 'neg');
+      const minClashZ = this.boss.z + 2.35;
+      if (this.crowd.z <= minClashZ + 0.15) {
+        // 強制鎖定前線位置並把軍團往 Boss 身上吸過去肉搏
+        this.crowd.z = minClashZ;
+        this.crowd.targetX = THREE.MathUtils.lerp(this.crowd.targetX, this.boss.x, 0.18);
+
+        this.bossClashAccum += this._lastDt || 0.016;
+        const clashInterval = 0.085;
+        while (this.bossClashAccum >= clashInterval && this.crowd.logicalCount > 0 && !this.boss.dead) {
+          this.bossClashAccum -= clashInterval;
+
+          // 每次對撞依當前兵力規模衝撞 Boss，且最多只消耗足以擊殺 Boss 剩餘血量的士兵數（不溢扣兵力）
+          const clashDamagePerSoldier = 14;
+          const neededToKill = Math.max(1, Math.ceil(this.boss.hp / clashDamagePerSoldier));
+          const waveSacrifice = Math.max(1, Math.ceil(this.crowd.logicalCount * 0.065));
+          const actualSacrifice = Math.min(this.crowd.logicalCount, waveSacrifice, neededToKill);
+          const totalClashDmg = actualSacrifice * clashDamagePerSoldier;
+
+          this.cameraShake = 0.28;
+          this.particles.burst(this.boss.x + (Math.random() - 0.5) * 1.6, 1.3, this.boss.z + 1.1, 0xef4444, 8, 7.5);
+          this.particles.burst(this.crowd.x + (Math.random() - 0.5) * 1.4, 1.0, this.crowd.z - 0.5, 0x38bdf8, 6, 6.5);
+          this.spawnFloatingText(this.crowd.x + (Math.random() - 0.5) * 0.8, 2.2, this.crowd.z, `-${actualSacrifice}`, 'neg');
           sfx.passBadGate();
-          this.setSoldierCount(this.crowd.logicalCount - loss);
+
+          const bossDied = this.boss.onHit(totalClashDmg);
+          if (bossDied) {
+            this.setSoldierCount(Math.max(1, this.crowd.logicalCount - actualSacrifice));
+            this.particles.burst(this.boss.x, 2.4, this.boss.z, 0xfacc15, 50, 13);
+            this.particles.burst(this.boss.x, 2.0, this.boss.z, 0xef4444, 40, 11);
+            this.cameraShake = 0.6;
+            this.boss.destroy();
+            this.onVictory();
+            break;
+          } else {
+            this.setSoldierCount(this.crowd.logicalCount - actualSacrifice);
+          }
         }
+      } else {
+        this.bossClashAccum = 0;
       }
     }
   }
@@ -733,6 +762,7 @@ class BridgeRunnerGame {
     requestAnimationFrame(this.animate);
 
     const dt = Math.min(0.05, this.clock.getDelta());
+    this._lastDt = dt;
     this.elapsed += dt;
 
     // FPS 計算
@@ -760,11 +790,13 @@ class BridgeRunnerGame {
         );
       }
 
-      // 前進速度（若已貼近存活 Boss 則停下腳步全力傾瀉火力）
-      const blockedByBoss =
-        this.boss && !this.boss.dead && Math.abs(this.crowd.z - this.boss.z) < 2.05;
-      if (!blockedByBoss) {
-        this.crowd.z -= RUN_SPEED * dt;
+      // 前進速度（存活 Boss 擋在前方時絕不可越過 Boss 防線）
+      this.crowd.z -= RUN_SPEED * dt;
+      if (this.boss && !this.boss.dead) {
+        const minClashZ = this.boss.z + 2.35;
+        if (this.crowd.z < minClashZ) {
+          this.crowd.z = minClashZ;
+        }
       }
 
       this.crowd.update(dt, this.elapsed, BRIDGE_HALF_WIDTH);
@@ -775,7 +807,11 @@ class BridgeRunnerGame {
       this.barrels.forEach((b) => b.update(dt, this.elapsed, this.crowd.z));
       this.zombieManager.update(dt, this.elapsed, this.crowd.z, this.crowd.x);
       if (this.boss && !this.boss.dead) {
-        this.boss.update(dt, this.elapsed, this.crowd.z);
+        this.boss.update(dt, this.elapsed, this.crowd.z, this.crowd.x);
+        // 雙重保險：Boss 往前推進時也推動對撞線，絕不穿過玩家軍團
+        if (this.crowd.z < this.boss.z + 2.35) {
+          this.crowd.z = this.boss.z + 2.35;
+        }
       }
 
       this.handleBulletCollisions();
