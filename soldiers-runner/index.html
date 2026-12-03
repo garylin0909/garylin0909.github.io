@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>絕地橋樑軍團 | Gary 的工具與作品</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- 3D 座標投影浮動標籤層 -->
+    <div id="world-ui-layer">
+      <div id="squad-badge" class="squad-badge hidden">
+        <span class="squad-icon">🪖</span>
+        <span id="squad-count-text">1</span>
+      </div>
+      <div id="boss-hud" class="boss-hud hidden">
+        <div class="boss-title">☠️ 終點巨型裝甲暴君</div>
+        <div class="boss-bar-bg">
+          <div id="boss-bar-fill" class="boss-bar-fill"></div>
+          <span id="boss-hp-text" class="boss-hp-text">1500 / 1500</span>
+        </div>
+      </div>
+      <div id="floating-texts"></div>
+    </div>
+
+    <!-- 頂部 HUD -->
+    <header id="top-hud">
+      <div class="hud-left">
+        <div class="hud-top-row">
+          <a class="home-pill" href="../" aria-label="返回首頁">← 首頁</a>
+          <div class="stage-pill">
+            <span id="stage-label">第 1 關</span>
+            <div class="progress-track">
+              <div id="stage-progress-fill" class="progress-fill"></div>
+            </div>
+            <span class="boss-skull">💀</span>
+          </div>
+        </div>
+        <div id="weapon-pill" class="weapon-pill">
+          <span id="weapon-icon">🔫</span>
+          <span id="weapon-name">制式步槍</span>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <button id="stress-btn" class="stress-btn" title="一鍵增加 500 名邏輯士兵，實測千人大軍下 60 FPS 穩定度">⚡ +500兵實測</button>
+        <div id="perf-pill" class="perf-pill" title="邏輯兵力與實際 3D 渲染實例脫鉤，確保千人軍團依然 60 FPS">
+          <div><strong id="fps-text">60</strong> FPS</div>
+          <div class="perf-sub">渲染模型: <span id="render-count-text">1</span> / 220</div>
+        </div>
+        <button id="sound-btn" class="icon-btn" aria-label="切換音效">🔊</button>
+      </div>
+    </header>
+
+    <!-- 底部操作提示 -->
+    <div id="control-hint" class="control-hint">
+      <span>⬅️ 按住滑鼠 / 手指左右拖曳（或 A / D 鍵）控制軍團移動 ➡️</span>
+    </div>
+
+    <!-- 武器升級橫幅 -->
+    <div id="banner-toast" class="banner-toast hidden">🔥 獲得散彈槍！</div>
+
+    <!-- 開始／過關／失敗面板 -->
+    <div id="overlay-screen" class="overlay-screen">
+      <div class="modal-card">
+        <div id="modal-badge" class="modal-badge">經典廣告玩法還原</div>
+        <h1 id="modal-title">絕地橋樑軍團</h1>
+        <p id="modal-desc">
+          邊跑邊開火！用子彈把<strong>紅色負數門射成藍色正數門</strong>，<br />
+          擊碎滾動木桶搶奪強大武器，率領千人軍團轟碎終點 Boss！
+        </p>
+        <div id="modal-stats" class="modal-stats hidden"></div>
+        <div class="feature-tips" id="modal-tips">
+          <div class="tip-item">🎯 <span>射擊數字門可即時增加門上人數</span></div>
+          <div class="tip-item">🛢️ <span>打破木桶獲得格林機槍、散彈槍、電漿砲</span></div>
+          <div class="tip-item">⚡ <span>InstancedMesh 批次渲染，千人彈幕穩跑 60 FPS</span></div>
+        </div>
+        <button id="start-btn" class="primary-btn">開始出擊 ▶</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
