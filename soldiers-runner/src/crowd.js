@@ -1,9 +1,39 @@
 import * as THREE from 'three';
 
 export const MAX_RENDER_SOLDIERS = 220;
-export const MAX_RENDER_ZOMBIES = 180;
+export const MAX_RENDER_ZOMBIES = 220;
 
 const GOLDEN_ANGLE = 2.399963229728653;
+
+export const ZOMBIE_ARCHETYPES = {
+  normal: {
+    scale: 1.0,
+    color: 0xdc2626,
+    speedMult: 1.0,
+    hpMult: 1.0,
+    coins: 1,
+    hitRadius: 0.55,
+    clashDamage: 1,
+  },
+  runner: {
+    scale: 0.85,
+    color: 0xf97316,
+    speedMult: 1.65,
+    hpMult: 0.65,
+    coins: 2,
+    hitRadius: 0.50,
+    clashDamage: 1,
+  },
+  brute: {
+    scale: 1.65,
+    color: 0x7e22ce,
+    speedMult: 0.68,
+    hpMult: 4.5,
+    coins: 6,
+    hitRadius: 0.90,
+    clashDamage: 3,
+  },
+};
 
 // 使用 InstancedMesh 僅耗費 6 個 Draw Call 即可渲染 220 名具備擺腿跑步動畫的 3D 小兵
 export class SoldierCrowd {
@@ -14,6 +44,10 @@ export class SoldierCrowd {
     this.z = 0;
     this.targetX = 0;
     this.recoil = 0;
+    this.shieldActive = false;
+    this.frenzyActive = false;
+    this.eliteRank = 0;
+    this.isElite = false;
 
     // 預先計算黃金螺旋隊形偏移，讓軍團自然聚攏成圓陣
     this.offsets = [];
@@ -31,26 +65,69 @@ export class SoldierCrowd {
       }
     }
 
+    this.boundsByCount = [{ minOz: 0, maxOz: 0, maxNegOx: 0, maxPosOx: 0, maxAbsOx: 0 }];
+    let minOz = 0;
+    let maxOz = 0;
+    let maxNegOx = 0;
+    let maxPosOx = 0;
+    let maxAbsOx = 0;
+    for (let i = 0; i < MAX_RENDER_SOLDIERS; i++) {
+      const off = this.offsets[i];
+      if (off.oz < minOz) minOz = off.oz;
+      if (off.oz > maxOz) maxOz = off.oz;
+      if (off.ox < maxNegOx) maxNegOx = off.ox;
+      if (off.ox > maxPosOx) maxPosOx = off.ox;
+      if (Math.abs(off.ox) > maxAbsOx) maxAbsOx = Math.abs(off.ox);
+      this.boundsByCount.push({ minOz, maxOz, maxNegOx, maxPosOx, maxAbsOx });
+    }
+    this.bridgeHalfWidth = 4.55;
+
     // 共用材質
-    const helmetMat = new THREE.MeshStandardMaterial({ color: 0x1d4ed8, roughness: 0.35, metalness: 0.15 });
+    this.helmetMat = new THREE.MeshStandardMaterial({ color: 0x1d4ed8, roughness: 0.35, metalness: 0.15 });
     const skinMat = new THREE.MeshStandardMaterial({ color: 0xfed7aa, roughness: 0.65 });
     const bodyMat = new THREE.MeshStandardMaterial({ color: 0x2563eb, roughness: 0.45 });
     const legMat = new THREE.MeshStandardMaterial({ color: 0x1e3a8a, roughness: 0.6 });
     this.gunMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.3, metalness: 0.6 });
 
-    // 低多邊形平滑幾何體組件（遠景視覺完全一致，頂點數降低 65%）
+    // 低多邊形平滑幾何體組件
     const helmetGeo = new THREE.SphereGeometry(0.23, 8, 6, 0, Math.PI * 2, 0, Math.PI * 0.62);
     const headGeo = new THREE.SphereGeometry(0.18, 7, 6);
     const bodyGeo = new THREE.CapsuleGeometry(0.17, 0.26, 3, 6);
     const legGeo = new THREE.CapsuleGeometry(0.07, 0.2, 2, 5);
     const gunGeo = new THREE.BoxGeometry(0.11, 0.12, 0.48);
 
-    this.helmetMesh = this.makeInstanced(helmetGeo, helmetMat, MAX_RENDER_SOLDIERS, false);
+    this.helmetMesh = this.makeInstanced(helmetGeo, this.helmetMat, MAX_RENDER_SOLDIERS, false);
     this.headMesh = this.makeInstanced(headGeo, skinMat, MAX_RENDER_SOLDIERS, false);
     this.bodyMesh = this.makeInstanced(bodyGeo, bodyMat, MAX_RENDER_SOLDIERS, true);
     this.leftLegMesh = this.makeInstanced(legGeo, legMat, MAX_RENDER_SOLDIERS, false);
     this.rightLegMesh = this.makeInstanced(legGeo, legMat, MAX_RENDER_SOLDIERS, false);
     this.gunMesh = this.makeInstanced(gunGeo, this.gunMat, MAX_RENDER_SOLDIERS, false);
+
+    // 護盾穹頂與菁英軍團光環
+    const shieldGeo = new THREE.SphereGeometry(1, 18, 12, 0, Math.PI * 2, 0, Math.PI * 0.65);
+    this.shieldMat = new THREE.MeshBasicMaterial({
+      color: 0x38bdf8,
+      transparent: true,
+      opacity: 0.24,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    });
+    this.shieldMesh = new THREE.Mesh(shieldGeo, this.shieldMat);
+    this.shieldMesh.visible = false;
+    this.scene.add(this.shieldMesh);
+
+    const auraGeo = new THREE.RingGeometry(0.76, 1.0, 28);
+    auraGeo.rotateX(-Math.PI / 2);
+    this.auraMat = new THREE.MeshBasicMaterial({
+      color: 0x38bdf8,
+      transparent: true,
+      opacity: 0.55,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    });
+    this.auraMesh = new THREE.Mesh(auraGeo, this.auraMat);
+    this.auraMesh.visible = false;
+    this.scene.add(this.auraMesh);
 
     this.dummy = new THREE.Object3D();
     this.currentScale = new Array(MAX_RENDER_SOLDIERS).fill(0);
@@ -66,6 +143,53 @@ export class SoldierCrowd {
     return mesh;
   }
 
+  reset(initialCount = 4) {
+    this.logicalCount = initialCount;
+    this.x = 0;
+    this.z = 0;
+    this.targetX = 0;
+    this.recoil = 0;
+    this.setBuffVisuals({ shieldActive: false, frenzyActive: false });
+    this.updateEliteState();
+    const vis = this.getVisibleCount();
+    for (let i = 0; i < MAX_RENDER_SOLDIERS; i++) {
+      this.currentScale[i] = i < vis ? 1 : 0;
+    }
+  }
+
+  setBuffVisuals({ shieldActive = false, frenzyActive = false } = {}) {
+    this.shieldActive = Boolean(shieldActive);
+    this.frenzyActive = Boolean(frenzyActive);
+    this.shieldMesh.visible = this.shieldActive;
+    if (this.frenzyActive) {
+      this.gunMat.emissive.setHex(0xf43f5e);
+      this.gunMat.emissiveIntensity = 0.72;
+    } else {
+      this.gunMat.emissive.setHex(0x000000);
+      this.gunMat.emissiveIntensity = 0;
+    }
+  }
+
+  updateEliteState(elapsed = 0) {
+    this.eliteRank = this.logicalCount >= 120 ? 2 : this.logicalCount >= 40 ? 1 : 0;
+    this.isElite = this.eliteRank > 0;
+    this.auraMesh.visible = this.isElite;
+    if (this.isElite) {
+      const radius = this.getFormationRadius() + 0.45;
+      this.auraMesh.position.set(this.x, 0.05, this.z);
+      this.auraMesh.scale.set(radius, 1, radius);
+      this.auraMesh.rotation.y = elapsed * 1.4;
+      this.auraMat.color.setHex(this.eliteRank === 2 ? 0xfacc15 : 0x38bdf8);
+    }
+    if (this.eliteRank === 2) {
+      this.helmetMat.emissive.setHex(0xb45309);
+      this.helmetMat.emissiveIntensity = 0.45;
+    } else {
+      this.helmetMat.emissive.setHex(0x000000);
+      this.helmetMat.emissiveIntensity = 0;
+    }
+  }
+
   getVisibleCount() {
     return Math.min(MAX_RENDER_SOLDIERS, Math.max(0, Math.round(this.logicalCount)));
   }
@@ -74,6 +198,44 @@ export class SoldierCrowd {
     const vis = this.getVisibleCount();
     if (vis <= 1) return 0.35;
     return Math.min(2.7, 0.34 * Math.sqrt(vis) + 0.25);
+  }
+
+  getFrontMinOz() {
+    return this.boundsByCount[this.getVisibleCount()].minOz;
+  }
+
+  getFrontZ() {
+    return this.z + this.getFrontMinOz();
+  }
+
+  clampFrontZ(minFrontZ) {
+    const minCenterZ = minFrontZ - this.getFrontMinOz();
+    if (this.z < minCenterZ) {
+      this.z = minCenterZ;
+    }
+  }
+
+  getWidthExtent() {
+    const vis = this.getVisibleCount();
+    if (vis <= 1) return 0.35;
+    return Math.min(this.bridgeHalfWidth, this.boundsByCount[vis].maxAbsOx + 0.22);
+  }
+
+  getSoldierWorldXZ(idx, bridgeHalfWidth = this.bridgeHalfWidth) {
+    const vis = this.getVisibleCount();
+    const bounds = this.boundsByCount[Math.max(1, vis, idx + 1)];
+    const off = this.offsets[idx];
+    const safeHalf = Math.max(0.5, bridgeHalfWidth - 0.15);
+    const availLeft = Math.max(0.2, safeHalf + this.x);
+    const availRight = Math.max(0.2, safeHalf - this.x);
+    let ox = off.ox;
+    if (ox < 0 && bounds.maxNegOx < -availLeft) {
+      ox *= availLeft / (-bounds.maxNegOx);
+    } else if (ox > 0 && bounds.maxPosOx > availRight) {
+      ox *= availRight / bounds.maxPosOx;
+    }
+    const px = THREE.MathUtils.clamp(this.x + ox, -bridgeHalfWidth, bridgeHalfWidth);
+    return { x: px, z: this.z + off.oz };
   }
 
   setWeaponTint(weaponId) {
@@ -87,33 +249,40 @@ export class SoldierCrowd {
     this.recoil = 0.13;
   }
 
-  // 取得前排發射點清單（限制同時產生的實體子彈數，傷害自動按總兵力放大）
+  // 取得前排發射點清單
   getMuzzlePoints(maxShooters = 18) {
     const vis = this.getVisibleCount();
     if (vis <= 0) return [];
     const count = Math.min(vis, maxShooters);
     const points = [];
     const step = vis / count;
-    const bridgeHalf = 4.65;
 
     for (let i = 0; i < count; i++) {
       const idx = Math.floor(i * step);
-      const off = this.offsets[idx];
-      const sx = THREE.MathUtils.clamp(this.x + off.ox, -bridgeHalf, bridgeHalf);
-      const sz = this.z + off.oz - 0.36;
-      points.push({ x: sx, y: 0.68, z: sz });
+      const pos = this.getSoldierWorldXZ(idx, this.bridgeHalfWidth);
+      points.push({ x: pos.x, y: 0.68, z: pos.z - 0.36 });
     }
     return points;
   }
 
-  update(dt, elapsed, bridgeHalfWidth = 4.65) {
+  update(dt, elapsed, bridgeHalfWidth = 4.55) {
+    this.bridgeHalfWidth = bridgeHalfWidth;
     const vis = this.getVisibleCount();
     this.recoil = Math.max(0, this.recoil - dt * 1.4);
 
     // 平滑追蹤玩家目標 X，並依隊伍半徑限制不超出橋面護欄
-    const maxCenterOffset = Math.max(1.8, bridgeHalfWidth - Math.min(1.6, this.getFormationRadius() * 0.55));
+    const maxCenterOffset = Math.max(2.85, bridgeHalfWidth - Math.min(1.7, this.getWidthExtent() * 0.55));
     const clampedTarget = THREE.MathUtils.clamp(this.targetX, -maxCenterOffset, maxCenterOffset);
     this.x = THREE.MathUtils.lerp(this.x, clampedTarget, Math.min(1, dt * 16));
+
+    this.updateEliteState(elapsed);
+
+    if (this.shieldActive) {
+      const sRad = (this.getFormationRadius() + 0.55) * (1 + Math.sin(elapsed * 6) * 0.03);
+      this.shieldMesh.position.set(this.x, 0.2, this.z);
+      this.shieldMesh.scale.set(sRad, sRad * 0.88, sRad);
+      this.shieldMesh.rotation.y = elapsed * 0.9;
+    }
 
     const dummy = this.dummy;
 
@@ -138,10 +307,7 @@ export class SoldierCrowd {
       }
 
       const off = this.offsets[i];
-      // 靠近橋邊時自動微幅內縮側翼士兵，避免懸空在海面上
-      const rawX = this.x + off.ox;
-      const px = THREE.MathUtils.clamp(rawX, -bridgeHalfWidth, bridgeHalfWidth);
-      const pz = this.z + off.oz;
+      const { x: px, z: pz } = this.getSoldierWorldXZ(i, bridgeHalfWidth);
 
       const runCycle = elapsed * 15 + off.phase;
       const bob = Math.abs(Math.sin(runCycle)) * 0.11;
@@ -200,7 +366,7 @@ export class SoldierCrowd {
   }
 }
 
-// 敵方殭屍紅軍批次渲染器
+// 敵方殭屍軍團批次渲染器（支援普通、疾行、重裝巨型變異體）
 export class ZombieHordeManager {
   constructor(scene) {
     this.scene = scene;
@@ -222,6 +388,7 @@ export class ZombieHordeManager {
     this.dummy = new THREE.Object3D();
     this.baseColor = new THREE.Color(0xdc2626);
     this.flashColor = new THREE.Color(0xffffff);
+    this.tempColor = new THREE.Color();
   }
 
   makeInstanced(geo, mat, max, castShadow = false) {
@@ -239,25 +406,79 @@ export class ZombieHordeManager {
   }
 
   spawnWave(wave) {
-    for (let i = 0; i < wave.count; i++) {
+    const baseZ = wave.z ?? wave.spawnZ ?? -80;
+    const centerX = wave.centerX ?? 0;
+    const spreadX = wave.spreadX ?? 4.0;
+    const count = wave.count || 0;
+    const eliteMix = wave.eliteMix || {};
+    const bruteCount = Math.round(count * (eliteMix.bruteRatio || 0));
+    const runnerCount = Math.round(count * (eliteMix.runnerRatio || 0));
+    const activeRange = wave.triggerZ ? Math.max(40, Math.abs(baseZ - wave.triggerZ) + 6) : 58;
+
+    for (let i = 0; i < count; i++) {
       if (this.zombies.length >= MAX_RENDER_ZOMBIES) break;
+      const type = i < bruteCount ? 'brute' : i < bruteCount + runnerCount ? 'runner' : 'normal';
+      const arch = ZOMBIE_ARCHETYPES[type];
       const r = 0.42 * Math.sqrt(i);
       const theta = i * GOLDEN_ANGLE;
       const x = THREE.MathUtils.clamp(
-        wave.centerX + Math.cos(theta) * Math.min(wave.spreadX, r * 1.35),
+        centerX + Math.cos(theta) * Math.min(spreadX, r * 1.35),
         -4.3,
         4.3
       );
-      const z = wave.z - Math.abs(Math.sin(theta)) * r * 1.5 - (i % 5) * 0.45;
+      const z = baseZ - Math.abs(Math.sin(theta)) * r * 1.5 - (i % 5) * 0.45;
+      const hp = Math.max(1, Math.round((wave.hp || 5) * arch.hpMult));
+      const baseSpeed = (wave.speed || (3.2 + Math.random() * 0.9)) * arch.speedMult;
+
       this.zombies.push({
         x,
         z,
-        hp: wave.hp,
-        maxHp: wave.hp,
-        speed: 3.2 + Math.random() * 0.9,
+        hp,
+        maxHp: hp,
+        speed: baseSpeed,
         phase: Math.random() * Math.PI * 2,
         flash: 0,
-        activeZ: wave.z + 52,
+        activeRange,
+        type,
+        archetype: type,
+        scale: arch.scale,
+        colorHex: arch.color,
+        coins: arch.coins,
+        hitRadius: arch.hitRadius,
+        clashDamage: arch.clashDamage,
+      });
+    }
+  }
+
+  spawnMinions(centerX, centerZ, count = 4, hp = 8, eliteMix = { runnerRatio: 0.4, bruteRatio: 0 }) {
+    const bruteCount = Math.round(count * (eliteMix.bruteRatio || 0));
+    const runnerCount = Math.round(count * (eliteMix.runnerRatio || 0));
+
+    for (let i = 0; i < count; i++) {
+      if (this.zombies.length >= MAX_RENDER_ZOMBIES) break;
+      const type = i < bruteCount ? 'brute' : i < bruteCount + runnerCount ? 'runner' : 'normal';
+      const arch = ZOMBIE_ARCHETYPES[type];
+      const spread = (i - (count - 1) / 2) * 1.05;
+      const x = THREE.MathUtils.clamp(centerX + spread + (Math.random() - 0.5) * 0.5, -4.2, 4.2);
+      const z = centerZ + (Math.random() - 0.5) * 1.2;
+      const finalHp = Math.max(1, Math.round(hp * arch.hpMult));
+
+      this.zombies.push({
+        x,
+        z,
+        hp: finalHp,
+        maxHp: finalHp,
+        speed: (3.6 + Math.random() * 0.7) * arch.speedMult,
+        phase: Math.random() * Math.PI * 2,
+        flash: 0,
+        activeRange: 999,
+        type,
+        archetype: type,
+        scale: arch.scale,
+        colorHex: arch.color,
+        coins: arch.coins,
+        hitRadius: arch.hitRadius,
+        clashDamage: arch.clashDamage,
       });
     }
   }
@@ -267,7 +488,8 @@ export class ZombieHordeManager {
       const zmb = this.zombies[i];
       zmb.flash = Math.max(0, zmb.flash - dt * 7);
 
-      if (playerZ < zmb.z + 58) {
+      const range = zmb.activeRange || 58;
+      if (playerZ < zmb.z + range) {
         zmb.z += zmb.speed * dt;
         const dx = playerX - zmb.x;
         zmb.x += THREE.MathUtils.clamp(dx, -1, 1) * 0.65 * dt;
@@ -299,28 +521,35 @@ export class ZombieHordeManager {
       }
 
       const zmb = this.zombies[i];
-      const wobble = Math.sin(elapsed * 11 + zmb.phase);
-      const bob = Math.abs(wobble) * 0.1;
+      const s = zmb.scale || 1;
+      const wobble = Math.sin(elapsed * (zmb.type === 'runner' ? 16 : 11) + zmb.phase);
+      const bob = Math.abs(wobble) * 0.1 * s;
 
-      dummy.scale.set(1, 1, 1);
+      dummy.scale.set(s, s, s);
 
-      dummy.position.set(zmb.x, 0.58 + bob, zmb.z);
+      // 身體微前傾搖晃
+      dummy.position.set(zmb.x, 0.58 * s + bob, zmb.z);
       dummy.rotation.set(0.18, 0, wobble * 0.14);
       dummy.updateMatrix();
       this.bodyMesh.setMatrixAt(i, dummy.matrix);
-      this.bodyMesh.setColorAt(i, zmb.flash > 0 ? this.flashColor : this.baseColor);
+      this.bodyMesh.setColorAt(
+        i,
+        zmb.flash > 0 ? this.flashColor : this.tempColor.setHex(zmb.colorHex || 0xdc2626)
+      );
 
-      dummy.position.set(zmb.x, 0.98 + bob, zmb.z + 0.05);
+      // 殭屍綠頭
+      dummy.position.set(zmb.x, 0.98 * s + bob, zmb.z + 0.05 * s);
       dummy.rotation.set(0, 0, wobble * 0.12);
       dummy.updateMatrix();
       this.headMesh.setMatrixAt(i, dummy.matrix);
 
-      dummy.position.set(zmb.x - 0.19, 0.72 + bob, zmb.z + 0.22);
+      // 往前伸出的雙手
+      dummy.position.set(zmb.x - 0.19 * s, 0.72 * s + bob, zmb.z + 0.22 * s);
       dummy.rotation.set(0.15 + wobble * 0.15, 0, 0);
       dummy.updateMatrix();
       this.leftArmMesh.setMatrixAt(i, dummy.matrix);
 
-      dummy.position.set(zmb.x + 0.19, 0.72 + bob, zmb.z + 0.22);
+      dummy.position.set(zmb.x + 0.19 * s, 0.72 * s + bob, zmb.z + 0.22 * s);
       dummy.rotation.set(0.15 - wobble * 0.15, 0, 0);
       dummy.updateMatrix();
       this.rightArmMesh.setMatrixAt(i, dummy.matrix);

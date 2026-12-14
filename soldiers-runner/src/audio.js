@@ -6,10 +6,13 @@ class SoundFX {
     this.lastShootTime = 0;
     this.lastHitGateTime = 0;
     this.lastHitEnemyTime = 0;
+    this.lastExplosionTime = 0;
+    this.lastBossWarnTime = 0;
+    this.lastBossAtkTime = 0;
   }
 
   init() {
-    if (!this.ctx) {
+    if (!this.ctx && typeof window !== 'undefined') {
       const AudioCtx = window.AudioContext || window.webkitAudioContext;
       if (AudioCtx) {
         this.ctx = new AudioCtx();
@@ -18,6 +21,11 @@ class SoundFX {
     if (this.ctx && this.ctx.state === 'suspended') {
       this.ctx.resume();
     }
+  }
+
+  setEnabled(val) {
+    this.enabled = Boolean(val);
+    return this.enabled;
   }
 
   toggle() {
@@ -99,6 +107,51 @@ class SoundFX {
     if (!this.enabled || !this.ctx) return;
     this.playTone(320, 80, 0.16, 'sawtooth', 0.11);
     setTimeout(() => this.playTone(587, 880, 0.18, 'triangle', 0.1), 60);
+  }
+
+  explosion() {
+    if (!this.enabled || !this.ctx) return;
+    const now = performance.now();
+    if (now - this.lastExplosionTime < 70) return;
+    this.lastExplosionTime = now;
+    this.playTone(150, 32, 0.28, 'sawtooth', 0.13);
+    this.playTone(95, 28, 0.22, 'triangle', 0.11);
+  }
+
+  buff() {
+    if (!this.enabled || !this.ctx) return;
+    const notes = [523, 659, 784, 1046];
+    notes.forEach((n, idx) => {
+      setTimeout(() => this.playTone(n, n * 1.04, 0.11, 'triangle', 0.09), idx * 55);
+    });
+  }
+
+  bossWarning() {
+    if (!this.enabled || !this.ctx) return;
+    const now = performance.now();
+    if (now - this.lastBossWarnTime < 900) return;
+    this.lastBossWarnTime = now;
+    this.playTone(440, 310, 0.16, 'sawtooth', 0.09);
+    setTimeout(() => this.playTone(440, 310, 0.16, 'sawtooth', 0.09), 210);
+  }
+
+  bossAttack() {
+    if (!this.enabled || !this.ctx) return;
+    const now = performance.now();
+    if (now - this.lastBossAtkTime < 120) return;
+    this.lastBossAtkTime = now;
+    this.playTone(210, 48, 0.22, 'sawtooth', 0.11);
+  }
+
+  upgrade() {
+    if (!this.enabled || !this.ctx) return;
+    this.playTone(587, 880, 0.09, 'triangle', 0.09);
+    setTimeout(() => this.playTone(880, 1175, 0.12, 'triangle', 0.09), 65);
+  }
+
+  uiClick() {
+    if (!this.enabled || !this.ctx) return;
+    this.playTone(620, 420, 0.04, 'sine', 0.05);
   }
 
   victory() {

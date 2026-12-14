@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>絕地橋樑軍團 | Gary 的工具與作品</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Cpath d='M16 36c0-10 7-18 16-18s16 8 16 18v4H16v-4z' fill='%23facc15'/%3E%3Crect x='14' y='38' width='36' height='6' rx='3' fill='%23ffffff'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./style.css" />
   <script type="importmap">
     {
@@ -24,12 +25,13 @@
         <span id="squad-count-text">1</span>
       </div>
       <div id="boss-hud" class="boss-hud hidden">
-        <div class="boss-title">☠️ 終點巨型裝甲暴君</div>
+        <div id="boss-title" class="boss-title">☠️ 終點巨型裝甲暴君</div>
         <div class="boss-bar-bg">
           <div id="boss-bar-fill" class="boss-bar-fill"></div>
-          <span id="boss-hp-text" class="boss-hp-text">1500 / 1500</span>
+          <span id="boss-hp-text" class="boss-hp-text">1150 / 1150</span>
         </div>
       </div>
+      <div id="boss-warning-banner" class="boss-warning-banner hidden">⚠️ 警告：終點 Boss 接近中！</div>
       <div id="floating-texts"></div>
     </div>
 
@@ -46,9 +48,22 @@
             <span class="boss-skull">💀</span>
           </div>
         </div>
-        <div id="weapon-pill" class="weapon-pill">
-          <span id="weapon-icon">🔫</span>
-          <span id="weapon-name">制式步槍</span>
+        <div id="stage-theme-badge" class="stage-theme-badge">🌊 海灣跨海大橋</div>
+        <div class="hud-badges-row">
+          <div id="weapon-pill" class="weapon-pill">
+            <span id="weapon-icon">🔫</span>
+            <span id="weapon-name">制式步槍</span>
+            <span id="weapon-badge" class="weapon-badge">T1</span>
+          </div>
+          <div class="coin-pill" title="軍費金幣（可用於戰前強化）">
+            <span>🪙</span>
+            <span id="coin-count">0</span>
+          </div>
+        </div>
+        <div id="buff-hud" class="buff-hud hidden">
+          <span id="shield-badge" class="buff-pill shield hidden">🛡️ 護盾 <b id="shield-time">0s</b></span>
+          <span id="frenzy-badge" class="buff-pill frenzy hidden">⚡ 狂暴 <b id="frenzy-time">0s</b></span>
+          <span id="drone-badge" class="buff-pill drone hidden">🛸 無人機 <b id="drone-time">0s</b></span>
         </div>
       </div>
 
@@ -58,34 +73,67 @@
           <div><strong id="fps-text">60</strong> FPS</div>
           <div class="perf-sub">渲染模型: <span id="render-count-text">1</span> / 220</div>
         </div>
-        <button id="sound-btn" class="icon-btn" aria-label="切換音效">🔊</button>
+        <button id="pause-btn" class="icon-btn hidden" aria-label="暫停遊戲" title="暫停 / 繼續 (P)">⏸️</button>
+        <button id="sound-btn" class="icon-btn" aria-label="切換音效" title="開啟 / 靜音音效">🔊</button>
       </div>
     </header>
 
     <!-- 底部操作提示 -->
     <div id="control-hint" class="control-hint">
-      <span>⬅️ 按住滑鼠 / 手指左右拖曳（或 A / D 鍵）控制軍團移動 ➡️</span>
+      <span>⬅️ 按住滑鼠 / 手指左右拖曳（或 A / D 鍵）控制軍團移動，閃避紅色預警區 ➡️</span>
     </div>
 
-    <!-- 武器升級橫幅 -->
+    <!-- 武器升級／狀態橫幅 -->
     <div id="banner-toast" class="banner-toast hidden">🔥 獲得散彈槍！</div>
 
-    <!-- 開始／過關／失敗面板 -->
+    <!-- 開始／暫停／過關／失敗面板 -->
     <div id="overlay-screen" class="overlay-screen">
       <div class="modal-card">
         <div id="modal-badge" class="modal-badge">經典廣告玩法還原</div>
         <h1 id="modal-title">絕地橋樑軍團</h1>
         <p id="modal-desc">
           邊跑邊開火！用子彈把<strong>紅色負數門射成藍色正數門</strong>，<br />
-          擊碎滾動木桶搶奪強大武器，率領千人軍團轟碎終點 Boss！
+          引爆 TNT、拾取無人機與護盾增益，迎戰強大關卡 Boss！
         </p>
         <div id="modal-stats" class="modal-stats hidden"></div>
         <div class="feature-tips" id="modal-tips">
-          <div class="tip-item">🎯 <span>射擊數字門可即時增加門上人數</span></div>
-          <div class="tip-item">🛢️ <span>打破木桶獲得格林機槍、散彈槍、電漿砲</span></div>
-          <div class="tip-item">⚡ <span>InstancedMesh 批次渲染，千人彈幕穩跑 60 FPS</span></div>
+          <div class="tip-item">🎯 <span>射擊數字門依火力充能成長，還可射擊倍率門 ×+1</span></div>
+          <div class="tip-item">💣 <span>引爆紅色 TNT 清除敵群與路障，拾取護盾／狂暴／無人機</span></div>
+          <div class="tip-item">⚠️ <span>Boss 戰可左右閃避紅色預警衝擊波並召喚小怪來襲</span></div>
         </div>
-        <button id="start-btn" class="primary-btn">開始出擊 ▶</button>
+
+        <div id="modal-stage-preview" class="modal-stage-preview">🌊 第 1 關：海灣跨海大橋 ｜ Boss：裝甲暴君</div>
+        <div id="stage-select" class="stage-select"></div>
+
+        <div id="upgrade-shop" class="upgrade-shop">
+          <div class="shop-item">
+            <div class="shop-info">
+              <div class="shop-name">🪖 起始兵力 <span id="upgrade-squad-lv" class="shop-lv">Lv.0</span></div>
+              <div id="upgrade-squad-effect" class="shop-desc">開局 +2 名初始士兵</div>
+            </div>
+            <button id="upgrade-squad-btn" class="shop-buy-btn" type="button">🪙 30</button>
+          </div>
+          <div class="shop-item">
+            <div class="shop-info">
+              <div class="shop-name">🔥 基礎火力 <span id="upgrade-firepower-lv" class="shop-lv">Lv.0</span></div>
+              <div id="upgrade-firepower-effect" class="shop-desc">全武器傷害 +6%</div>
+            </div>
+            <button id="upgrade-firepower-btn" class="shop-buy-btn" type="button">🪙 40</button>
+          </div>
+          <div class="shop-item">
+            <div class="shop-info">
+              <div class="shop-name">🪙 金幣加成 <span id="upgrade-coin-lv" class="shop-lv">Lv.0</span></div>
+              <div id="upgrade-coin-effect" class="shop-desc">擊殺與通關金幣 +20%</div>
+            </div>
+            <button id="upgrade-coin-btn" class="shop-buy-btn" type="button">🪙 35</button>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button id="resume-btn" class="primary-btn hidden" type="button">繼續遊戲 ▶</button>
+          <button id="start-btn" class="primary-btn" type="button">開始出擊 ▶</button>
+          <button id="retry-btn" class="secondary-btn hidden" type="button">重新挑戰本關 ↻</button>
+        </div>
       </div>
     </div>
   </div>
