@@ -1,0 +1,7834 @@
+{
+  "392": {
+    "isoNumeric": "392",
+    "isoAlpha2": "JP",
+    "nameZh": "日本",
+    "nameEn": "Japan",
+    "continent": "asia",
+    "regionZh": "東亞",
+    "flagEmoji": "🇯🇵",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋極高，含沖繩、北海道離島與多數山區道路（部分為低視角 Low Cam）",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "漢字",
+      "平假名",
+      "片假名"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 路面白色空心菱形標線（斑馬線預告）",
+      "電線桿中段掛「黃黑斜紋反光片」與白色「NTT」銘牌",
+      "低矮視角攝影機 (Low Cam) 與方形白/黃輕自動車車牌"
+    ],
+    "clues": [
+      {
+        "id": "jp-pole-reflector",
+        "category": "poles",
+        "titleZh": "黃黑斜紋反光片與 NTT 電線桿",
+        "titleEn": "Yellow-Black Pole Reflector & NTT Plate",
+        "importance": 3,
+        "descriptionZh": "日本水泥電線桿不會像台灣一樣把黑黃條紋纏繞到底，而是在中段掛上一塊獨立的矩形或菱形黃黑斜紋反光片，下方常附有白色直式「NTT」或電力公司鐵牌。",
+        "svgId": "pole-jp-reflector",
+        "tags": [
+          "電線桿",
+          "反光片",
+          "NTT",
+          "菱形",
+          "鑽石",
+          "diamond",
+          "pole",
+          "reflector"
+        ]
+      },
+      {
+        "id": "jp-marking-diamond",
+        "category": "markings",
+        "titleZh": "路面白色空心菱形預告標線",
+        "titleEn": "White Road Diamond Marking",
+        "importance": 3,
+        "descriptionZh": "日本柏油路面上在斑馬線前約 30–50 公尺處常畫有大型白色空心菱形（鑽石形），用來提醒駕駛前方有行人穿越道，是極具辨識度的日本招牌標線。",
+        "svgId": "marking-jp-diamond",
+        "tags": [
+          "路面",
+          "菱形",
+          "鑽石",
+          "diamond",
+          "斑馬線",
+          "標線",
+          "marking"
+        ]
+      },
+      {
+        "id": "jp-plates",
+        "category": "plates",
+        "titleZh": "方形白牌與輕自動車黃牌",
+        "titleEn": "White & Kei-Car Yellow Plates",
+        "importance": 3,
+        "descriptionZh": "日本車牌比例較短且偏方正，一般自用車為白底綠字，660cc 以下輕自動車 (Kei Car) 則為全黃底黑字，街頭極常見到黃牌小廂型車。",
+        "svgId": "plate-jp",
+        "tags": [
+          "車牌",
+          "黃牌",
+          "輕自動車",
+          "kei car",
+          "plate"
+        ]
+      },
+      {
+        "id": "jp-signs-diamond",
+        "category": "signs",
+        "titleZh": "黃色菱形警告標誌與黑黃彎道牌",
+        "titleEn": "Yellow Diamond Warning & Chevron Signs",
+        "importance": 2,
+        "descriptionZh": "日本警告標誌採用黃色菱形（鑽石形），彎道反光牌 (Chevron) 為黑底黃箭頭；此外街景車攝影機架設位置普遍較台灣與歐美低矮 (Low Cam)。",
+        "svgId": "sign-diamond-yellow",
+        "tags": [
+          "路標",
+          "菱形",
+          "鑽石",
+          "diamond",
+          "chevron",
+          "low cam"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "158",
+        "isoAlpha2": "TW",
+        "countryNameZh": "台灣",
+        "differenceZh": "日本靠左行駛且電線桿只掛獨立反光片；台灣靠右行駛且電線桿黑黃斜紋直接纏繞到底。"
+      },
+      {
+        "isoNumeric": "410",
+        "isoAlpha2": "KR",
+        "countryNameZh": "韓國",
+        "differenceZh": "韓國靠右行駛且使用圓圈幾何組成的韓文諺文，日本靠左行駛且為漢字搭配平假名、片假名。"
+      }
+    ]
+  },
+  "158": {
+    "isoNumeric": "158",
+    "isoAlpha2": "TW",
+    "nameZh": "台灣",
+    "nameEn": "Taiwan",
+    "continent": "asia",
+    "regionZh": "東亞",
+    "flagEmoji": "🇹🇼",
+    "coverage": "full",
+    "coverageNoteZh": "全島都會區、鄉村與多數山區公路（含澎湖、金門、馬祖）覆蓋極高",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "繁體中文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) + 電線桿底部「黑黃斜紋相間一路包到底」",
+      "繁體中文直式招牌林立，且常見大量機車與「機車兩段式左轉待轉區」",
+      "路標採用黃色菱形警告牌與黑底黃箭頭彎道牌"
+    ],
+    "clues": [
+      {
+        "id": "tw-pole-stripes",
+        "category": "poles",
+        "titleZh": "黑黃斜紋包到底電線桿",
+        "titleEn": "Black-Yellow Striped Utility Pole",
+        "importance": 3,
+        "descriptionZh": "台灣台電水泥電線桿從地面一路向上約 1.5–2 公尺處包覆黑黃斜紋相間警示塗裝（一路纏繞到底部），與日本僅在中段掛一塊反光片截然不同。",
+        "svgId": "pole-tw-stripes",
+        "tags": [
+          "電線桿",
+          "黑黃條紋",
+          "台電",
+          "pole",
+          "stripes"
+        ]
+      },
+      {
+        "id": "tw-signs-diamond",
+        "category": "signs",
+        "titleZh": "黃色菱形警告標誌與黑黃 Chevron",
+        "titleEn": "Yellow Diamond Signs & Chevrons",
+        "importance": 2,
+        "descriptionZh": "警告標誌為黃色菱形（鑽石形），彎道反光牌為黑底黃箭頭；此外常見藍底白字國道/省道盾形標誌與白框「機車待轉區」。",
+        "svgId": "sign-diamond-yellow",
+        "tags": [
+          "路標",
+          "菱形",
+          "鑽石",
+          "diamond",
+          "chevron",
+          "機車待轉區"
+        ]
+      },
+      {
+        "id": "tw-language",
+        "category": "language",
+        "titleZh": "繁體中文與台灣特有街景",
+        "titleEn": "Traditional Chinese & Streetscape",
+        "importance": 3,
+        "descriptionZh": "招牌全為繁體中文（無日文假名），常出現「機車行」、「檳榔」、「7-ELEVEN」與鐵皮加蓋建築、紅色人行道磚或綠色標線人行道。",
+        "tags": [
+          "繁體中文",
+          "機車",
+          "靠右行駛",
+          "language",
+          "rht"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "392",
+        "isoAlpha2": "JP",
+        "countryNameZh": "日本",
+        "differenceZh": "台灣靠右行駛、電線桿黑黃條紋包到底、純繁體中文；日本靠左行駛、有平假名片假名。"
+      },
+      {
+        "isoNumeric": "344",
+        "isoAlpha2": "HK",
+        "countryNameZh": "香港",
+        "differenceZh": "香港靠左行駛、使用英式路牌與雙層巴士、並有大量英文路名；台灣靠右行駛。"
+      }
+    ]
+  },
+  "410": {
+    "isoNumeric": "410",
+    "isoAlpha2": "KR",
+    "nameZh": "韓國",
+    "nameEn": "South Korea",
+    "continent": "asia",
+    "regionZh": "東亞",
+    "flagEmoji": "🇰🇷",
+    "coverage": "full",
+    "coverageNoteZh": "主要都會與公路覆蓋，部分軍事管制區無街景；多為較早期的第 3 代街景",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "韓文諺文"
+    ],
+    "quickSummary": [
+      "韓文諺文（大量圓圈 ㅇ 與直線方塊結構）+ 靠右行駛",
+      "綠底白字路牌、藍/黃公車專用道標線與白色/綠色車牌",
+      "常見雙黃實線中線與整齊的集合住宅公寓大樓 (아파트)"
+    ],
+    "clues": [
+      {
+        "id": "kr-language",
+        "category": "language",
+        "titleZh": "韓文諺文與雙語路牌",
+        "titleEn": "Hangul Script & Green Road Signs",
+        "importance": 3,
+        "descriptionZh": "看板與路牌充斥大量帶圓圈「ㅇ」的韓文諺文，路名與方向牌多為綠底白字或藍底白字並附英文拼音。",
+        "tags": [
+          "韓文",
+          "諺文",
+          "hangul",
+          "綠底路牌",
+          "language"
+        ]
+      },
+      {
+        "id": "kr-environment",
+        "category": "environment",
+        "titleZh": "韓式公寓群與第 3 代街景畫質",
+        "titleEn": "Apartment Blocks & Gen 3 Camera",
+        "importance": 2,
+        "descriptionZh": "韓國街景多為 Gen 3 攝影機拍攝，街道常見整齊編號的高層白色集合住宅、現代汽車與起亞汽車比例極高。",
+        "tags": [
+          "公寓",
+          "gen3",
+          "靠右行駛",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "392",
+        "isoAlpha2": "JP",
+        "countryNameZh": "日本",
+        "differenceZh": "韓國靠右行駛、文字為韓文諺文；日本靠左行駛、文字為漢字與假名。"
+      }
+    ]
+  },
+  "764": {
+    "isoNumeric": "764",
+    "isoAlpha2": "TH",
+    "nameZh": "泰國",
+    "nameEn": "Thailand",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇹🇭",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋率極高，含多數鄉村土路與島嶼",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "泰文"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 方形水泥電線桿（中央帶密集圓孔）",
+      "泰文字母（帶小圓圈捲曲筆畫）+ 路邊黃底紅框國王肖像與距離牌",
+      "電線桿常纏繞大量雜亂黑色電線與彩色束帶"
+    ],
+    "clues": [
+      {
+        "id": "th-pole-square",
+        "category": "poles",
+        "titleZh": "方形密集孔洞水泥電線桿",
+        "titleEn": "Square Holey Concrete Pole",
+        "importance": 3,
+        "descriptionZh": "泰國電線桿多為方形截面水泥桿，中央有一整排密集的小圓孔洞（Holey Pole），頂端常纏繞極為雜亂的黑電線。",
+        "svgId": "pole-th-square",
+        "tags": [
+          "電線桿",
+          "方形",
+          "孔洞",
+          "holey",
+          "pole"
+        ]
+      },
+      {
+        "id": "th-language",
+        "category": "language",
+        "titleZh": "泰文字母與王室肖像牌",
+        "titleEn": "Thai Script & Royal Portraits",
+        "importance": 3,
+        "descriptionZh": "泰文筆畫頂端或底部帶有小圓圈（與柬埔寨高棉文相比更細長、少下方裝飾勾）；路邊常出現金色相框的泰王肖像或白底藍字國道里程碑。",
+        "tags": [
+          "泰文",
+          "王室",
+          "靠左行駛",
+          "lht",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "116",
+        "isoAlpha2": "KH",
+        "countryNameZh": "柬埔寨",
+        "differenceZh": "泰國靠左行駛、使用方形孔洞桿與泰文；柬埔寨靠右行駛、使用高棉文與大量啤酒看板。"
+      },
+      {
+        "isoNumeric": "458",
+        "isoAlpha2": "MY",
+        "countryNameZh": "馬來西亞",
+        "differenceZh": "兩者皆靠左行駛，但馬來西亞使用拉丁字母馬來文 (Jalan)，泰國使用泰文。"
+      }
+    ]
+  },
+  "360": {
+    "isoNumeric": "360",
+    "isoAlpha2": "ID",
+    "nameZh": "印尼",
+    "nameEn": "Indonesia",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇮🇩",
+    "coverage": "full",
+    "coverageNoteZh": "爪哇島、蘇門答臘、峇里島、蘇拉威西與加里曼丹主要道路廣泛覆蓋",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 黑底白字車牌（三段式數字字母）",
+      "電線桿頂端黑色塗裝 + 紅瓦斜屋頂",
+      "路邊常見印尼文縮寫 Jl. / Kec. / Kab. 與大量菸草廣告"
+    ],
+    "clues": [
+      {
+        "id": "id-language",
+        "category": "language",
+        "titleZh": "印尼文地名縮寫與菸草招牌",
+        "titleEn": "Indonesian Abbreviations & Ads",
+        "importance": 3,
+        "descriptionZh": "招牌常見「Jl.」（Jalan 街道）、「Kec.」（區）、「Kab.」（縣）、「Warung」（小店）與「Djarum / Gudang Garam」等丁香菸廣告。",
+        "tags": [
+          "印尼文",
+          "Jl.",
+          "Kec.",
+          "靠左行駛",
+          "lht",
+          "language"
+        ]
+      },
+      {
+        "id": "id-plates-env",
+        "category": "plates",
+        "titleZh": "黑底白字長車牌與黑頭電線桿",
+        "titleEn": "Black Plates & Black-Topped Poles",
+        "importance": 3,
+        "descriptionZh": "傳統印尼車牌為黑底白字（近年部分改為白底黑字），且前後皆有三段文字；水泥或鐵製電線桿頂端常漆成黑色，民宅多為橘紅陶瓦屋頂。",
+        "tags": [
+          "黑底車牌",
+          "紅瓦",
+          "電線桿",
+          "plates",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "458",
+        "isoAlpha2": "MY",
+        "countryNameZh": "馬來西亞",
+        "differenceZh": "印尼電線桿無藍白鐵牌、常有紅瓦屋頂與大量機車/菸草廣告；馬來西亞電線桿常貼黑黃或藍白條碼鐵牌、路緣石為黑白相間、油棕園極多。"
+      }
+    ]
+  },
+  "458": {
+    "isoNumeric": "458",
+    "isoAlpha2": "MY",
+    "nameZh": "馬來西亞",
+    "nameEn": "Malaysia",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇲🇾",
+    "coverage": "full",
+    "coverageNoteZh": "西馬半島與東馬砂拉越、沙巴主要公路皆有覆蓋",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母",
+      "中文",
+      "淡米爾文"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 黑白相間路緣石 (Curbs)",
+      "電線桿常貼有「黑底黃字」或「藍底白字」識別鐵牌",
+      "馬來文（Jalan, Lorong, Kampung）+ 大片油棕樹林"
+    ],
+    "clues": [
+      {
+        "id": "my-environment",
+        "category": "environment",
+        "titleZh": "黑白路緣石與電線桿識別牌",
+        "titleEn": "Black-White Curbs & Pole Stickers",
+        "importance": 3,
+        "descriptionZh": "馬來西亞都市與郊區路緣石常見黑白相間油漆；電線桿中段常貼有 TNB（西馬）藍白/黑黃編號貼紙，郊區公路兩側充滿整齊的油棕樹 (Oil Palm)。",
+        "tags": [
+          "黑白路緣",
+          "油棕樹",
+          "電線桿",
+          "lht",
+          "environment"
+        ]
+      },
+      {
+        "id": "my-plates-lang",
+        "category": "plates",
+        "titleZh": "黑底白字雙段車牌與多元文字",
+        "titleEn": "Black Plates & Multilingual Signs",
+        "importance": 2,
+        "descriptionZh": "馬來西亞車牌為黑底白字（僅兩段字碼，較印尼短），招牌除馬來文「Jalan」外，亦常同時出現繁體/簡體中文與淡米爾文。",
+        "tags": [
+          "黑底車牌",
+          "Jalan",
+          "馬來文",
+          "plates",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "360",
+        "isoAlpha2": "ID",
+        "countryNameZh": "印尼",
+        "differenceZh": "馬來西亞常見油棕樹、黑白路緣石、雙語中文招牌與整潔柏油路；印尼多紅瓦屋頂與 Jl. 縮寫。"
+      }
+    ]
+  },
+  "608": {
+    "isoNumeric": "608",
+    "isoAlpha2": "PH",
+    "nameZh": "菲律賓",
+    "nameEn": "Philippines",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇵🇭",
+    "coverage": "limited",
+    "coverageNoteZh": "主要島嶼（呂宋、維薩亞斯、民答那峨部分區域）覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "東南亞少數「靠右行駛 (RHT)」國家 + 雙黃中線與白實線邊線",
+      "英文路牌與標誌普及 + 街頭彩色吉普尼 (Jeepney) 與三輪車",
+      "電線桿常有多層橫擔或混凝土公路鋪面"
+    ],
+    "clues": [
+      {
+        "id": "ph-driving-markings",
+        "category": "markings",
+        "titleZh": "靠右行駛與雙黃中線水泥路面",
+        "titleEn": "RHT, Double Yellow Center & Concrete Roads",
+        "importance": 3,
+        "descriptionZh": "菲律賓是東南亞少數靠右行駛的國家，鄉間道路常為灰白色水泥塊鋪面搭配雙黃實線中線與白色實線邊線。",
+        "tags": [
+          "靠右行駛",
+          "rht",
+          "雙黃線",
+          "水泥路",
+          "markings"
+        ]
+      },
+      {
+        "id": "ph-environment",
+        "category": "environment",
+        "titleZh": "吉普尼、英文招牌與菲律賓語",
+        "titleEn": "Jeepneys & English/Tagalog Signs",
+        "importance": 3,
+        "descriptionZh": "街頭常見色彩繽紛的吉普尼 (Jeepney) 與改裝摩托三輪車；路牌與商業看板大量使用英文，夾雜塔加洛語「Barangay」、「Bawal」等字樣。",
+        "tags": [
+          "jeepney",
+          "英文",
+          "菲律賓語",
+          "environment",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "360",
+        "isoAlpha2": "ID",
+        "countryNameZh": "印尼",
+        "differenceZh": "菲律賓靠右行駛、大量使用英文與西班牙式人名地名；印尼靠左行駛且使用印尼文。"
+      }
+    ]
+  },
+  "704": {
+    "isoNumeric": "704",
+    "isoAlpha2": "VN",
+    "nameZh": "越南",
+    "nameEn": "Vietnam",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇻🇳",
+    "coverage": "limited",
+    "coverageNoteZh": "主要城市與公路有限覆蓋（多為機車街景或民間貢獻，官方覆蓋已縮減）",
+    "tier": "B",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "越南文獨特多重聲調符號（ă, â, đ, ê, ô, ơ, ư 與上下標音）",
+      "靠右行駛 + 街頭極高密度機車與紅底黃星國旗",
+      "窄長型管狀透天厝（Tube Houses）"
+    ],
+    "clues": [
+      {
+        "id": "vn-language",
+        "category": "language",
+        "titleZh": "越南文雙重聲調符號",
+        "titleEn": "Vietnamese Diacritics",
+        "importance": 3,
+        "descriptionZh": "越南文使用拉丁字母但帶有極密集的上下變音符號（如 đ, ơ, ư, ệ, ồ），招牌常見「Phở」、「Cơm」、「Quán」、「Đường」等字。",
+        "tags": [
+          "越南文",
+          "聲調",
+          "đ",
+          "language"
+        ]
+      },
+      {
+        "id": "vn-environment",
+        "category": "environment",
+        "titleZh": "狹長管屋與機車潮",
+        "titleEn": "Tube Houses & Motorbikes",
+        "importance": 2,
+        "descriptionZh": "建築多為正面極窄、縱深極長的法式/現代管屋，街頭常懸掛紅底黃星旗與紅底黃字宣傳標語。",
+        "tags": [
+          "管屋",
+          "機車",
+          "靠右行駛",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "116",
+        "isoAlpha2": "KH",
+        "countryNameZh": "柬埔寨",
+        "differenceZh": "越南使用帶聲調的拉丁字母；柬埔寨使用高棉文。"
+      }
+    ]
+  },
+  "356": {
+    "isoNumeric": "356",
+    "isoAlpha2": "IN",
+    "nameZh": "印度",
+    "nameEn": "India",
+    "continent": "asia",
+    "regionZh": "南亞",
+    "flagEmoji": "🇮🇳",
+    "coverage": "full",
+    "coverageNoteZh": "2022 年後大舉擴張覆蓋全印主要城鎮與公路，多採用車載低解析度攝影機",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "天城文",
+      "拉丁字母",
+      "淡米爾文",
+      "孟加拉文"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 獨特低畫質「Shitcam」模糊車頂視角",
+      "多元印度地方文字（印地文天城體頂部橫線、南方捲曲文字）與英文並陳",
+      "黑白路緣石、嘟嘟車 (Auto-rickshaw) 與塔塔卡車"
+    ],
+    "clues": [
+      {
+        "id": "in-car-meta",
+        "category": "car_meta",
+        "titleZh": "印度低畫質街景攝影機 (Shitcam)",
+        "titleEn": "India Low-Res Camera Meta",
+        "importance": 3,
+        "descriptionZh": "印度大量街景採用當地合作車隊的低解析度小型攝影機拍攝，底部常見大片圓形模糊遮罩，畫質略帶泛白與顆粒感。",
+        "tags": [
+          "shitcam",
+          "模糊",
+          "car_meta",
+          "靠左行駛",
+          "lht"
+        ]
+      },
+      {
+        "id": "in-language",
+        "category": "language",
+        "titleZh": "印地文天城體與各邦文字",
+        "titleEn": "Devanagari & Regional Indian Scripts",
+        "importance": 3,
+        "descriptionZh": "北方常見頂部帶連續橫線的天城文 (Devanagari)，南方則見圓弧捲曲的淡米爾文、泰盧固文或馬拉雅拉姆文，商業招牌常夾雜英文。",
+        "tags": [
+          "天城文",
+          "印地文",
+          "淡米爾文",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "050",
+        "isoAlpha2": "BD",
+        "countryNameZh": "孟加拉",
+        "differenceZh": "孟加拉車頂常見綠色條紋或天線、使用孟加拉文且紅磚與三輪人力車極多；印度為 Shitcam 模糊圓遮罩。"
+      },
+      {
+        "isoNumeric": "144",
+        "isoAlpha2": "LK",
+        "countryNameZh": "斯里蘭卡",
+        "differenceZh": "斯里蘭卡使用極圓潤的僧伽羅文且常見 Gen 3 藍白/紅白條紋車身或黃色牌照。"
+      }
+    ]
+  },
+  "144": {
+    "isoNumeric": "144",
+    "isoAlpha2": "LK",
+    "nameZh": "斯里蘭卡",
+    "nameEn": "Sri Lanka",
+    "continent": "asia",
+    "regionZh": "南亞",
+    "flagEmoji": "🇱🇰",
+    "coverage": "full",
+    "coverageNoteZh": "全島公路廣泛覆蓋，多為第 3 代街景",
+    "tier": "A",
+    "drivingSide": "left",
+    "scripts": [
+      "僧伽羅文",
+      "淡米爾文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 圓弧狀「僧伽羅文」與淡米爾文、英文三語路牌",
+      "黃底黑字或白底黑字短車牌 + 紅土與熱帶椰林",
+      "第 3 代街景車（偶見車尾藍白線條或模糊）"
+    ],
+    "clues": [
+      {
+        "id": "lk-language",
+        "category": "language",
+        "titleZh": "僧伽羅文與三語路牌",
+        "titleEn": "Sinhala Script & Trilingual Signs",
+        "importance": 3,
+        "descriptionZh": "斯里蘭卡路牌常同時並列僧伽羅文（極為圓潤、像螺旋或貝殼）、淡米爾文與英文，是非常好認的南亞島國特徵。",
+        "tags": [
+          "僧伽羅文",
+          "淡米爾文",
+          "lht",
+          "language"
+        ]
+      },
+      {
+        "id": "lk-environment",
+        "category": "environment",
+        "titleZh": "紅土、椰子樹與黃色牌照",
+        "titleEn": "Red Soil, Palms & Yellow Plates",
+        "importance": 2,
+        "descriptionZh": "熱帶島嶼風貌、路邊常見紅色土壤與白色佛塔，車輛常見黃底或白底車牌與三輪嘟嘟車。",
+        "tags": [
+          "紅土",
+          "椰子樹",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "356",
+        "isoAlpha2": "IN",
+        "countryNameZh": "印度",
+        "differenceZh": "斯里蘭卡為三語（僧伽羅/淡米爾/英）且無印度特有的 Shitcam 圓形大模糊遮罩。"
+      }
+    ]
+  },
+  "050": {
+    "isoNumeric": "050",
+    "isoAlpha2": "BD",
+    "nameZh": "孟加拉",
+    "nameEn": "Bangladesh",
+    "continent": "asia",
+    "regionZh": "南亞",
+    "flagEmoji": "🇧🇩",
+    "coverage": "full",
+    "coverageNoteZh": "全國主要公路與達卡、吉大港等都會區覆蓋",
+    "tier": "A",
+    "drivingSide": "left",
+    "scripts": [
+      "孟加拉文"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 孟加拉文（頂部橫線連字但帶三角折角）",
+      "滿街彩色人力三輪車 (Rickshaw) 與紅磚瓦窯建築",
+      "部分街景車可見車頂綠色/白色天線與護欄"
+    ],
+    "clues": [
+      {
+        "id": "bd-language",
+        "category": "language",
+        "titleZh": "孟加拉文招牌",
+        "titleEn": "Bengali Script",
+        "importance": 3,
+        "descriptionZh": "孟加拉文雖與印地文同樣有頂部橫線，但字體下方多呈三角形與斜角收尾，且幾乎整街看板皆為純孟加拉文。",
+        "tags": [
+          "孟加拉文",
+          "lht",
+          "language"
+        ]
+      },
+      {
+        "id": "bd-environment",
+        "category": "environment",
+        "titleZh": "紅磚建築、人力三輪車與綠洲河道",
+        "titleEn": "Red Brick, Rickshaws & Lush Plains",
+        "importance": 3,
+        "descriptionZh": "地形極度平坦潮濕，路邊常有大量紅磚建築與未粉刷磚牆，街頭佈滿彩色裝飾的人力三輪車與綠色 CNG 嘟嘟車。",
+        "tags": [
+          "紅磚",
+          "三輪車",
+          "靠左行駛",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "356",
+        "isoAlpha2": "IN",
+        "countryNameZh": "印度",
+        "differenceZh": "孟加拉地形極平、紅磚與三輪車密度極高、使用孟加拉文；印度多用 Shitcam 模糊攝影機。"
+      }
+    ]
+  },
+  "116": {
+    "isoNumeric": "116",
+    "isoAlpha2": "KH",
+    "nameZh": "柬埔寨",
+    "nameEn": "Cambodia",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇰🇭",
+    "coverage": "full",
+    "coverageNoteZh": "主要公路與鄉鎮廣泛覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "高棉文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) + 高棉文（字母頂部帶有波浪裝飾小勾）",
+      "紅土路旁的高腳木屋與大量「Angkor / Cambodia Beer」啤酒看板",
+      "藍底白字或白底黑字寬大門牌"
+    ],
+    "clues": [
+      {
+        "id": "kh-language",
+        "category": "language",
+        "titleZh": "高棉文與啤酒廣告牌",
+        "titleEn": "Khmer Script & Beer Billboards",
+        "importance": 3,
+        "descriptionZh": "高棉文字母比泰文更寬厚，上方常帶有雙勾波浪頂冠；鄉村路邊極常看到大型「Angkor Beer」、「Cambodia Beer」或政黨藍色招牌。",
+        "tags": [
+          "高棉文",
+          "啤酒廣告",
+          "靠右行駛",
+          "rht",
+          "language"
+        ]
+      },
+      {
+        "id": "kh-environment",
+        "category": "environment",
+        "titleZh": "紅土道路與高腳屋",
+        "titleEn": "Red Dirt Roads & Stilt Houses",
+        "importance": 2,
+        "descriptionZh": "鄉間多紅土路與高腳木屋，路邊常見糖棕樹 (Sugar Palm) 與白色水泥雙柱小型路邊碑。",
+        "tags": [
+          "紅土",
+          "高腳屋",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "764",
+        "isoAlpha2": "TH",
+        "countryNameZh": "泰國",
+        "differenceZh": "柬埔寨靠右行駛、使用高棉文與大量啤酒看板；泰國靠左行駛、使用泰文與方形孔洞桿。"
+      }
+    ]
+  },
+  "496": {
+    "isoNumeric": "496",
+    "isoAlpha2": "MN",
+    "nameZh": "蒙古",
+    "nameEn": "Mongolia",
+    "continent": "asia",
+    "regionZh": "東亞",
+    "flagEmoji": "🇲🇳",
+    "coverage": "full",
+    "coverageNoteZh": "主要公路、烏蘭巴托與廣袤草原土路皆有覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "街景車車頂架覆蓋「迷彩/紅白帆布裝備與橘黃綁帶」(Car Meta)",
+      "無邊際的乾草原、泥土車轍道與白色蒙古包 (Ger)",
+      "使用西里爾字母（含蒙古特有字母 Ө, Ү）"
+    ],
+    "clues": [
+      {
+        "id": "mn-car-meta",
+        "category": "car_meta",
+        "titleZh": "蒙古街景車頂帆布與綁帶",
+        "titleEn": "Mongolia Roof Rack & Straps",
+        "importance": 3,
+        "descriptionZh": "蒙古街景車上方常載有露營帳篷、備胎或紅白/迷彩帆布包，並以橘色或黃色綁帶固定，向下看車頂幾乎 100% 一秒認出。",
+        "svgId": "car-mongolia",
+        "tags": [
+          "街景車",
+          "帆布",
+          "綁帶",
+          "car_meta",
+          "mongolia"
+        ]
+      },
+      {
+        "id": "mn-environment",
+        "category": "environment",
+        "titleZh": "無樹大草原、土路與蒙古包",
+        "titleEn": "Steppe, Dirt Tracks & Gers",
+        "importance": 3,
+        "descriptionZh": "地貌為極為開闊的無樹草原或戈壁荒漠，常見白色圓頂蒙古包與雙軌泥土路，文字為西里爾字母（可見 Ө, Ү）。",
+        "tags": [
+          "草原",
+          "蒙古包",
+          "西里爾字母",
+          "environment",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "398",
+        "isoAlpha2": "KZ",
+        "countryNameZh": "哈薩克",
+        "differenceZh": "蒙古車頂有帆布綁帶且多泥土草原無樹；哈薩克多為較新的 Gen 4 皮卡後斗視角。"
+      },
+      {
+        "isoNumeric": "417",
+        "isoAlpha2": "KG",
+        "countryNameZh": "吉爾吉斯",
+        "differenceZh": "吉爾吉斯為純銀色無帆布車頂架、左側紅條車牌，且四周常見高聳雪山。"
+      }
+    ]
+  },
+  "417": {
+    "isoNumeric": "417",
+    "isoAlpha2": "KG",
+    "nameZh": "吉爾吉斯",
+    "nameEn": "Kyrgyzstan",
+    "continent": "asia",
+    "regionZh": "中亞",
+    "flagEmoji": "🇰🇬",
+    "coverage": "full",
+    "coverageNoteZh": "主要公路、比什凱克與伊塞克湖周邊覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "銀色車頂架（向車尾可見雙橫桿，無迷彩布）",
+      "車牌左側有紅色國旗標誌區塊",
+      "天山山脈壯麗雪山背景 + 西里爾字母（Ө, Ү, Ң）"
+    ],
+    "clues": [
+      {
+        "id": "kg-car-plates",
+        "category": "plates",
+        "titleZh": "左側紅標車牌與銀色車頂架",
+        "titleEn": "Red-Tab Plates & Silver Roof Rack",
+        "importance": 3,
+        "descriptionZh": "吉爾吉斯車牌白底左側有一個紅色小國旗圖樣；街景車則配有裸露的銀色車頂架，且無遮蓋帆布。",
+        "tags": [
+          "紅標車牌",
+          "銀色車頂架",
+          "car_meta",
+          "plates"
+        ]
+      },
+      {
+        "id": "kg-environment",
+        "category": "environment",
+        "titleZh": "天山雪峰與蘇聯式村莊",
+        "titleEn": "Tian Shan Mountains & Soviet Villages",
+        "importance": 2,
+        "descriptionZh": "背景常出現雄偉的雪山與乾燥山谷，路邊常見蘇聯時期的公車站亭與藍色/白色電線桿底座。",
+        "tags": [
+          "雪山",
+          "西里爾字母",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "496",
+        "isoAlpha2": "MN",
+        "countryNameZh": "蒙古",
+        "differenceZh": "吉爾吉斯車牌左側有紅標、車頂為裸露銀架且山勢高聳；蒙古車頂有帆布與綁帶。"
+      },
+      {
+        "isoNumeric": "643",
+        "isoAlpha2": "RU",
+        "countryNameZh": "俄羅斯",
+        "differenceZh": "俄羅斯街景車無吉爾吉斯式的銀色車頂架，且車牌無左側紅標。"
+      }
+    ]
+  },
+  "398": {
+    "isoNumeric": "398",
+    "isoAlpha2": "KZ",
+    "nameZh": "哈薩克",
+    "nameEn": "Kazakhstan",
+    "continent": "asia",
+    "regionZh": "中亞",
+    "flagEmoji": "🇰🇿",
+    "coverage": "full",
+    "coverageNoteZh": "2024 年新增官方 Gen 4 街景，涵蓋各大城市與幹線公路",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "較新的 Gen 4 街景（多為白色皮卡車後斗或長天線視角）",
+      "寬闊平坦的中亞草原、白樺點綴與俄文/哈薩克文西里爾路牌",
+      "車牌左側為淺藍色小國旗塊（白底黑字）"
+    ],
+    "clues": [
+      {
+        "id": "kz-car-meta",
+        "category": "car_meta",
+        "titleZh": "Gen 4 皮卡車視角與新街景",
+        "titleEn": "Gen 4 Pickup Truck Meta",
+        "importance": 3,
+        "descriptionZh": "哈薩克官方街景於 2024 年上線，常可見白色皮卡車 (Pickup Truck) 的車斗與高架攝影機，畫質極為清晰。",
+        "tags": [
+          "皮卡",
+          "pickup",
+          "gen4",
+          "car_meta"
+        ]
+      },
+      {
+        "id": "kz-language",
+        "category": "language",
+        "titleZh": "哈薩克文西里爾字母與寬廣草原",
+        "titleEn": "Kazakh Cyrillic & Steppe",
+        "importance": 2,
+        "descriptionZh": "路牌同時使用哈薩克文（西里爾字母含 Ә, Ғ, Қ, Ң, Ұ）與俄文，道路筆直寬闊、兩側為無盡草原或沙漠。",
+        "tags": [
+          "哈薩克文",
+          "西里爾字母",
+          "草原",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "643",
+        "isoAlpha2": "RU",
+        "countryNameZh": "俄羅斯",
+        "differenceZh": "哈薩克為白色皮卡車 Gen 4 視角且文字含 Ә/Қ/Ғ 等哈薩克特有字母，地貌更為乾旱開闊。"
+      }
+    ]
+  },
+  "792": {
+    "isoNumeric": "792",
+    "isoAlpha2": "TR",
+    "nameZh": "土耳其",
+    "nameEn": "Turkey",
+    "continent": "asia",
+    "regionZh": "西亞 / 跨歐亞",
+    "flagEmoji": "🇹🇷",
+    "coverage": "full",
+    "coverageNoteZh": "全境公路網覆蓋極為完整",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "藍底白字城市入口標牌（含 İl / İlçe 與人口數 Nüfus）",
+      "土耳其文特有字母（ğ, ş, ç, ı 無點 i, İ 大寫帶點）",
+      "紅白相間路緣石、石砌護欄與清真寺尖塔"
+    ],
+    "clues": [
+      {
+        "id": "tr-language",
+        "category": "language",
+        "titleZh": "土耳其文特殊字母與藍底城市牌",
+        "titleEn": "Turkish Letters & Blue City Signs",
+        "importance": 3,
+        "descriptionZh": "辨識關鍵為帶短橫/尾鉤的「ğ, ş, ç」及無點小寫「ı」與帶點大寫「İ」；城鎮入口常見藍底白字標牌寫著「İl / İlçe」與「Nüfus（人口）」。",
+        "tags": [
+          "土耳其文",
+          "ğ",
+          "ş",
+          "ı",
+          "藍底路牌",
+          "language"
+        ]
+      },
+      {
+        "id": "tr-environment",
+        "category": "environment",
+        "titleZh": "紅白路緣石、歐盟藍條車牌與乾燥丘陵",
+        "titleEn": "Red-White Curbs & Plates",
+        "importance": 3,
+        "descriptionZh": "市區人行道路緣石常漆成紅白相間，車牌為白底左藍條（TR），鄉間多乾燥丘陵、紅瓦平頂屋與清真寺宣禮塔。",
+        "svgId": "plate-eu-blue",
+        "tags": [
+          "紅白路緣",
+          "藍條車牌",
+          "清真寺",
+          "plates",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "300",
+        "isoAlpha2": "GR",
+        "countryNameZh": "希臘",
+        "differenceZh": "土耳其使用拉丁字母 (ğ, ş, ı)；希臘使用希臘字母，兩者地貌極為相似。"
+      },
+      {
+        "isoNumeric": "100",
+        "isoAlpha2": "BG",
+        "countryNameZh": "保加利亞",
+        "differenceZh": "保加利亞使用西里爾字母且多冬季街景；土耳其使用土耳其拉丁字母。"
+      }
+    ]
+  },
+  "376": {
+    "isoNumeric": "376",
+    "isoAlpha2": "IL",
+    "nameZh": "以色列",
+    "nameEn": "Israel",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇮🇱",
+    "coverage": "full",
+    "coverageNoteZh": "主要城市與公路廣泛覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "希伯來文",
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "希伯來文 + 阿拉伯文 + 英文「三語並列」路牌",
+      "全黃底長車牌（帶左側藍條 IL）",
+      "紅白 / 藍白相間路緣石 + 乾燥地中海石灰岩丘陵"
+    ],
+    "clues": [
+      {
+        "id": "il-language",
+        "category": "language",
+        "titleZh": "希伯來文三語路牌",
+        "titleEn": "Hebrew Trilingual Road Signs",
+        "importance": 3,
+        "descriptionZh": "全球唯一官方大量使用方塊狀希伯來文 (Hebrew) 的街景國，高速公路與市區路牌通常同時印有希伯來文、阿拉伯文與英文。",
+        "tags": [
+          "希伯來文",
+          "阿拉伯文",
+          "三語路牌",
+          "language"
+        ]
+      },
+      {
+        "id": "il-plates",
+        "category": "plates",
+        "titleZh": "全黃底車牌與紅白/藍白路緣",
+        "titleEn": "Yellow Plates & Painted Curbs",
+        "importance": 3,
+        "descriptionZh": "以色列車牌為全黃底搭配左側藍條；市區停車格路緣石常漆成藍白或紅白相間。",
+        "svgId": "plate-uk-nl",
+        "tags": [
+          "黃底車牌",
+          "藍條",
+          "路緣石",
+          "plates"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "400",
+        "isoAlpha2": "JO",
+        "countryNameZh": "約旦",
+        "differenceZh": "以色列路牌有方塊狀希伯來文且車牌為黃底；約旦僅有阿拉伯文與英文且車牌為白底。"
+      }
+    ]
+  },
+  "400": {
+    "isoNumeric": "400",
+    "isoAlpha2": "JO",
+    "nameZh": "約旦",
+    "nameEn": "Jordan",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇯🇴",
+    "coverage": "limited",
+    "coverageNoteZh": "主要公路、安曼、佩特拉與瓦地倫沙漠覆蓋",
+    "tier": "B",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "阿拉伯文 + 英文雙語綠底/棕底路牌（無希伯來文）",
+      "黑色 Gen 4 街景車（部分區域可見黑色車頭）",
+      "沙漠紅岩、米白色石灰岩平頂屋與白底車牌"
+    ],
+    "clues": [
+      {
+        "id": "jo-language",
+        "category": "language",
+        "titleZh": "阿拉伯文雙語綠牌與沙漠紅岩",
+        "titleEn": "Arabic-English Signs & Red Desert",
+        "importance": 3,
+        "descriptionZh": "路牌以阿拉伯文與英文雙語呈現，常見綠底或棕底旅遊指示牌；建築多為米白色矩形石灰岩平頂屋，南部常見紅色沙漠岩石。",
+        "tags": [
+          "阿拉伯文",
+          "沙漠",
+          "紅岩",
+          "language",
+          "environment"
+        ]
+      },
+      {
+        "id": "jo-car-meta",
+        "category": "car_meta",
+        "titleZh": "黑色街景車特徵",
+        "titleEn": "Black Google Car Meta",
+        "importance": 2,
+        "descriptionZh": "約旦多處路段使用黑色塗裝的 Gen 4 街景車，向下看可見亮黑色車體與天線。",
+        "tags": [
+          "黑車",
+          "car_meta"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "376",
+        "isoAlpha2": "IL",
+        "countryNameZh": "以色列",
+        "differenceZh": "約旦沒有希伯來文且為白底車牌；以色列有希伯來文與黃底車牌。"
+      },
+      {
+        "isoNumeric": "784",
+        "isoAlpha2": "AE",
+        "countryNameZh": "阿聯",
+        "differenceZh": "阿聯道路極為寬闊現代且遍布整齊椰棗樹與摩天大樓；約旦多石灰岩山丘與簡樸平頂屋。"
+      }
+    ]
+  },
+  "784": {
+    "isoNumeric": "784",
+    "isoAlpha2": "AE",
+    "nameZh": "阿拉伯聯合大公國",
+    "nameEn": "United Arab Emirates",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇦🇪",
+    "coverage": "limited",
+    "coverageNoteZh": "杜拜、阿布達比、沙迦及主要沙漠高速公路覆蓋",
+    "tier": "B",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "極寬闊的多線道現代沙漠高速公路 + 整齊排列的椰棗樹",
+      "阿拉伯文 + 英文雙語藍/綠路牌（常見 E11 等高速公路編號）",
+      "奢華現代摩天大樓與白色長袍行人"
+    ],
+    "clues": [
+      {
+        "id": "ae-environment",
+        "category": "environment",
+        "titleZh": "現代沙漠高速公路與椰棗樹",
+        "titleEn": "Desert Highways & Date Palms",
+        "importance": 3,
+        "descriptionZh": "平坦金黃沙地搭配極為寬敞、標線清晰的多線道柏油公路，中央分隔島種滿整齊的椰棗樹與現代化路燈。",
+        "tags": [
+          "沙漠",
+          "高速公路",
+          "椰棗樹",
+          "environment"
+        ]
+      },
+      {
+        "id": "ae-language",
+        "category": "language",
+        "titleZh": "阿拉伯文與英文雙語招牌",
+        "titleEn": "Arabic-English Signage",
+        "importance": 2,
+        "descriptionZh": "路牌常使用圓潤字體的英文搭配阿拉伯文，市區可見大量現代玻璃帷幕大樓與阿拉伯式拱門裝飾。",
+        "tags": [
+          "阿拉伯文",
+          "英文",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "400",
+        "isoAlpha2": "JO",
+        "countryNameZh": "約旦",
+        "differenceZh": "阿聯極為平坦現代且多沙丘與摩天樓；約旦多山地丘陵與石造建築。"
+      }
+    ]
+  },
+  "036": {
+    "isoNumeric": "036",
+    "isoAlpha2": "AU",
+    "nameZh": "澳洲",
+    "nameEn": "Australia",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇦🇺",
+    "coverage": "full",
+    "coverageNoteZh": "沿海城市與內陸紅土公路覆蓋極廣",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 全白扁平護柱搭配「單側紅色長條反光片」",
+      "黃色菱形警告標誌（袋鼠/無尾熊）+ 尤加利樹與內陸紅土",
+      "白色實線邊線 + 常見木頭或鐵製細電線桿"
+    ],
+    "clues": [
+      {
+        "id": "au-bollard",
+        "category": "bollards",
+        "titleZh": "澳洲全白扁柱單紅條護柱",
+        "titleEn": "Australian Red-Strip Bollard",
+        "importance": 3,
+        "descriptionZh": "澳洲路邊護柱為全白扁平柱，面向駕駛側貼有「單一條紅色垂直長條反光片」（背面為白色），是區分澳洲與紐西蘭的最快鐵證。",
+        "svgId": "bollard-au",
+        "tags": [
+          "護柱",
+          "bollard",
+          "澳洲",
+          "紅條",
+          "lht"
+        ]
+      },
+      {
+        "id": "au-signs-diamond",
+        "category": "signs",
+        "titleZh": "黃色菱形動物警告牌與黑黃彎道牌",
+        "titleEn": "Yellow Diamond Signs & Chevrons",
+        "importance": 3,
+        "descriptionZh": "使用黃色菱形（鑽石形）警告標誌（如袋鼠圖示）與黑底黃箭頭彎道牌；速限牌為白底黑字圓圈紅框。",
+        "svgId": "sign-diamond-yellow",
+        "tags": [
+          "路標",
+          "菱形",
+          "鑽石",
+          "diamond",
+          "袋鼠",
+          "chevron"
+        ]
+      },
+      {
+        "id": "au-environment",
+        "category": "environment",
+        "titleZh": "尤加利樹與內陸紅土",
+        "titleEn": "Eucalyptus Trees & Red Outback Soil",
+        "importance": 3,
+        "descriptionZh": "樹幹呈淺灰白色的尤加利樹遍布全澳，內陸則呈鮮豔磚紅色土壤與低矮灌木叢。",
+        "tags": [
+          "尤加利樹",
+          "紅土",
+          "靠左行駛",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "554",
+        "isoAlpha2": "NZ",
+        "countryNameZh": "紐西蘭",
+        "differenceZh": "澳洲護柱為單側紅色長條反光片且多尤加利樹與紅土；紐西蘭護柱為頂部一圈紅色反光環且多翠綠牧場與南阿爾卑斯山。"
+      },
+      {
+        "isoNumeric": "710",
+        "isoAlpha2": "ZA",
+        "countryNameZh": "南非",
+        "differenceZh": "南非路邊使用黃色實線邊線；澳洲使用白色實線邊線。"
+      }
+    ]
+  },
+  "554": {
+    "isoNumeric": "554",
+    "isoAlpha2": "NZ",
+    "nameZh": "紐西蘭",
+    "nameEn": "New Zealand",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇳🇿",
+    "coverage": "full",
+    "coverageNoteZh": "南北島主要公路、牧區與山區幾乎全覆蓋",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 全白護柱頂端下方「一圈紅色反光環」",
+      "路邊常見綠底白字或雙線白框路名牌 + 毛利語地名 (Te, Nga, Whangarei)",
+      "翠綠綿羊牧場、銀蕨與雄偉雪山景觀"
+    ],
+    "clues": [
+      {
+        "id": "nz-bollard",
+        "category": "bollards",
+        "titleZh": "紐西蘭紅環頂部護柱",
+        "titleEn": "New Zealand Red-Band Bollard",
+        "importance": 3,
+        "descriptionZh": "紐西蘭白色護柱在頂端下方環繞一圈紅色反光帶（有時帶小圓點反光片），而非澳洲的單側垂直長條。",
+        "svgId": "bollard-nz",
+        "tags": [
+          "護柱",
+          "bollard",
+          "紅環",
+          "lht"
+        ]
+      },
+      {
+        "id": "nz-language",
+        "category": "language",
+        "titleZh": "毛利語地名與綠色路名牌",
+        "titleEn": "Maori Place Names & Green Signs",
+        "importance": 2,
+        "descriptionZh": "地名與路牌常出現毛利語（如 Te, Rotorua, Taupo, Whaka- 等），且鄉間公路旁常有鮮明的黃底黑字速限預告或綠底白字方向牌。",
+        "tags": [
+          "毛利語",
+          "靠左行駛",
+          "牧場",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "036",
+        "isoAlpha2": "AU",
+        "countryNameZh": "澳洲",
+        "differenceZh": "紐西蘭護柱為繞一圈的紅環、地貌翠綠濕潤且無尤加利紅土；澳洲護柱為垂直單側紅條。"
+      }
+    ]
+  },
+  "710": {
+    "isoNumeric": "710",
+    "isoAlpha2": "ZA",
+    "nameZh": "南非",
+    "nameEn": "South Africa",
+    "continent": "africa",
+    "regionZh": "南部非洲",
+    "flagEmoji": "🇿🇦",
+    "coverage": "full",
+    "coverageNoteZh": "全境公路網覆蓋極廣，含第 2、3、4 代街景",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 公路兩側「黃色實線邊線」搭配白色虛線中線",
+      "英文與南非荷蘭文 (Afrikaans: Straat, Pad, Berg) 並用",
+      "白底黑字寬長車牌（依省份有不同背景圖案）與寬廣稀樹草原"
+    ],
+    "clues": [
+      {
+        "id": "za-markings",
+        "category": "markings",
+        "titleZh": "黃色邊線搭配白色中線",
+        "titleEn": "Yellow Outer Edge Lines",
+        "importance": 3,
+        "descriptionZh": "南非公路標準標線為兩側「黃色連續實線邊線」搭配中央白色虛線（與美加相反，與澳洲也不同），配合靠左行駛即可快速鎖定南部非洲。",
+        "tags": [
+          "黃色邊線",
+          "靠左行駛",
+          "lht",
+          "markings"
+        ]
+      },
+      {
+        "id": "za-language",
+        "category": "language",
+        "titleZh": "英文與南非荷蘭文雙語路牌",
+        "titleEn": "English & Afrikaans Signage",
+        "importance": 3,
+        "descriptionZh": "路牌常見類似荷蘭文的 Afrikaans 字彙（如 Straat, Laan, Pad, Uitgang, Pasop），並有大面積稀樹草原、磚牆圍籬與鐵絲網。",
+        "tags": [
+          "南非荷蘭文",
+          "afrikaans",
+          "圍籬",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "036",
+        "isoAlpha2": "AU",
+        "countryNameZh": "南非 vs 澳洲",
+        "differenceZh": "南非公路邊線為黃色實線；澳洲為白色實線且有大量尤加利樹與單紅條護柱。"
+      },
+      {
+        "isoNumeric": "072",
+        "isoAlpha2": "BW",
+        "countryNameZh": "波札那",
+        "differenceZh": "波札那與南非同樣靠左行駛且有黃邊線，但波札那地勢極平、多灌木沙地且無 Afrikaans 路牌。"
+      }
+    ]
+  },
+  "404": {
+    "isoNumeric": "404",
+    "isoAlpha2": "KE",
+    "nameZh": "肯亞",
+    "nameEn": "Kenya",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇰🇪",
+    "coverage": "full",
+    "coverageNoteZh": "奈洛比、蒙巴薩與主要幹道廣泛覆蓋",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "街景車車頭右側裝有「黑色涉水呼吸管 (Snorkel)」",
+      "靠左行駛 (LHT) + 鮮豔紅土與綠意盎然的東非高地",
+      "斯瓦希里語與英文（常見 Safaricom 綠色商店招牌）"
+    ],
+    "clues": [
+      {
+        "id": "ke-car-snorkel",
+        "category": "car_meta",
+        "titleZh": "肯亞街景車右側黑色呼吸管",
+        "titleEn": "Kenya Black Snorkel Meta",
+        "importance": 3,
+        "descriptionZh": "肯亞最著名的 Google Car Meta：向下看向車頭右側 A 柱旁，可見一根垂直向上的黑色涉水呼吸管 (Snorkel)，搭配銀色或黑色車頂架（少數新車無呼吸管）。",
+        "svgId": "car-kenya-snorkel",
+        "tags": [
+          "呼吸管",
+          "snorkel",
+          "街景車",
+          "car_meta",
+          "靠左行駛"
+        ]
+      },
+      {
+        "id": "ke-environment",
+        "category": "environment",
+        "titleZh": "紅土、Safaricom 綠招牌與斯瓦希里語",
+        "titleEn": "Red Soil, Safaricom & Swahili",
+        "importance": 2,
+        "descriptionZh": "路邊常見綠色「M-Pesa / Safaricom」小亭、紅土路肩、金合歡樹，以及白色前牌配黃色後牌的車輛。",
+        "tags": [
+          "紅土",
+          "safaricom",
+          "斯瓦希里語",
+          "environment",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "288",
+        "isoAlpha2": "GH",
+        "countryNameZh": "迦納",
+        "differenceZh": "肯亞是車頭右側黑色呼吸管；迦納是車頂架右前方纏繞黑色絕緣膠帶。"
+      },
+      {
+        "isoNumeric": "800",
+        "isoAlpha2": "UG",
+        "countryNameZh": "烏干達",
+        "differenceZh": "烏干達街景車為白色車頭無呼吸管（主要僅覆蓋坎帕拉周邊）。"
+      }
+    ]
+  },
+  "288": {
+    "isoNumeric": "288",
+    "isoAlpha2": "GH",
+    "nameZh": "迦納",
+    "nameEn": "Ghana",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇬🇭",
+    "coverage": "full",
+    "coverageNoteZh": "全境主要公路與阿克拉、庫馬西等城市覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "街景車車頂架右前方纏繞「黑色絕緣膠帶 (Black Tape)」",
+      "靠右行駛 (RHT) + 英語商業招牌與紅土熱帶植被",
+      "街邊常見黃色計程車與頭頂物品的行人"
+    ],
+    "clues": [
+      {
+        "id": "gh-car-tape",
+        "category": "car_meta",
+        "titleZh": "迦納車頂架右前黑色膠帶",
+        "titleEn": "Ghana Black Tape Roof Rack",
+        "importance": 3,
+        "descriptionZh": "GeoGuessr 最經典的秒殺線索之一：向下看街景車銀色車頂架的右前方支桿，會看到一圈明顯的黑色膠帶 (Black Tape) 纏繞固定。",
+        "svgId": "car-ghana-tape",
+        "tags": [
+          "黑膠帶",
+          "black tape",
+          "車頂架",
+          "街景車",
+          "car_meta"
+        ]
+      },
+      {
+        "id": "gh-environment",
+        "category": "environment",
+        "titleZh": "英語招牌、紅土與西非街景",
+        "titleEn": "English Signs & West African Landscape",
+        "importance": 2,
+        "descriptionZh": "靠右行駛且使用英語看板（常見宗教標語與 MTN 黃色招牌），建築多為水泥磚塊與鐵皮屋頂，土壤呈紅褐色。",
+        "tags": [
+          "英文",
+          "紅土",
+          "靠右行駛",
+          "rht",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "686",
+        "isoAlpha2": "SN",
+        "countryNameZh": "塞內加爾",
+        "differenceZh": "迦納車頂架右前有黑膠帶且使用英文；塞內加爾無黑膠帶、有天空裂縫 (Sky Rift) 且使用法文。"
+      },
+      {
+        "isoNumeric": "566",
+        "isoAlpha2": "NG",
+        "countryNameZh": "奈及利亞",
+        "differenceZh": "奈及利亞後方常有警車跟隨且車牌為黃色；迦納則有標誌性的黑膠帶車頂架。"
+      }
+    ]
+  },
+  "566": {
+    "isoNumeric": "566",
+    "isoAlpha2": "NG",
+    "nameZh": "奈及利亞",
+    "nameEn": "Nigeria",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇳🇬",
+    "coverage": "limited",
+    "coverageNoteZh": "拉哥斯、阿布賈與南部主要城市公路覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "後方常有「白色或深色警車/護衛車跟隨 (Follow Car)」",
+      "靠右行駛 (RHT) + 英語招牌與白底/黃底車牌",
+      "街頭常見黃色巴士 (Danfo) 與紅色土壤"
+    ],
+    "clues": [
+      {
+        "id": "ng-car-follow",
+        "category": "car_meta",
+        "titleZh": "護衛警車跟隨 (Follow Car)",
+        "titleEn": "Nigeria Follow Car Meta",
+        "importance": 3,
+        "descriptionZh": "在奈及利亞街景向後轉，經常能看見一輛帶有警示燈的警車或安全護衛車緊跟在街景車後方行駛，搭配較高大的視野車體。",
+        "svgId": "car-follow",
+        "tags": [
+          "跟車",
+          "follow car",
+          "警車",
+          "car_meta",
+          "rht"
+        ]
+      },
+      {
+        "id": "ng-environment",
+        "category": "environment",
+        "titleZh": "英語看板與黃色巴士",
+        "titleEn": "English Signs & Yellow Buses",
+        "importance": 2,
+        "descriptionZh": "城市內滿街鮮黃色條紋的廂型巴士 (Danfo) 與大量英語廣告牌，車牌白底但商用車常為紅字或黃底。",
+        "tags": [
+          "英文",
+          "黃色巴士",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "288",
+        "isoAlpha2": "GH",
+        "countryNameZh": "迦納",
+        "differenceZh": "奈及利亞後方常有護衛警車跟隨；迦納則是車頂架右前方有黑膠帶。"
+      }
+    ]
+  },
+  "686": {
+    "isoNumeric": "686",
+    "isoAlpha2": "SN",
+    "nameZh": "塞內加爾",
+    "nameEn": "Senegal",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇸🇳",
+    "coverage": "full",
+    "coverageNoteZh": "達卡與全國主要幹道廣泛覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "銀色車頂架（無黑膠帶）+ 偶見天空拼接裂縫 (Sky Rift)",
+      "法語招牌（Boutique, Pharmacie）+ 靠右行駛",
+      "乾燥沙地、猴麵包樹 (Baobab) 與藍色/白色計程車"
+    ],
+    "clues": [
+      {
+        "id": "sn-car-meta",
+        "category": "car_meta",
+        "titleZh": "無膠帶銀色車頂架與天空裂縫",
+        "titleEn": "Silver Rack & Sky Rift",
+        "importance": 3,
+        "descriptionZh": "塞內加爾與迦納同為銀色車頂架，但塞內加爾右前方「沒有」黑色膠帶，且抬頭看天空常出現一條明顯的攝影機拼接裂縫 (Sky Rift)。",
+        "tags": [
+          "車頂架",
+          "sky rift",
+          "car_meta",
+          "rht"
+        ]
+      },
+      {
+        "id": "sn-language-env",
+        "category": "language",
+        "titleZh": "法語招牌與猴麵包樹",
+        "titleEn": "French Signs & Baobab Trees",
+        "importance": 3,
+        "descriptionZh": "使用法語看板，地貌較迦納更為乾燥偏沙黃色，鄉間常見粗壯的猴麵包樹與未鋪柏油的沙土路肩。",
+        "tags": [
+          "法語",
+          "猴麵包樹",
+          "沙地",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "288",
+        "isoAlpha2": "GH",
+        "countryNameZh": "迦納",
+        "differenceZh": "塞內加爾使用法語且車頂架無黑膠帶；迦納使用英語且右前架有黑膠帶。"
+      }
+    ]
+  },
+  "788": {
+    "isoNumeric": "788",
+    "isoAlpha2": "TN",
+    "nameZh": "突尼西亞",
+    "nameEn": "Tunisia",
+    "continent": "africa",
+    "regionZh": "北部非洲",
+    "flagEmoji": "🇹🇳",
+    "coverage": "full",
+    "coverageNoteZh": "全國主要城市與公路網覆蓋完整",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "阿拉伯文 + 法語「雙語並列」路牌（北非唯一官方街景國）",
+      "部分路段後方有黑色/白色警車跟隨 (Follow Car)",
+      "白牆藍窗地中海建築、橄欖樹園與黑底白字短車牌"
+    ],
+    "clues": [
+      {
+        "id": "tn-language",
+        "category": "language",
+        "titleZh": "阿拉伯文與法語雙語看板",
+        "titleEn": "Arabic-French Bilingual Signs",
+        "importance": 3,
+        "descriptionZh": "突尼西亞為北非唯一擁有廣泛官方街景的國家，路牌與商店招牌皆同時使用阿拉伯文與法語。",
+        "tags": [
+          "阿拉伯文",
+          "法語",
+          "北非",
+          "language"
+        ]
+      },
+      {
+        "id": "tn-car-env",
+        "category": "car_meta",
+        "titleZh": "跟隨車與地中海橄欖樹地貌",
+        "titleEn": "Follow Car & Olive Groves",
+        "importance": 2,
+        "descriptionZh": "部分路段後方有護衛車跟隨；鄉間遍布整齊的橄欖樹與乾燥黃土，車輛多懸掛黑底白字車牌。",
+        "svgId": "car-follow",
+        "tags": [
+          "跟車",
+          "follow car",
+          "橄欖樹",
+          "car_meta",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "400",
+        "isoAlpha2": "JO",
+        "countryNameZh": "約旦",
+        "differenceZh": "突尼西亞使用阿拉伯文 + 法語雙語且多橄欖樹；約旦使用阿拉伯文 + 英文雙語。"
+      }
+    ]
+  },
+  "826": {
+    "isoNumeric": "826",
+    "isoAlpha2": "GB",
+    "nameZh": "英國",
+    "nameEn": "United Kingdom",
+    "continent": "europe",
+    "regionZh": "西歐 / 不列顛群島",
+    "flagEmoji": "🇬🇧",
+    "coverage": "full",
+    "coverageNoteZh": "英格蘭、蘇格蘭、威爾斯與北愛爾蘭全境覆蓋極高",
+    "tier": "S",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 「前白後黃」雙色車牌",
+      "路邊禁止停車「雙黃線 / 雙紅線」+ 之字形白色斑馬線",
+      "紅磚排屋、黑色路燈桿與英式圓環 (Roundabout)"
+    ],
+    "clues": [
+      {
+        "id": "gb-plates",
+        "category": "plates",
+        "titleZh": "前白後黃車牌",
+        "titleEn": "White Front / Yellow Rear Plates",
+        "importance": 3,
+        "descriptionZh": "英國規定所有汽車前車牌為白底黑字、後車牌為全黃底黑字（愛爾蘭則是前後皆白），在車流中極易辨認。",
+        "svgId": "plate-uk-nl",
+        "tags": [
+          "黃牌",
+          "前白後黃",
+          "車牌",
+          "plates",
+          "lht"
+        ]
+      },
+      {
+        "id": "gb-markings",
+        "category": "markings",
+        "titleZh": "雙黃禁停線與英式斑馬線",
+        "titleEn": "Double Yellow Lines & Zig-Zag Crossings",
+        "importance": 3,
+        "descriptionZh": "街道兩側常畫有連續雙黃線（禁止停車），斑馬線前後有之字形 (Zig-Zag) 白色折線與黃色發光球燈 (Belisha Beacon)。",
+        "tags": [
+          "雙黃線",
+          "斑馬線",
+          "靠左行駛",
+          "markings",
+          "lht"
+        ]
+      },
+      {
+        "id": "gb-environment",
+        "category": "environment",
+        "titleZh": "紅磚排屋與三角形警告牌",
+        "titleEn": "Red Brick Terraces & Warning Triangles",
+        "importance": 2,
+        "descriptionZh": "使用歐式紅框白底三角形警告牌（非愛爾蘭的黃菱形），城鎮多紅磚連棟排屋 (Terraced Houses) 與純英文路牌。",
+        "tags": [
+          "紅磚",
+          "排屋",
+          "英文",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "372",
+        "isoAlpha2": "IE",
+        "countryNameZh": "愛爾蘭",
+        "differenceZh": "英國後牌全黃且用紅框白三角警告牌；愛爾蘭前後皆白牌、使用黃色菱形警告牌且有愛爾蘭語雙語路牌。"
+      },
+      {
+        "isoNumeric": "528",
+        "isoAlpha2": "NL",
+        "countryNameZh": "荷蘭",
+        "differenceZh": "荷蘭靠右行駛且前後皆全黃車牌；英國靠左行駛且僅後牌全黃。"
+      }
+    ]
+  },
+  "372": {
+    "isoNumeric": "372",
+    "isoAlpha2": "IE",
+    "nameZh": "愛爾蘭",
+    "nameEn": "Ireland",
+    "continent": "europe",
+    "regionZh": "西歐 / 不列顛群島",
+    "flagEmoji": "🇮🇪",
+    "coverage": "full",
+    "coverageNoteZh": "全國城鎮與鄉間道路廣泛覆蓋",
+    "tier": "A",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) + 全歐洲唯一使用「黃色菱形警告標誌」的國家",
+      "英文 + 愛爾蘭蓋爾語（斜體）雙語路牌",
+      "前後皆白底藍條車牌 + 鄉間公路「黃色虛線邊線」"
+    ],
+    "clues": [
+      {
+        "id": "ie-signs-diamond",
+        "category": "signs",
+        "titleZh": "全歐唯一黃色菱形警告標誌",
+        "titleEn": "Yellow Diamond Warning Signs (Unique in EU)",
+        "importance": 3,
+        "descriptionZh": "愛爾蘭是歐洲唯一採用美澳式「黃色菱形（鑽石形）警告標誌」而非紅框白三角的國家，結合靠左行駛可 100% 秒殺。",
+        "svgId": "sign-diamond-yellow",
+        "tags": [
+          "黃色菱形",
+          "鑽石",
+          "diamond",
+          "路標",
+          "lht",
+          "signs"
+        ]
+      },
+      {
+        "id": "ie-language",
+        "category": "language",
+        "titleZh": "英文與愛爾蘭語雙語路牌",
+        "titleEn": "Bilingual English-Irish Signs",
+        "importance": 3,
+        "descriptionZh": "方向牌通常上方為斜體愛爾蘭蓋爾語（如 Baile Átha Cliath），下方為大寫英文；道路兩側常見黃色長虛線邊線。",
+        "tags": [
+          "愛爾蘭語",
+          "雙語",
+          "黃虛線",
+          "language",
+          "markings"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "826",
+        "isoAlpha2": "GB",
+        "countryNameZh": "英國",
+        "differenceZh": "愛爾蘭使用黃色菱形警告牌、前後白底車牌與雙語路牌；英國使用紅框白三角與後黃車牌。"
+      }
+    ]
+  },
+  "250": {
+    "isoNumeric": "250",
+    "isoAlpha2": "FR",
+    "nameZh": "法國",
+    "nameEn": "France",
+    "continent": "europe",
+    "regionZh": "西歐",
+    "flagEmoji": "🇫🇷",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋極高，含科西嘉島與海外省",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "水泥電線桿中段釘有「藍底白字 / 白底藍框小鐵牌」",
+      "全白圓柱護柱（常有藍色頂端或紅色反光環）",
+      "法語路牌（Rue, Avenue, D/N 編號）+ 黃底優先路權菱形標誌"
+    ],
+    "clues": [
+      {
+        "id": "fr-pole-blue",
+        "category": "poles",
+        "titleZh": "法國藍白識別鐵牌電線桿",
+        "titleEn": "France Blue-Tag Concrete Pole",
+        "importance": 3,
+        "descriptionZh": "法國水泥電線桿頂端常有小孔，中段幾乎必釘一塊藍色或白色小型矩形識別鐵牌，是辨識法國最快特徵之一。",
+        "svgId": "pole-fr-blue",
+        "tags": [
+          "電線桿",
+          "藍牌",
+          "pole",
+          "france"
+        ]
+      },
+      {
+        "id": "fr-bollard",
+        "category": "bollards",
+        "titleZh": "法國白圓柱紅環護柱",
+        "titleEn": "France Cylindrical Red-Band Bollard",
+        "importance": 3,
+        "descriptionZh": "路邊常見圓柱形全白護柱，中上段有一圈紅色反光環（有時頂端呈藍色），搭配黃底白框優先路權菱形標誌。",
+        "svgId": "bollard-fr",
+        "tags": [
+          "護柱",
+          "bollard",
+          "紅環",
+          "菱形",
+          "diamond"
+        ]
+      },
+      {
+        "id": "fr-plates-signs",
+        "category": "signs",
+        "titleZh": "優先路權菱形與法文指示牌",
+        "titleEn": "Priority Diamond & French Signs",
+        "importance": 2,
+        "descriptionZh": "十字路口常見黃底白框「優先路權菱形 (Priority Road)」；省道編號牌頂端為黃色寫著 D 號（如 D940）。",
+        "svgId": "sign-eu-priority-diamond",
+        "tags": [
+          "優先路權",
+          "菱形",
+          "鑽石",
+          "diamond",
+          "法文",
+          "signs"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "056",
+        "isoAlpha2": "BE",
+        "countryNameZh": "比利時",
+        "differenceZh": "法國車牌為黑字白底左藍條、電線桿有藍白鐵牌；比利時車牌為全歐唯一的紅字白底。"
+      },
+      {
+        "isoNumeric": "724",
+        "isoAlpha2": "ES",
+        "countryNameZh": "西班牙",
+        "differenceZh": "西班牙行人穿越標誌有 8 條線且多乾燥紅土與黃黑電線桿牌；法國電線桿為藍白鐵牌。"
+      }
+    ]
+  },
+  "276": {
+    "isoNumeric": "276",
+    "isoAlpha2": "DE",
+    "nameZh": "德國",
+    "nameEn": "Germany",
+    "continent": "europe",
+    "regionZh": "西歐 / 中歐",
+    "flagEmoji": "🇩🇪",
+    "coverage": "full",
+    "coverageNoteZh": "2023 年後全面更新為最新 Gen 4 高清街景，覆蓋全德城鄉",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "白柱黑斜頂護柱 + 內嵌「白色方形小反光片」（對比奧地利橘長條）",
+      "黃底黑字長方形城鎮入口/方向路牌 + 德文（Straße, ä/ö/ü/ß）",
+      "整潔紅瓦斜屋頂與最新 Gen 4 高解析畫質"
+    ],
+    "clues": [
+      {
+        "id": "de-bollard",
+        "category": "bollards",
+        "titleZh": "德國黑斜頂白方反光護柱",
+        "titleEn": "Germany White-Square Bollard",
+        "importance": 3,
+        "descriptionZh": "德國護柱為白色扁柱帶黑色斜切頂部，黑色區域內嵌一顆「白色小正方形」反光片（側面為雙圓點），藉此與奧地利的長條橘色反光片區分。",
+        "svgId": "bollard-de-at",
+        "tags": [
+          "護柱",
+          "bollard",
+          "德國",
+          "黑斜頂"
+        ]
+      },
+      {
+        "id": "de-language-signs",
+        "category": "language",
+        "titleZh": "德文特殊字母 ß 與黃底路牌",
+        "titleEn": "German Script (ß) & Yellow City Signs",
+        "importance": 3,
+        "descriptionZh": "城鎮入口與一般公路方向牌為鮮明「黃底黑字」，街道常見「-straße / -weg」字尾與變音字母 ä, ö, ü, ß，路口常見優先路權黃菱形。",
+        "svgId": "sign-eu-priority-diamond",
+        "tags": [
+          "德文",
+          "ß",
+          "黃底路牌",
+          "菱形",
+          "diamond",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "040",
+        "isoAlpha2": "AT",
+        "countryNameZh": "奧地利",
+        "differenceZh": "德國護柱為白色小方反光片且方向牌多黃底；奧地利護柱為橘紅長條反光片且方向牌多白底或綠底。"
+      },
+      {
+        "isoNumeric": "756",
+        "isoAlpha2": "CH",
+        "countryNameZh": "瑞士",
+        "differenceZh": "瑞士多為低視角 (Low Cam)、使用黃色斑馬線與極短小車牌。"
+      }
+    ]
+  },
+  "724": {
+    "isoNumeric": "724",
+    "isoAlpha2": "ES",
+    "nameZh": "西班牙",
+    "nameEn": "Spain",
+    "continent": "europe",
+    "regionZh": "南歐 / 伊比利半島",
+    "flagEmoji": "🇪🇸",
+    "coverage": "full",
+    "coverageNoteZh": "伊比利半島、巴利阿里與加那利群島覆蓋極廣",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "藍色行人穿越標誌內部固定有「8 條白色斑馬線條紋」",
+      "乾燥地中海紅土與橄欖樹 + 米白色平頂或紅瓦建築",
+      "西班牙文（Calle, Plaza, ñ）與加泰隆尼亞/巴斯克語雙語路牌"
+    ],
+    "clues": [
+      {
+        "id": "es-sign-pedestrian",
+        "category": "signs",
+        "titleZh": "8 條槓行人穿越標誌",
+        "titleEn": "8-Stripe Pedestrian Sign",
+        "importance": 3,
+        "descriptionZh": "西班牙藍色行人穿越標誌下方畫有整整 8 條白色斑馬線條紋（義大利與瑞典為 5 條、瑞士為 7 條），是歐洲最實用的秒殺細節之一。",
+        "svgId": "sign-pedestrian-stripes",
+        "tags": [
+          "行人標誌",
+          "8條",
+          "pedestrian",
+          "signs"
+        ]
+      },
+      {
+        "id": "es-language-env",
+        "category": "environment",
+        "titleZh": "西班牙文、歐盟藍條車牌與紅土橄欖園",
+        "titleEn": "Spanish Signs, EU Plates & Olive Groves",
+        "importance": 3,
+        "descriptionZh": "常見西班牙文（Calle, Avenida, ñ），歐盟白底左藍條車牌，郊區多磚紅色乾燥土壤、橄欖樹與黃黑條紋電線桿警示牌。",
+        "svgId": "plate-eu-blue",
+        "tags": [
+          "西班牙文",
+          "藍條車牌",
+          "紅土",
+          "橄欖樹",
+          "environment",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "620",
+        "isoAlpha2": "PT",
+        "countryNameZh": "葡萄牙",
+        "differenceZh": "葡萄牙早期車牌右側多一條黃條、路牌使用葡萄牙語 (Rua, ão, ç) 且常見藍白瓷磚與鵝卵石路。"
+      },
+      {
+        "isoNumeric": "380",
+        "isoAlpha2": "IT",
+        "countryNameZh": "義大利",
+        "differenceZh": "義大利車牌左右雙藍條且行人標誌為 5 條槓；西班牙為單左藍條與 8 條槓。"
+      }
+    ]
+  },
+  "620": {
+    "isoNumeric": "620",
+    "isoAlpha2": "PT",
+    "nameZh": "葡萄牙",
+    "nameEn": "Portugal",
+    "continent": "europe",
+    "regionZh": "南歐 / 伊比利半島",
+    "flagEmoji": "🇵🇹",
+    "coverage": "full",
+    "coverageNoteZh": "本土與亞速爾、馬德拉群島覆蓋完整",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "早期車牌「左側藍條 + 右側黃條」（歐盟唯一右黃條車牌）",
+      "梯形鏤空水泥電線桿 + 藍白花磚 (Azulejos) 與鵝卵石路",
+      "葡萄牙語（Rua, Praça, ão, ç, lh）"
+    ],
+    "clues": [
+      {
+        "id": "pt-plates-poles",
+        "category": "plates",
+        "titleZh": "右黃條車牌與階梯狀電線桿",
+        "titleEn": "Right-Yellow-Strip Plates & Ladder Poles",
+        "importance": 3,
+        "descriptionZh": "較早期葡萄牙車牌左側為歐盟藍條、右側還有一條黃色條紋；此外郊區常見類似巴西的梯形雙柱/鏤空水泥電線桿。",
+        "svgId": "pole-br-ladder",
+        "tags": [
+          "右黃條",
+          "車牌",
+          "梯形桿",
+          "ladder pole",
+          "plates",
+          "poles"
+        ]
+      },
+      {
+        "id": "pt-language-env",
+        "category": "environment",
+        "titleZh": "葡萄牙語與藍白瓷磚建築",
+        "titleEn": "Portuguese & Azulejo Tiles",
+        "importance": 3,
+        "descriptionZh": "建築外牆常見藍白花紋瓷磚與黑白石子拼花人行道，路牌使用葡萄牙語（Rua, Avenida, ão, ç）。",
+        "tags": [
+          "葡萄牙語",
+          "瓷磚",
+          "鵝卵石",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "724",
+        "isoAlpha2": "ES",
+        "countryNameZh": "西班牙",
+        "differenceZh": "葡萄牙語含 ão/ç 且城鎮多瓷磚、鵝卵石與右黃條車牌；西班牙語為 Calle/ñ 且行人牌 8 條槓。"
+      },
+      {
+        "isoNumeric": "076",
+        "isoAlpha2": "BR",
+        "countryNameZh": "巴西",
+        "differenceZh": "巴西電線桿也呈梯形且說葡語，但葡萄牙有歐盟藍條車牌、歐洲路標與紅瓦歐式建築。"
+      }
+    ]
+  },
+  "380": {
+    "isoNumeric": "380",
+    "isoAlpha2": "IT",
+    "nameZh": "義大利",
+    "nameEn": "Italy",
+    "continent": "europe",
+    "regionZh": "南歐",
+    "flagEmoji": "🇮🇹",
+    "coverage": "full",
+    "coverageNoteZh": "本土、西西里島與薩丁尼亞島覆蓋極高",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "白底「左右雙藍條」車牌（且前車牌明顯較短窄）",
+      "白柱黑頂、帶有「斜向紅色反光片」的護柱",
+      "義大利文（Via, Piazza）+ 5 條槓行人穿越標誌"
+    ],
+    "clues": [
+      {
+        "id": "it-plates",
+        "category": "plates",
+        "titleZh": "左右雙藍條短前車牌",
+        "titleEn": "Double Blue-Strip Plates",
+        "importance": 3,
+        "descriptionZh": "義大利車牌左右兩側皆有藍色條紋，且前車牌寬度比一般歐盟車牌更短（僅阿爾巴尼亞也有類似雙藍條，但阿爾巴尼亞多有天線裂縫或不同文字）。",
+        "svgId": "plate-it-al",
+        "tags": [
+          "雙藍條",
+          "車牌",
+          "plates",
+          "italy"
+        ]
+      },
+      {
+        "id": "it-bollard",
+        "category": "bollards",
+        "titleZh": "義大利黑頂斜紅反光護柱",
+        "titleEn": "Italy Angled-Red Bollard",
+        "importance": 3,
+        "descriptionZh": "白柱上方為黑色頂部，中間嵌有一片傾斜角度的紅色長方形反光片（側面或背面有時為白色）。",
+        "svgId": "bollard-it",
+        "tags": [
+          "護柱",
+          "bollard",
+          "斜紅片"
+        ]
+      },
+      {
+        "id": "it-language",
+        "category": "language",
+        "titleZh": "義大利文街道牌與 5 條槓行人牌",
+        "titleEn": "Italian Streets & 5-Stripe Sign",
+        "importance": 2,
+        "descriptionZh": "街道牌常見「Via」、「Piazza」、「Viale」，行人穿越標誌內有 5 條白線，城鎮多暖黃褐色灰泥牆與綠色百葉窗。",
+        "svgId": "sign-pedestrian-stripes",
+        "tags": [
+          "義大利文",
+          "Via",
+          "5條",
+          "language",
+          "signs"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "008",
+        "isoAlpha2": "AL",
+        "countryNameZh": "阿爾巴尼亞",
+        "differenceZh": "阿爾巴尼亞也有雙藍條車牌，但使用阿爾巴尼亞語 (Rruga, ë, ç) 且經常出現天空裂縫 (Sky Rift)。"
+      },
+      {
+        "isoNumeric": "724",
+        "isoAlpha2": "ES",
+        "countryNameZh": "西班牙",
+        "differenceZh": "義大利為雙藍條車牌與 5 條槓行人牌；西班牙為單左藍條與 8 條槓。"
+      }
+    ]
+  },
+  "528": {
+    "isoNumeric": "528",
+    "isoAlpha2": "NL",
+    "nameZh": "荷蘭",
+    "nameEn": "Netherlands",
+    "continent": "europe",
+    "regionZh": "西歐",
+    "flagEmoji": "🇳🇱",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋率極高，含多數單車道與運河旁小路",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "前後皆為「全黃底 + 左藍條」車牌（靠右行駛）",
+      "極度平坦的地勢 + 紅色柏油/紅磚鋪面的專用單車道 (Fietspad)",
+      "荷蘭文（Straat, Weg, ij 雙字母）與整齊紅磚屋"
+    ],
+    "clues": [
+      {
+        "id": "nl-plates",
+        "category": "plates",
+        "titleZh": "前後全黃底左藍條車牌",
+        "titleEn": "All-Yellow EU Plates",
+        "importance": 3,
+        "descriptionZh": "荷蘭所有一般汽車前後車牌皆為鮮黃色底搭配左側歐盟藍條（盧森堡亦為黃牌但無紅色單車道與極平坦運河景觀）。",
+        "svgId": "plate-uk-nl",
+        "tags": [
+          "黃牌",
+          "藍條",
+          "車牌",
+          "plates"
+        ]
+      },
+      {
+        "id": "nl-environment",
+        "category": "environment",
+        "titleZh": "紅色單車道與極平坦運河景觀",
+        "titleEn": "Red Bike Paths & Flat Canals",
+        "importance": 3,
+        "descriptionZh": "公路旁幾乎標配磚紅色專用單車道，地平線毫無山丘起伏，常見藍底白字長方形路名牌與荷蘭文（ij, aa, oo）。",
+        "tags": [
+          "單車道",
+          "運河",
+          "平坦",
+          "荷蘭文",
+          "environment",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "056",
+        "isoAlpha2": "BE",
+        "countryNameZh": "比利時",
+        "differenceZh": "荷蘭為全黃車牌與紅色單車道；比利時為白底紅字車牌且常有黃色大型路燈桿。"
+      },
+      {
+        "isoNumeric": "826",
+        "isoAlpha2": "GB",
+        "countryNameZh": "英國",
+        "differenceZh": "荷蘭靠右行駛且前牌也是黃色；英國靠左行駛且前牌為白色。"
+      }
+    ]
+  },
+  "056": {
+    "isoNumeric": "056",
+    "isoAlpha2": "BE",
+    "nameZh": "比利時",
+    "nameEn": "Belgium",
+    "continent": "europe",
+    "regionZh": "西歐",
+    "flagEmoji": "🇧🇪",
+    "coverage": "full",
+    "coverageNoteZh": "法蘭德斯、瓦隆與布魯塞爾全境覆蓋極高",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "全歐盟唯一使用「白底紅字 + 左藍條」車牌",
+      "荷蘭語 + 法語雙語路牌（北部荷語、南部法語、布魯塞爾雙語）",
+      "高速公路與幹道常見橙黃色光澤的大型雙臂路燈桿"
+    ],
+    "clues": [
+      {
+        "id": "be-plates",
+        "category": "plates",
+        "titleZh": "比利時白底紅字車牌",
+        "titleEn": "Belgium Red-Text License Plate",
+        "importance": 3,
+        "descriptionZh": "比利時是歐洲唯一全國普遍使用「白底紅字」車牌的國家，即使在 Google 模糊後仍可清楚看出車牌內部的紅色長條輪廓。",
+        "svgId": "plate-be-red",
+        "tags": [
+          "紅字車牌",
+          "藍條",
+          "車牌",
+          "plates"
+        ]
+      },
+      {
+        "id": "be-language-env",
+        "category": "environment",
+        "titleZh": "雙語路牌與深色磚造建築",
+        "titleEn": "Bilingual Signs & Belgian Brick",
+        "importance": 2,
+        "descriptionZh": "街道常見雙語路牌（如 Bruxelles / Brussel），建築常為深褐色或紅褐色磚牆搭配黑色屋瓦，路邊護柱為白底橘/紅反光。",
+        "tags": [
+          "雙語",
+          "荷蘭語",
+          "法語",
+          "environment",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "528",
+        "isoAlpha2": "NL",
+        "countryNameZh": "荷蘭",
+        "differenceZh": "比利時車牌為白底紅字；荷蘭車牌為全黃底黑字。"
+      },
+      {
+        "isoNumeric": "250",
+        "isoAlpha2": "FR",
+        "countryNameZh": "法國",
+        "differenceZh": "比利時為紅字車牌且無藍白電線桿鐵牌；法國為黑字車牌與藍白鐵牌電線桿。"
+      }
+    ]
+  },
+  "756": {
+    "isoNumeric": "756",
+    "isoAlpha2": "CH",
+    "nameZh": "瑞士",
+    "nameEn": "Switzerland",
+    "continent": "europe",
+    "regionZh": "中歐 / 西歐",
+    "flagEmoji": "🇨🇭",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋極高，含多數阿爾卑斯山隘口與村莊",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "低矮攝影機視角 (Low Cam) + 極為短小的白底前車牌",
+      "鮮黃色斑馬線（歐洲少數非白色斑馬線）",
+      "阿爾卑斯木屋、雪山與德/法/義三語區路牌"
+    ],
+    "clues": [
+      {
+        "id": "ch-car-plates",
+        "category": "car_meta",
+        "titleZh": "低矮街景視角與極短前車牌",
+        "titleEn": "Low Cam & Tiny Front Plate",
+        "importance": 3,
+        "descriptionZh": "瑞士街景攝影機架設高度明顯低於歐洲鄰國 (Low Cam)，常可看見前方大片模糊車頭或較低的圍欄視角；前車牌則比歐盟車牌短一半以上且無藍條。",
+        "tags": [
+          "low cam",
+          "短車牌",
+          "car_meta",
+          "plates"
+        ]
+      },
+      {
+        "id": "ch-markings",
+        "category": "markings",
+        "titleZh": "黃色斑馬線與 7 條槓行人牌",
+        "titleEn": "Yellow Crosswalks & 7-Stripe Sign",
+        "importance": 3,
+        "descriptionZh": "瑞士斑馬線幾乎全為鮮黃色條紋（而非白色），藍底行人穿越標誌內部則有 7 條白色條紋。",
+        "svgId": "sign-pedestrian-stripes",
+        "tags": [
+          "黃色斑馬線",
+          "7條",
+          "markings",
+          "signs"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "040",
+        "isoAlpha2": "AT",
+        "countryNameZh": "奧地利",
+        "differenceZh": "瑞士使用低視角攝影機、黃色斑馬線與超短無藍條車牌；奧地利為一般視角、白色斑馬線與歐盟藍條車牌。"
+      }
+    ]
+  },
+  "040": {
+    "isoNumeric": "040",
+    "isoAlpha2": "AT",
+    "nameZh": "奧地利",
+    "nameEn": "Austria",
+    "continent": "europe",
+    "regionZh": "中歐",
+    "flagEmoji": "🇦🇹",
+    "coverage": "full",
+    "coverageNoteZh": "主要城市、阿爾卑斯山谷與公路廣泛覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "白柱黑斜頂護柱，黑色區內嵌「橘紅色長條反光片」",
+      "白底黑字或綠底白字方向牌（德國為黃底黑字）",
+      "德文招牌 + 歐盟藍條車牌 + 阿爾卑斯山景"
+    ],
+    "clues": [
+      {
+        "id": "at-bollard",
+        "category": "bollards",
+        "titleZh": "奧地利黑斜頂橘紅長條護柱",
+        "titleEn": "Austria Orange-Bar Bollard",
+        "importance": 3,
+        "descriptionZh": "外型與德國同樣是白柱黑斜頂，但奧地利在黑色斜面上嵌的是一條垂直「橘紅色長條反光片」，一眼即可與德國的白方反光片區分。",
+        "svgId": "bollard-de-at",
+        "tags": [
+          "護柱",
+          "bollard",
+          "橘色",
+          "奧地利"
+        ]
+      },
+      {
+        "id": "at-signs-lang",
+        "category": "signs",
+        "titleZh": "白/綠底路牌與德語環境",
+        "titleEn": "White/Green Signs & German Script",
+        "importance": 2,
+        "descriptionZh": "奧地利一般道路方向牌多為白底藍框或白底黑字（城鎮牌常白底藍字），不同於德國的黃底；路口常見優先路權黃菱形。",
+        "svgId": "sign-eu-priority-diamond",
+        "tags": [
+          "德文",
+          "路牌",
+          "菱形",
+          "diamond",
+          "signs"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "276",
+        "isoAlpha2": "DE",
+        "countryNameZh": "德國",
+        "differenceZh": "奧地利護柱為橘紅長條反光且方向牌白底；德國護柱為白方反光且城鎮方向牌為黃底。"
+      }
+    ]
+  },
+  "616": {
+    "isoNumeric": "616",
+    "isoAlpha2": "PL",
+    "nameZh": "波蘭",
+    "nameEn": "Poland",
+    "continent": "europe",
+    "regionZh": "中歐 / 東歐",
+    "flagEmoji": "🇵🇱",
+    "coverage": "full",
+    "coverageNoteZh": "全境城鎮與鄉村道路覆蓋極為完整",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "帶長條鏤空孔洞的水泥電線桿 (Holey Pole)",
+      "全白護柱上繞「紅色水平橫帶 + 黑色道路編號數字」",
+      "波蘭文（大量 ł, ą, ę, ś, ć, ź, ż, cz, sz, w）"
+    ],
+    "clues": [
+      {
+        "id": "pl-bollard",
+        "category": "bollards",
+        "titleZh": "波蘭紅帶黑字護柱",
+        "titleEn": "Poland Red-Band & Number Bollard",
+        "importance": 3,
+        "descriptionZh": "波蘭路邊護柱為白柱上方一條紅色水平反光帶，下方通常印有黑色粗體的道路編號數字與里程數，極具辨識度。",
+        "svgId": "bollard-pl",
+        "tags": [
+          "護柱",
+          "bollard",
+          "波蘭",
+          "紅帶"
+        ]
+      },
+      {
+        "id": "pl-pole-holey",
+        "category": "poles",
+        "titleZh": "波蘭鏤空孔洞水泥電線桿 (Holey Pole)",
+        "titleEn": "Poland Holey Concrete Pole",
+        "importance": 3,
+        "descriptionZh": "波蘭郊區與農村極為常見整根帶有規則矩形或圓形鏤空孔洞的預鑄水泥電線桿。",
+        "svgId": "pole-eu-holey",
+        "tags": [
+          "電線桿",
+          "holey",
+          "孔洞",
+          "poles"
+        ]
+      },
+      {
+        "id": "pl-language",
+        "category": "language",
+        "titleZh": "波蘭文斜槓 L (ł) 與子音連綴",
+        "titleEn": "Polish Script (ł, cz, sz)",
+        "importance": 3,
+        "descriptionZh": "波蘭文最明顯的特徵是帶斜槓的「ł / Ł」、鼻音尾鉤「ą, ę」，以及高頻出現的「cz, sz, rz, w」組合（如 Ulica）。",
+        "tags": [
+          "波蘭文",
+          "ł",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "642",
+        "isoAlpha2": "RO",
+        "countryNameZh": "羅馬尼亞",
+        "differenceZh": "羅馬尼亞孔洞桿底部常刷白漆且使用羅馬尼亞文 (ă, ș, ț)；波蘭護柱有紅帶黑字且使用 ł。"
+      },
+      {
+        "isoNumeric": "203",
+        "isoAlpha2": "CZ",
+        "countryNameZh": "捷克",
+        "differenceZh": "捷克護柱為黑頂雙橘條且文字含 ř/ě/ů；波蘭護柱為紅帶黑字且文字含 ł。"
+      }
+    ]
+  },
+  "203": {
+    "isoNumeric": "203",
+    "isoAlpha2": "CZ",
+    "nameZh": "捷克",
+    "nameEn": "Czechia",
+    "continent": "europe",
+    "regionZh": "中歐",
+    "flagEmoji": "🇨🇿",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋極高",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "白柱黑斜頂 + 「兩條橘色水平反光條」護柱（與斯洛伐克共用）",
+      "藍底白字外加紅邊的街道名牌 / 白底黑字紅框城鎮牌",
+      "捷克文（特有帶倒鉤的 ř, ě 與帶小圓圈的 ů）"
+    ],
+    "clues": [
+      {
+        "id": "cz-bollard",
+        "category": "bollards",
+        "titleZh": "捷克與斯洛伐克雙橘條護柱",
+        "titleEn": "Czech/Slovak Double-Orange Bollard",
+        "importance": 3,
+        "descriptionZh": "捷克與斯洛伐克護柱為白柱黑斜頂，黑色區域內有兩條明顯的橘色水平反光條（背面常為兩顆白色小圓點）。",
+        "svgId": "bollard-cz-sk",
+        "tags": [
+          "護柱",
+          "bollard",
+          "雙橘條",
+          "捷克"
+        ]
+      },
+      {
+        "id": "cz-language",
+        "category": "language",
+        "titleZh": "捷克文特有字母 ř / ě / ů",
+        "titleEn": "Czech Letters (ř, ě, ů)",
+        "importance": 3,
+        "descriptionZh": "與斯洛伐克語最大差別在於捷克文獨有「ř、ě、ů」，路牌常見「Ulice」、「Náměstí」、「Pozor」與紅框白底地名牌。",
+        "tags": [
+          "捷克文",
+          "ř",
+          "ě",
+          "ů",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "703",
+        "isoAlpha2": "SK",
+        "countryNameZh": "斯洛伐克",
+        "differenceZh": "兩國護柱皆為雙橘條，但捷克文獨有 ř, ě, ů；斯洛伐克文則有 ä, ô, ĺ, ŕ。"
+      }
+    ]
+  },
+  "246": {
+    "isoNumeric": "246",
+    "isoAlpha2": "FI",
+    "nameZh": "芬蘭",
+    "nameEn": "Finland",
+    "continent": "europe",
+    "regionZh": "北歐",
+    "flagEmoji": "🇫🇮",
+    "coverage": "full",
+    "coverageNoteZh": "全境至拉普蘭北極圈公路覆蓋完整",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "芬蘭語（大量雙母音 aa, ee, ii, oo, uu, yy, ää, öö 與 -tie/-katu）",
+      "白色短虛線邊線 + 深色木頭電線桿配金屬防水尖帽",
+      "藍底白字尖頭方向牌（雙語區含瑞典語）與松樹白樺林"
+    ],
+    "clues": [
+      {
+        "id": "fi-language",
+        "category": "language",
+        "titleZh": "芬蘭語雙母音與 -tie/-katu 路名",
+        "titleEn": "Finnish Double Vowels & Street Suffixes",
+        "importance": 3,
+        "descriptionZh": "芬蘭語屬烏拉爾語系，極多雙母音（aa, ii, kk, tt, ää, öö）及「-tie（路）」、「-katu（街）」字尾，沿海地區則常見芬蘭語+瑞典語雙語路牌。",
+        "tags": [
+          "芬蘭語",
+          "雙母音",
+          "tie",
+          "katu",
+          "language"
+        ]
+      },
+      {
+        "id": "fi-markings-poles",
+        "category": "markings",
+        "titleZh": "北歐短虛線邊線與木桿尖帽",
+        "titleEn": "Nordic Dashed Edge & Wooden Pole Cap",
+        "importance": 3,
+        "descriptionZh": "公路邊線為白色短虛線（與瑞典相同），且無挪威式的黃色中線；鄉間常見頂端帶金屬錐形防水帽的深色木頭電線桿。",
+        "svgId": "marking-nordic-dashed",
+        "tags": [
+          "短虛線",
+          "木桿",
+          "尖帽",
+          "markings",
+          "poles"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "752",
+        "isoAlpha2": "SE",
+        "countryNameZh": "瑞典",
+        "differenceZh": "兩者地形與短虛線邊線極相似，但芬蘭語有大量雙母音與 -tie/-katu，瑞典語有 å 字母與黃底紅框圓形/三角路牌。"
+      },
+      {
+        "isoNumeric": "233",
+        "isoAlpha2": "EE",
+        "countryNameZh": "愛沙尼亞",
+        "differenceZh": "愛沙尼亞語與芬蘭語相近但常有 õ 字母，且愛沙尼亞路面邊線多為白色實線而非短虛線。"
+      }
+    ]
+  },
+  "752": {
+    "isoNumeric": "752",
+    "isoAlpha2": "SE",
+    "nameZh": "瑞典",
+    "nameEn": "Sweden",
+    "continent": "europe",
+    "regionZh": "北歐",
+    "flagEmoji": "🇸🇪",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋極高，含北極圈與島嶼",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "白色「短虛線邊線」(Dashed Edge Lines) + 白色中線",
+      "黃底紅框的警告/速限標誌 + 藍底白字行人牌 (5 條槓)",
+      "法魯紅 (Falu Red) 白窗框木屋 + 瑞典文（ä, ö, å，無 ø/æ）"
+    ],
+    "clues": [
+      {
+        "id": "se-markings",
+        "category": "markings",
+        "titleZh": "瑞典白色短虛線邊線",
+        "titleEn": "Sweden Short Dashed Edge Lines",
+        "importance": 3,
+        "descriptionZh": "瑞典郊區公路兩側多為白色短虛線邊線（非連續實線），且中央若畫線亦為白色（挪威中線則常為黃色）。",
+        "svgId": "marking-nordic-dashed",
+        "tags": [
+          "短虛線",
+          "標線",
+          "北歐",
+          "markings"
+        ]
+      },
+      {
+        "id": "se-poles-env",
+        "category": "environment",
+        "titleZh": "法魯紅木屋、木桿尖帽與瑞典文字母",
+        "titleEn": "Falu Red Houses & Swedish Letters",
+        "importance": 3,
+        "descriptionZh": "鄉間常見深紅色木屋配白色窗框，電線桿為頂部帶金屬尖帽的木桿；文字使用「ä, ö, å」（注意挪威/丹麥用的是 ø, æ）。",
+        "svgId": "pole-nordic-cap",
+        "tags": [
+          "紅木屋",
+          "木桿",
+          "å",
+          "ä",
+          "environment",
+          "language",
+          "poles"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "578",
+        "isoAlpha2": "NO",
+        "countryNameZh": "挪威",
+        "differenceZh": "瑞典中線為白色且使用 ä, ö；挪威中線常為黃色、車牌有綠牌且使用 ø, æ。"
+      },
+      {
+        "isoNumeric": "246",
+        "isoAlpha2": "FI",
+        "countryNameZh": "芬蘭",
+        "differenceZh": "瑞典路標為黃底紅框且文字含 å；芬蘭路牌有大量雙母音與 -tie/-katu。"
+      }
+    ]
+  },
+  "578": {
+    "isoNumeric": "578",
+    "isoAlpha2": "NO",
+    "nameZh": "挪威",
+    "nameEn": "Norway",
+    "continent": "europe",
+    "regionZh": "北歐",
+    "flagEmoji": "🇳🇴",
+    "coverage": "full",
+    "coverageNoteZh": "全境峽灣、隧道與北角極地公路廣泛覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "歐洲極少數使用「黃色長虛線/實線中線」的國家 + 白色短虛線邊線",
+      "常見「全綠底黑字」商用貨車/休旅車車牌",
+      "挪威文（ø, æ, å）+ 壯麗峽灣與崎嶇岩石山景"
+    ],
+    "clues": [
+      {
+        "id": "no-markings",
+        "category": "markings",
+        "titleZh": "黃色中線與北歐短虛線邊線",
+        "titleEn": "Yellow Center & Dashed Edge Lines",
+        "importance": 3,
+        "descriptionZh": "挪威是北歐唯一大量使用「黃色中線」搭配白色短虛線邊線的國家，搭配多山岩石峽灣地貌即可秒認。",
+        "svgId": "marking-nordic-dashed",
+        "tags": [
+          "黃中線",
+          "短虛線",
+          "挪威",
+          "markings"
+        ]
+      },
+      {
+        "id": "no-language-plates",
+        "category": "language",
+        "titleZh": "挪威文字母 (ø, æ, å) 與綠底商用車牌",
+        "titleEn": "Norwegian (ø, æ) & Green Plates",
+        "importance": 3,
+        "descriptionZh": "文字使用「ø, æ, å」（同丹麥，但丹麥極平坦）；此外挪威街頭常見全綠底黑字的休旅車/貨車車牌與黃底黑箭頭彎道牌。",
+        "svgId": "sign-chevron-compare",
+        "tags": [
+          "ø",
+          "æ",
+          "綠牌",
+          "chevron",
+          "language",
+          "plates"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "752",
+        "isoAlpha2": "SE",
+        "countryNameZh": "瑞典",
+        "differenceZh": "挪威中線常為黃色、多崎嶇峽灣且用 ø/æ；瑞典中線白色、地勢較平緩且用 ä/ö。"
+      },
+      {
+        "isoNumeric": "208",
+        "isoAlpha2": "DK",
+        "countryNameZh": "丹麥",
+        "differenceZh": "兩者皆用 ø, æ, å，但丹麥極平坦且多紅磚農舍、無黃色中線。"
+      }
+    ]
+  },
+  "352": {
+    "isoNumeric": "352",
+    "isoAlpha2": "IS",
+    "nameZh": "冰島",
+    "nameEn": "Iceland",
+    "continent": "europe",
+    "regionZh": "北歐",
+    "flagEmoji": "🇮🇸",
+    "coverage": "full",
+    "coverageNoteZh": "環島一號公路與多數峽灣支線完整覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "全黃色反光護柱 (Icelandic Yellow Bollards)",
+      "無樹木的火山黑土、苔原、瀑布與粗獷玄武岩",
+      "冰島文（特有字母 þ, ð, æ）與黃底黑字長方路名牌"
+    ],
+    "clues": [
+      {
+        "id": "is-bollard",
+        "category": "bollards",
+        "titleZh": "冰島全黃色反光護柱",
+        "titleEn": "Icelandic Yellow Bollard",
+        "importance": 3,
+        "descriptionZh": "冰島公路兩側普遍插有鮮黃色圓柱/扁柱護柱，頂端附近貼有一圈銀白色反光片，在黑色火山岩與苔原背景下極為醒目。",
+        "svgId": "bollard-is",
+        "tags": [
+          "護柱",
+          "bollard",
+          "黃柱",
+          "冰島"
+        ]
+      },
+      {
+        "id": "is-language-env",
+        "category": "language",
+        "titleZh": "冰島文 (þ, ð) 與無樹火山苔原地貌",
+        "titleEn": "Icelandic Script & Volcanic Tundra",
+        "importance": 3,
+        "descriptionZh": "幾乎全島無高大樹木，地貌充滿黑色火山礫石、綠色苔原與遠方冰川；路牌常見冰島特有字母「þ、ð」與單線鐵橋提示。",
+        "tags": [
+          "冰島文",
+          "þ",
+          "ð",
+          "火山",
+          "苔原",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "234",
+        "isoAlpha2": "FO",
+        "countryNameZh": "法羅群島",
+        "differenceZh": "法羅群島沒有冰島的全黃色護柱，且多草坡峽灣與羊群。"
+      }
+    ]
+  },
+  "642": {
+    "isoNumeric": "642",
+    "isoAlpha2": "RO",
+    "nameZh": "羅馬尼亞",
+    "nameEn": "Romania",
+    "continent": "europe",
+    "regionZh": "東歐 / 巴爾幹",
+    "flagEmoji": "🇷🇴",
+    "coverage": "full",
+    "coverageNoteZh": "全國城鎮與喀爾巴阡山脈公路廣泛覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "底部「刷白漆」且上半部常帶「孔洞」的水泥電線桿",
+      "羅馬尼亞文（特有下逗號 ș, ț 與 ă, â, î）",
+      "滿街國產 Dacia 汽車與農村彩色鐵門木屋"
+    ],
+    "clues": [
+      {
+        "id": "ro-pole-white",
+        "category": "poles",
+        "titleZh": "底部刷白漆孔洞電線桿",
+        "titleEn": "White-Base Holey Concrete Pole",
+        "importance": 3,
+        "descriptionZh": "羅馬尼亞水泥電線桿上半部常有規則孔洞（Holey Pole），且下半部（離地約 1.5 公尺）常被刷上整齊的白色油漆。",
+        "svgId": "pole-ro-white",
+        "tags": [
+          "電線桿",
+          "白漆",
+          "holey",
+          "孔洞",
+          "poles"
+        ]
+      },
+      {
+        "id": "ro-language-env",
+        "category": "language",
+        "titleZh": "羅馬尼亞文 (ă, ș, ț) 與鄉村街景",
+        "titleEn": "Romanian Script & Rural Architecture",
+        "importance": 3,
+        "descriptionZh": "羅馬尼亞語為羅曼語族卻位於東歐，路牌常見「Strada」、「Șoseaua」及帶下逗號的「ș, ț」與頂弧「ă」，路上極常見 Dacia 轎車。",
+        "tags": [
+          "羅馬尼亞文",
+          "ș",
+          "ț",
+          "ă",
+          "dacia",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "616",
+        "isoAlpha2": "PL",
+        "countryNameZh": "波蘭",
+        "differenceZh": "羅馬尼亞電線桿底部刷白漆且使用羅馬尼亞文 (ș, ț, ă)；波蘭護柱有紅帶黑字且使用 ł。"
+      },
+      {
+        "isoNumeric": "348",
+        "isoAlpha2": "HU",
+        "countryNameZh": "匈牙利",
+        "differenceZh": "匈牙利使用帶雙重音符的 ő, ű 與綠底白字護柱/路牌，電線桿不常刷白漆。"
+      }
+    ]
+  },
+  "100": {
+    "isoNumeric": "100",
+    "isoAlpha2": "BG",
+    "nameZh": "保加利亞",
+    "nameEn": "Bulgaria",
+    "continent": "europe",
+    "regionZh": "東歐 / 巴爾幹",
+    "flagEmoji": "🇧🇬",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋極高，多數路段為冬季枯樹街景",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "歐盟國家中少數使用「西里爾字母」（且路牌常附拉丁拼音）",
+      "大量街景拍攝於「冬季枯樹與陰天」環境",
+      "老舊共產時期混凝土公寓、紅瓦屋頂與歐盟藍條車牌"
+    ],
+    "clues": [
+      {
+        "id": "bg-language",
+        "category": "language",
+        "titleZh": "西里爾字母 + 歐盟藍條車牌",
+        "titleEn": "Cyrillic Script with EU Plates",
+        "importance": 3,
+        "descriptionZh": "同時出現「歐盟藍條車牌」與「西里爾字母」時幾乎可鎖定保加利亞（主要幹道常附拉丁字母拼音）；注意保加利亞西里爾字沒有俄文的 ё/э。",
+        "svgId": "plate-eu-blue",
+        "tags": [
+          "西里爾字母",
+          "藍條車牌",
+          "歐盟",
+          "language",
+          "plates"
+        ]
+      },
+      {
+        "id": "bg-environment",
+        "category": "environment",
+        "titleZh": "冬季枯樹街道與巴爾幹紅瓦",
+        "titleEn": "Winter Coverage & Balkan Tiles",
+        "importance": 2,
+        "descriptionZh": "保加利亞街景極大比例是在冬末初春拍攝，樹葉掉光、草地枯黃，城鎮常見斑駁的蘇聯式公寓與傳統紅瓦斜頂平房。",
+        "tags": [
+          "冬季",
+          "枯樹",
+          "公寓",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "688",
+        "isoAlpha2": "RS",
+        "countryNameZh": "塞爾維亞",
+        "differenceZh": "塞爾維亞車牌藍條較窄且無歐盟十二星，且塞爾維亞人行道/商業看板大量使用拉丁字母與西里爾字母混用；保加利亞幾乎全用西里爾字母。"
+      },
+      {
+        "isoNumeric": "643",
+        "isoAlpha2": "RU",
+        "countryNameZh": "俄羅斯",
+        "differenceZh": "保加利亞有歐盟藍條車牌且道路較窄、常見紅瓦屋頂與巴爾幹山丘。"
+      }
+    ]
+  },
+  "300": {
+    "isoNumeric": "300",
+    "isoAlpha2": "GR",
+    "nameZh": "希臘",
+    "nameEn": "Greece",
+    "continent": "europe",
+    "regionZh": "南歐 / 巴爾幹",
+    "flagEmoji": "🇬🇷",
+    "coverage": "full",
+    "coverageNoteZh": "本土、伯羅奔尼撒半島與克里特等主要島嶼覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "希臘字母",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "希臘字母（Δ, Θ, Λ, Ξ, Σ, Φ, Ω）與英文雙語藍/黃路牌",
+      "乾燥地中海石灰岩山丘、橄欖樹與白/米黃平頂公寓",
+      "歐盟左藍條車牌 + 高比例木頭電線桿"
+    ],
+    "clues": [
+      {
+        "id": "gr-language",
+        "category": "language",
+        "titleZh": "希臘字母與雙語方向牌",
+        "titleEn": "Greek Alphabet & Bilingual Signs",
+        "importance": 3,
+        "descriptionZh": "歐洲唯一使用希臘字母的國家，路牌常為藍底（一般道路）或綠底（高速公路），同時標註希臘文與英文拼音。",
+        "tags": [
+          "希臘字母",
+          "雙語",
+          "language"
+        ]
+      },
+      {
+        "id": "gr-environment",
+        "category": "environment",
+        "titleZh": "乾燥石灰岩山丘與外露陽台公寓",
+        "titleEn": "Dry Hills & Mediterranean Balconies",
+        "importance": 2,
+        "descriptionZh": "都市常見帶有遮陽棚與連續陽台的淺色平頂公寓，鄉間則為乾燥灌木山丘、橄欖樹園與木頭電線桿。",
+        "tags": [
+          "地中海",
+          "橄欖樹",
+          "環境",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "792",
+        "isoAlpha2": "TR",
+        "countryNameZh": "土耳其",
+        "differenceZh": "兩者地貌相似，但希臘使用希臘字母；土耳其使用拉丁字母 (ğ, ş, ı) 且常見紅白路緣石。"
+      }
+    ]
+  },
+  "643": {
+    "isoNumeric": "643",
+    "isoAlpha2": "RU",
+    "nameZh": "俄羅斯",
+    "nameEn": "Russia",
+    "continent": "europe",
+    "regionZh": "東歐 / 北亞",
+    "flagEmoji": "🇷🇺",
+    "coverage": "full",
+    "coverageNoteZh": "歐俄至西伯利亞、遠東與庫頁島主要幹線覆蓋極廣",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "全俄使用「俄文西里爾字母」（含獨特字母 Ы, Э, Ё, Ъ）",
+      "黑白斜紋相間護柱 + 白樺林與寬闊筆直柏油路",
+      "全白無藍條長車牌 + 蘇聯式五層公寓 (Khrushchyovka) 與彩色木屋"
+    ],
+    "clues": [
+      {
+        "id": "ru-bollard",
+        "category": "bollards",
+        "titleZh": "俄羅斯黑白斜紋護柱",
+        "titleEn": "Russia Black-White Striped Bollard",
+        "importance": 3,
+        "descriptionZh": "俄羅斯與烏克蘭公路邊常見黑白斜紋相間的護柱或電線桿底座，與西歐/中歐的紅白護柱截然不同。",
+        "svgId": "bollard-ru-ua",
+        "tags": [
+          "護柱",
+          "bollard",
+          "黑白斜紋",
+          "俄羅斯"
+        ]
+      },
+      {
+        "id": "ru-language-env",
+        "category": "language",
+        "titleZh": "俄文西里爾字母與白樺林",
+        "titleEn": "Russian Cyrillic & Birch Forests",
+        "importance": 3,
+        "descriptionZh": "路牌幾乎全為純俄文（可見 Ы, Э, Ё，無烏克蘭文的 і/ї/є），車牌為純白無藍條；郊區極常見白色樹幹的白樺林與木造農舍。",
+        "tags": [
+          "俄文",
+          "西里爾字母",
+          "白樺林",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "804",
+        "isoAlpha2": "UA",
+        "countryNameZh": "烏克蘭",
+        "differenceZh": "烏克蘭使用紅色街景車（偶見長天線）、文字含 і/ї/є 且車牌左側常有藍黃條；俄羅斯為純白車牌且文字含 Ы/Э。"
+      },
+      {
+        "isoNumeric": "398",
+        "isoAlpha2": "KZ",
+        "countryNameZh": "哈薩克",
+        "differenceZh": "哈薩克多為 Gen 4 白色皮卡車視角且草原更為乾旱開闊。"
+      }
+    ]
+  },
+  "804": {
+    "isoNumeric": "804",
+    "isoAlpha2": "UA",
+    "nameZh": "烏克蘭",
+    "nameEn": "Ukraine",
+    "continent": "europe",
+    "regionZh": "東歐",
+    "flagEmoji": "🇺🇦",
+    "coverage": "full",
+    "coverageNoteZh": "主要城市與幹線公路廣泛覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "極具代表性的「紅色街景車車身 + 長天線」(Red Car Meta)",
+      "烏克蘭文西里爾字母（獨有帶點 i、雙點 ї、反 e є 與 ґ）",
+      "藍黃國旗配色塗裝（公車站、橋樑、電線桿底座）與黑白斜紋護柱"
+    ],
+    "clues": [
+      {
+        "id": "ua-car-red",
+        "category": "car_meta",
+        "titleZh": "烏克蘭紅色街景車與長天線",
+        "titleEn": "Ukraine Red Google Car & Antenna",
+        "importance": 3,
+        "descriptionZh": "烏克蘭大部分街景是由一輛「紅色街景車」拍攝，向下看車身或車尾可見明顯紅色烤漆，並常搭配一根細長天線。",
+        "svgId": "car-ua-red",
+        "tags": [
+          "紅車",
+          "red car",
+          "天線",
+          "街景車",
+          "car_meta"
+        ]
+      },
+      {
+        "id": "ua-language",
+        "category": "language",
+        "titleZh": "烏克蘭文獨特字母 і / ї / є",
+        "titleEn": "Ukrainian Letters (і, ї, є)",
+        "importance": 3,
+        "descriptionZh": "烏克蘭文與俄文最大的辨識點在於大量出現拉丁字母般的「і」、雙點「ї」以及圓弧「є」（俄文則用 и, э, ы），路邊常有藍黃塗裝。",
+        "tags": [
+          "烏克蘭文",
+          "і",
+          "ї",
+          "є",
+          "西里爾字母",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "643",
+        "isoAlpha2": "RU",
+        "countryNameZh": "俄羅斯",
+        "differenceZh": "烏克蘭為紅色街景車且文字含 і/ї/є；俄羅斯無紅車且文字含 Ы/Э。"
+      }
+    ]
+  },
+  "840": {
+    "isoNumeric": "840",
+    "isoAlpha2": "US",
+    "nameZh": "美國",
+    "nameEn": "United States",
+    "continent": "north_america",
+    "regionZh": "北美洲",
+    "flagEmoji": "🇺🇸",
+    "coverage": "full",
+    "coverageNoteZh": "全美 50 州（含阿拉斯加與夏威夷）覆蓋極高",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "白底黑字「SPEED LIMIT」速限牌（英里 mph，加拿大為 MAXIMUM）",
+      "黃色菱形警告標誌 + 雙黃實線/虛線中線與白色實線邊線",
+      "各州多樣彩色短車牌（部分州不強制掛前車牌）與美國國旗"
+    ],
+    "clues": [
+      {
+        "id": "us-signs-speed",
+        "category": "signs",
+        "titleZh": "SPEED LIMIT 速限牌與黃色菱形警告牌",
+        "titleEn": "SPEED LIMIT & Yellow Diamond Signs",
+        "importance": 3,
+        "descriptionZh": "美國速限牌寫「SPEED LIMIT（英里制）」，對比加拿大的「MAXIMUM（公制）」；警告標誌幾乎全為黃色菱形（鑽石形），彎道牌為黑底黃箭頭。",
+        "svgId": "sign-ca-maximum",
+        "tags": [
+          "speed limit",
+          "速限",
+          "菱形",
+          "鑽石",
+          "diamond",
+          "signs"
+        ]
+      },
+      {
+        "id": "us-markings-env",
+        "category": "markings",
+        "titleZh": "雙黃中線與寬闊美式郊區街景",
+        "titleEn": "Double Yellow Center & US Suburbs",
+        "importance": 3,
+        "descriptionZh": "公路中央常為雙黃實線或黃色虛線，兩側為白色實線；木造電線桿頂端常有圓筒狀變壓器，信箱與美國國旗遍布郊區。",
+        "svgId": "sign-diamond-yellow",
+        "tags": [
+          "雙黃線",
+          "木桿",
+          "國旗",
+          "markings",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "124",
+        "isoAlpha2": "CA",
+        "countryNameZh": "加拿大",
+        "differenceZh": "美國速限牌寫 SPEED LIMIT 且用英里；加拿大寫 MAXIMUM 且用公里 (km/h)，並有黑白棋盤格死路牌。"
+      }
+    ]
+  },
+  "124": {
+    "isoNumeric": "124",
+    "isoAlpha2": "CA",
+    "nameZh": "加拿大",
+    "nameEn": "Canada",
+    "continent": "north_america",
+    "regionZh": "北美洲",
+    "flagEmoji": "🇨🇦",
+    "coverage": "full",
+    "coverageNoteZh": "南部人口帶與極北育空、西北地區主要幹道覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "白底黑字「MAXIMUM」速限牌（公制 km/h）",
+      "路口常見「黑白棋盤格」死路/轉彎警示牌 + 黃色菱形警告牌",
+      "魁北克省（ARRÊT 停車牌、純法語）、安大略/草原三省寬闊針葉林"
+    ],
+    "clues": [
+      {
+        "id": "ca-signs-maximum",
+        "category": "signs",
+        "titleZh": "加拿大 MAXIMUM 速限牌與黃菱形標誌",
+        "titleEn": "Canada MAXIMUM Sign & Yellow Diamonds",
+        "importance": 3,
+        "descriptionZh": "加拿大速限牌上方固定寫著「MAXIMUM（公制 km/h）」，是與美國「SPEED LIMIT」最快區分的鐵證；警告牌同樣為黃色菱形。",
+        "svgId": "sign-ca-maximum",
+        "tags": [
+          "maximum",
+          "速限",
+          "菱形",
+          "鑽石",
+          "diamond",
+          "signs"
+        ]
+      },
+      {
+        "id": "ca-language-env",
+        "category": "environment",
+        "titleZh": "法語雙語區與廣袤北方針葉林",
+        "titleEn": "Bilingual Quebec & Boreal Forest",
+        "importance": 2,
+        "descriptionZh": "魁北克省與新布藍茲維省常見法語路牌（停車牌寫 ARRÊT 或雙語 STOP/ARRÊT），北方公路兩側為無盡黑雲杉與針葉林。",
+        "tags": [
+          "法語",
+          "arrēt",
+          "針葉林",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "840",
+        "isoAlpha2": "US",
+        "countryNameZh": "美國",
+        "differenceZh": "加拿大速限牌寫 MAXIMUM、常見黑白棋盤格路牌、魁北克說法語；美國寫 SPEED LIMIT。"
+      }
+    ]
+  },
+  "484": {
+    "isoNumeric": "484",
+    "isoAlpha2": "MX",
+    "nameZh": "墨西哥",
+    "nameEn": "Mexico",
+    "continent": "north_america",
+    "regionZh": "北美洲 / 中美洲",
+    "flagEmoji": "🇲🇽",
+    "coverage": "full",
+    "coverageNoteZh": "全國各州公路與城鎮覆蓋極高",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "「八角形實心水泥電線桿」搭配頂部水平金屬橫擔 (Octagonal Pole)",
+      "紅底白字「ALTO」八角停車牌 + 黃色菱形警告標誌",
+      "彩色平頂磚房、屋頂黑色/藍色儲水塔 (Tinaco) 與西班牙文"
+    ],
+    "clues": [
+      {
+        "id": "mx-pole-octagonal",
+        "category": "poles",
+        "titleZh": "墨西哥八角形水泥電線桿",
+        "titleEn": "Mexico Octagonal Concrete Pole",
+        "importance": 3,
+        "descriptionZh": "墨西哥最招牌的電線桿為「實心八角形截面水泥桿」（無孔洞），頂端常架設一根水平的金屬或水泥橫擔與三個絕緣礙子。",
+        "svgId": "pole-mx-octagonal",
+        "tags": [
+          "電線桿",
+          "八角形",
+          "octagonal",
+          "poles"
+        ]
+      },
+      {
+        "id": "mx-language-env",
+        "category": "environment",
+        "titleZh": "ALTO 停車牌、水塔與彩色平頂屋",
+        "titleEn": "ALTO Signs, Water Tanks & Spanish",
+        "importance": 3,
+        "descriptionZh": "停車牌寫「ALTO」（南美洲多寫 PARE），民宅屋頂幾乎必備黑色或藍色圓桶儲水塔，牆面常見亮眼色彩與政治塗鴉。",
+        "tags": [
+          "ALTO",
+          "西班牙文",
+          "水塔",
+          "language",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "170",
+        "isoAlpha2": "CO",
+        "countryNameZh": "哥倫比亞",
+        "differenceZh": "墨西哥使用八角形水泥桿與 ALTO 停車牌；哥倫比亞使用全黃短車牌與 PARE 停車牌。"
+      },
+      {
+        "isoNumeric": "320",
+        "isoAlpha2": "GT",
+        "countryNameZh": "瓜地馬拉",
+        "differenceZh": "瓜地馬拉街景車有白色車頂架與後視鏡特徵，且停車牌寫 ALTO 但多火山山地與密集商業看板。"
+      }
+    ]
+  },
+  "320": {
+    "isoNumeric": "320",
+    "isoAlpha2": "GT",
+    "nameZh": "瓜地馬拉",
+    "nameEn": "Guatemala",
+    "continent": "north_america",
+    "regionZh": "中美洲",
+    "flagEmoji": "🇬🇹",
+    "coverage": "full",
+    "coverageNoteZh": "主要城鎮與幹線公路廣泛覆蓋",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "街景車可見「白色/銀色車頂架 + 左/右後視鏡」（無黑膠帶）",
+      "西班牙文（ALTO 停車牌）+ 密集藍白/紅白電信廣告（Tigo, Claro）",
+      "中美洲火山地形、彩色雞巴士 (Chicken Bus) 與熱帶山區"
+    ],
+    "clues": [
+      {
+        "id": "gt-car-meta",
+        "category": "car_meta",
+        "titleZh": "瓜地馬拉街景車頂架與後視鏡",
+        "titleEn": "Guatemala Roof Rack & Mirrors",
+        "importance": 3,
+        "descriptionZh": "在瓜地馬拉向下看，常可看到帶有「後視鏡」的銀/白色車頂架街景車，是中美洲最明確的 Meta 線索。",
+        "tags": [
+          "車頂架",
+          "後視鏡",
+          "car_meta"
+        ]
+      },
+      {
+        "id": "gt-environment",
+        "category": "environment",
+        "titleZh": "Tigo/Claro 看板與火山山脈",
+        "titleEn": "Telco Ads & Volcanic Mountains",
+        "importance": 2,
+        "descriptionZh": "街道充滿西班牙文小店招牌與藍色的 Tigo、紅色的 Claro 電信廣告，背景常出現翠綠火山錐體與石板街。",
+        "tags": [
+          "西班牙文",
+          "火山",
+          "tigo",
+          "environment",
+          "language"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "484",
+        "isoAlpha2": "MX",
+        "countryNameZh": "墨西哥",
+        "differenceZh": "瓜地馬拉街景車有車頂架與後視鏡且多濕潤火山地形；墨西哥無車頂架且有八角形電線桿。"
+      }
+    ]
+  },
+  "076": {
+    "isoNumeric": "076",
+    "isoAlpha2": "BR",
+    "nameZh": "巴西",
+    "nameEn": "Brazil",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇧🇷",
+    "coverage": "full",
+    "coverageNoteZh": "全國各州公路與亞馬遜主要幹線覆蓋極高",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "南美洲唯一說「葡萄牙語」的國家（ão, ç, lh, nh, Rua, Avenida）",
+      "雙柱梯形水泥電線桿 (Ladder Pole) + 路牌背面常為黑色",
+      "Mercosur 頂部藍條車牌（或舊款灰色/商用紅牌）+ 極深紅土"
+    ],
+    "clues": [
+      {
+        "id": "br-pole-ladder",
+        "category": "poles",
+        "titleZh": "巴西梯形水泥電線桿",
+        "titleEn": "Brazil Concrete Ladder Pole",
+        "importance": 3,
+        "descriptionZh": "巴西最經典的特徵之一就是雙柱中間有橫檔（梯形）或圓孔的水泥電線桿，遍布全國城鄉。",
+        "svgId": "pole-br-ladder",
+        "tags": [
+          "電線桿",
+          "梯形桿",
+          "ladder",
+          "poles"
+        ]
+      },
+      {
+        "id": "br-language-plates",
+        "category": "language",
+        "titleZh": "葡萄牙語與 Mercosur 頂藍條車牌",
+        "titleEn": "Portuguese & Mercosur Plates",
+        "importance": 3,
+        "descriptionZh": "南美洲唯一官方語言為葡萄牙語（常見 ão, ç, Rua, Rodovia），車輛使用頂部橫向藍條的 Mercosur 車牌，商業車牌則可能為紅底。",
+        "svgId": "plate-mercosur",
+        "tags": [
+          "葡萄牙語",
+          "mercosur",
+          "藍條車牌",
+          "紅土",
+          "language",
+          "plates"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "032",
+        "isoAlpha2": "AR",
+        "countryNameZh": "阿根廷",
+        "differenceZh": "巴西說葡萄牙語、電線桿多梯形且多深紅土；阿根廷說西班牙語且無梯形桿。"
+      },
+      {
+        "isoNumeric": "620",
+        "isoAlpha2": "PT",
+        "countryNameZh": "葡萄牙",
+        "differenceZh": "兩者皆說葡語且有梯形桿，但巴西車牌為頂部藍條 (Mercosur) 且有深紅土與熱帶植被。"
+      }
+    ]
+  },
+  "032": {
+    "isoNumeric": "032",
+    "isoAlpha2": "AR",
+    "nameZh": "阿根廷",
+    "nameEn": "Argentina",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇦🇷",
+    "coverage": "full",
+    "coverageNoteZh": "布宜諾斯艾利斯、彭巴草原至巴塔哥尼亞與火地島皆覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "舊版「黑底中間帶明顯白點」車牌或新版 Mercosur 頂藍條車牌",
+      "常見「黑色」第 3/4 代街景車（偶見雙白條紋）",
+      "西班牙文（PARE 停車牌）+ 筆直開闊的彭巴草原或巴塔哥尼亞荒原"
+    ],
+    "clues": [
+      {
+        "id": "ar-plates",
+        "category": "plates",
+        "titleZh": "阿根廷黑底白點車牌與 Mercosur 牌",
+        "titleEn": "Argentina Black-Dot & Mercosur Plates",
+        "importance": 3,
+        "descriptionZh": "阿根廷舊版車牌即使模糊後仍可辨識為黑底中央有一個白色圓點/方塊；新版則為 Mercosur 白底頂藍條（中間帶黑框）。",
+        "svgId": "plate-mercosur",
+        "tags": [
+          "mercosur",
+          "車牌",
+          "黑底白點",
+          "plates"
+        ]
+      },
+      {
+        "id": "ar-environment",
+        "category": "environment",
+        "titleZh": "黑色街景車與彭巴草原/巴塔哥尼亞",
+        "titleEn": "Black Car Meta & Pampas/Patagonia",
+        "importance": 3,
+        "descriptionZh": "阿根廷許多路段使用黑色街景車拍攝；道路常極度筆直平坦，雙黃或白黃中線搭配開闊草原與木頭圍欄，市區人行道多黑白幾何地磚。",
+        "tags": [
+          "黑車",
+          "草原",
+          "西班牙文",
+          "car_meta",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "858",
+        "isoAlpha2": "UY",
+        "countryNameZh": "烏拉圭",
+        "differenceZh": "烏拉圭天空多陰雲、草地更翠綠丘陵且白色街景車居多，且路面常有白色雙實線中線與中央小黃線夾心。"
+      },
+      {
+        "isoNumeric": "152",
+        "isoAlpha2": "CL",
+        "countryNameZh": "智利",
+        "differenceZh": "智利公路幾乎全為白色中線（非黃線），且常可見白色第 4 代街景車與安地斯山脈。"
+      }
+    ]
+  },
+  "152": {
+    "isoNumeric": "152",
+    "isoAlpha2": "CL",
+    "nameZh": "智利",
+    "nameEn": "Chile",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇨🇱",
+    "coverage": "full",
+    "coverageNoteZh": "自北方阿他加馬沙漠至南方巴塔哥尼亞全境覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "南美洲幾乎唯一大量使用「全白色中線與邊線」的國家（偶見黃線）",
+      "白色第 4 代街景車（部分北部沙漠為皮卡）",
+      "西班牙文 + 東側壯麗的安地斯山脈雪峰與長條狀地形"
+    ],
+    "clues": [
+      {
+        "id": "cl-markings",
+        "category": "markings",
+        "titleZh": "全白色道路標線（南美少見）",
+        "titleEn": "All-White Road Lines",
+        "importance": 3,
+        "descriptionZh": "南美洲大多數國家中線為黃色，唯有智利（以及烏拉圭部分道路）廣泛使用「全白色實線/虛線」作為道路中線，是快速辨識智利的神器。",
+        "tags": [
+          "白色中線",
+          "標線",
+          "markings"
+        ]
+      },
+      {
+        "id": "cl-environment",
+        "category": "environment",
+        "titleZh": "安地斯山脈與西班牙文雙語路牌",
+        "titleEn": "Andes Mountains & White Gen 4 Car",
+        "importance": 2,
+        "descriptionZh": "全白車牌（無頂部藍條）、常見白色 Gen 4 街景車，東方地平線常可望見高聳的安地斯山脈，北部乾旱沙漠與南部溫帶森林對比鮮明。",
+        "tags": [
+          "安地斯山",
+          "白車",
+          "西班牙文",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "032",
+        "isoAlpha2": "AR",
+        "countryNameZh": "阿根廷",
+        "differenceZh": "智利多使用白色中線與全白車牌（無 Mercosur 藍條）；阿根廷多黃色中線與黑色街景車。"
+      },
+      {
+        "isoNumeric": "604",
+        "isoAlpha2": "PE",
+        "countryNameZh": "秘魯",
+        "differenceZh": "秘魯電線桿有黑白橫條紋且路標桿也常刷黑白條紋；智利無此條紋。"
+      }
+    ]
+  },
+  "170": {
+    "isoNumeric": "170",
+    "isoAlpha2": "CO",
+    "nameZh": "哥倫比亞",
+    "nameEn": "Colombia",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇨🇴",
+    "coverage": "full",
+    "coverageNoteZh": "安地斯山區、波哥大、麥德林與加勒比海沿岸覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "所有一般車輛皆懸掛「全黃底短車牌」(Yellow Plates)",
+      "路牌背面常有「白色十字形或 T 字形金屬支架」(Colombian Cross)",
+      "安地斯山區紅磚平房、計程車側面車門寫有車牌號碼"
+    ],
+    "clues": [
+      {
+        "id": "co-plates",
+        "category": "plates",
+        "titleZh": "哥倫比亞全黃短車牌",
+        "titleEn": "Colombia Short Yellow Plate",
+        "importance": 3,
+        "descriptionZh": "哥倫比亞所有私家車前後車牌皆為「全黃底黑字短車牌」（南美洲唯一普遍使用全黃私家車牌的國家），且計程車/公車側面車門常印有放大版車牌。",
+        "svgId": "plate-co",
+        "tags": [
+          "黃牌",
+          "全黃車牌",
+          "哥倫比亞",
+          "plates"
+        ]
+      },
+      {
+        "id": "co-signs-env",
+        "category": "signs",
+        "titleZh": "十字形路牌背架與黃色菱形警告牌",
+        "titleEn": "Cross Sign Back & Yellow Diamonds",
+        "importance": 3,
+        "descriptionZh": "哥倫比亞路牌背面常焊有一個「白色十字架」金屬支架（Colombian Cross），警告標誌為黃色菱形，建築多為無粉刷紅磚屋。",
+        "svgId": "sign-diamond-yellow",
+        "tags": [
+          "十字架",
+          "路牌",
+          "紅磚",
+          "菱形",
+          "diamond",
+          "signs",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "218",
+        "isoAlpha2": "EC",
+        "countryNameZh": "厄瓜多",
+        "differenceZh": "哥倫比亞所有私家車皆為全黃牌且路牌背面有十字支架；厄瓜多私家車多為白底頂帶色條。"
+      },
+      {
+        "isoNumeric": "604",
+        "isoAlpha2": "PE",
+        "countryNameZh": "秘魯",
+        "differenceZh": "秘魯私家車為白牌且電線桿有黑白條紋；哥倫比亞為全黃車牌。"
+      }
+    ]
+  },
+  "604": {
+    "isoNumeric": "604",
+    "isoAlpha2": "PE",
+    "nameZh": "秘魯",
+    "nameEn": "Peru",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇵🇪",
+    "coverage": "full",
+    "coverageNoteZh": "利馬、庫斯科、海岸沙漠公路與安地斯山區廣泛覆蓋",
+    "tier": "S",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "路牌桿與電線桿塗有「黑白相間水平條紋」(Peru Stripes)",
+      "乾燥荒涼的沙漠海岸與安地斯高山地形",
+      "大量無粉刷紅磚/土磚屋 + 西班牙文商業與政治牆面塗鴉"
+    ],
+    "clues": [
+      {
+        "id": "pe-pole-striped",
+        "category": "poles",
+        "titleZh": "秘魯黑白相間條紋電線桿/路牌桿",
+        "titleEn": "Peru Black-White Striped Poles",
+        "importance": 3,
+        "descriptionZh": "秘魯公路旁的路標鐵桿與電線桿非常喜歡漆成「黑白相間的水平環狀條紋」（像斑馬一樣），是南美洲獨一無二的秒殺特徵。",
+        "svgId": "pole-pe-striped",
+        "tags": [
+          "電線桿",
+          "黑白條紋",
+          "秘魯",
+          "poles"
+        ]
+      },
+      {
+        "id": "pe-environment",
+        "category": "environment",
+        "titleZh": "未粉刷紅磚屋與乾燥安地斯山景",
+        "titleEn": "Unfinished Brick & Arid Andes",
+        "importance": 2,
+        "descriptionZh": "城鎮與郊區常見二樓預留鋼筋但未粉刷的紅磚屋，背景為乾燥沙色山丘或安地斯高原，計程車多為白色或黃色三輪嘟嘟車 (Mototaxi)。",
+        "tags": [
+          "紅磚",
+          "安地斯山",
+          "西班牙文",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "170",
+        "isoAlpha2": "CO",
+        "countryNameZh": "哥倫比亞",
+        "differenceZh": "秘魯有黑白條紋桿與白底車牌；哥倫比亞為全黃色私家車牌且植被更翠綠。"
+      },
+      {
+        "isoNumeric": "152",
+        "isoAlpha2": "CL",
+        "countryNameZh": "智利",
+        "differenceZh": "秘魯有黑白條紋桿與黃色中線；智利使用白色中線且無黑白條紋桿。"
+      }
+    ]
+  },
+  "858": {
+    "isoNumeric": "858",
+    "isoAlpha2": "UY",
+    "nameZh": "烏拉圭",
+    "nameEn": "Uruguay",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇺🇾",
+    "coverage": "full",
+    "coverageNoteZh": "全境城鎮與草原牧場公路覆蓋極高",
+    "tier": "A",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "常見「白-黃-白」或「雙白線夾黃線」道路中線 + 陰天多雲畫質",
+      "Mercosur 頂部藍條車牌（或舊款白底黑字）+ 白色街景車居多",
+      "西班牙文 + 起伏綠草坡、矮樹叢與牧牛場"
+    ],
+    "clues": [
+      {
+        "id": "uy-markings",
+        "category": "markings",
+        "titleZh": "烏拉圭三明治中線與 Mercosur 車牌",
+        "titleEn": "Uruguay Center Lines & Mercosur Plates",
+        "importance": 3,
+        "descriptionZh": "烏拉圭公路常出現兩條白色實線中間夾一條黃線（或白色雙實線），車輛使用 Mercosur 頂藍條車牌。",
+        "svgId": "plate-mercosur",
+        "tags": [
+          "標線",
+          "mercosur",
+          "藍條車牌",
+          "markings",
+          "plates"
+        ]
+      },
+      {
+        "id": "uy-environment",
+        "category": "environment",
+        "titleZh": "陰天草原牧場與西班牙文",
+        "titleEn": "Overcast Pastures & Spanish",
+        "importance": 2,
+        "descriptionZh": "全境地勢平緩起伏、幾乎無高山，多為濕潤綠草地與稀樹牧場，許多街景是在陰天拍攝，色調較阿根廷更偏灰綠。",
+        "tags": [
+          "草原",
+          "陰天",
+          "西班牙文",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "032",
+        "isoAlpha2": "AR",
+        "countryNameZh": "阿根廷",
+        "differenceZh": "烏拉圭多陰天綠草坡與三明治白黃中線；阿根廷多黑色街景車與筆直乾草原。"
+      }
+    ]
+  },
+  "218": {
+    "isoNumeric": "218",
+    "isoAlpha2": "EC",
+    "nameZh": "厄瓜多",
+    "nameEn": "Ecuador",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇪🇨",
+    "coverage": "limited",
+    "coverageNoteZh": "基多、瓜亞基爾與安地斯主要公路覆蓋",
+    "tier": "B",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "高海拔安地斯山脈與熱帶雲霧林地形",
+      "白底私家車牌，但計程車與公車常為「頂部橘/綠條」或全橘牌",
+      "西班牙文 + 黃底菱形警告牌與雙黃中線"
+    ],
+    "clues": [
+      {
+        "id": "ec-plates-signs",
+        "category": "plates",
+        "titleZh": "厄瓜多車牌與黃色菱形標誌",
+        "titleEn": "Ecuador Plates & Yellow Diamonds",
+        "importance": 3,
+        "descriptionZh": "私家車為白底短車牌（非哥倫比亞全黃牌），計程車與商用車則帶明顯橘色色塊；警告標誌為黃色菱形。",
+        "svgId": "sign-diamond-yellow",
+        "tags": [
+          "車牌",
+          "黃色菱形",
+          "diamond",
+          "plates",
+          "signs"
+        ]
+      },
+      {
+        "id": "ec-environment",
+        "category": "environment",
+        "titleZh": "安地斯高地與水泥磚房",
+        "titleEn": "Andean Highlands & Concrete Houses",
+        "importance": 2,
+        "descriptionZh": "多雲霧繚繞的高山與陡峭梯田，民宅常見灰白色水泥磚與紅磚混建，商業看板使用西班牙文。",
+        "tags": [
+          "安地斯山",
+          "西班牙文",
+          "environment"
+        ]
+      }
+    ],
+    "confusableWith": [
+      {
+        "isoNumeric": "170",
+        "isoAlpha2": "CO",
+        "countryNameZh": "哥倫比亞",
+        "differenceZh": "哥倫比亞所有私家車都是全黃牌；厄瓜多私家車為白牌。"
+      },
+      {
+        "isoNumeric": "604",
+        "isoAlpha2": "PE",
+        "countryNameZh": "秘魯",
+        "differenceZh": "厄瓜多植被較翠綠濕潤且無秘魯的黑白條紋電線桿。"
+      }
+    ]
+  },
+  "012": {
+    "isoNumeric": "012",
+    "isoAlpha2": "DZ",
+    "nameZh": "阿爾及利亞",
+    "nameEn": "Algeria",
+    "continent": "africa",
+    "regionZh": "北部非洲",
+    "flagEmoji": "🇩🇿",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "024": {
+    "isoNumeric": "024",
+    "isoAlpha2": "AO",
+    "nameZh": "安哥拉",
+    "nameEn": "Angola",
+    "continent": "africa",
+    "regionZh": "中部非洲",
+    "flagEmoji": "🇦🇴",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "204": {
+    "isoNumeric": "204",
+    "isoAlpha2": "BJ",
+    "nameZh": "貝南",
+    "nameEn": "Benin",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇧🇯",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "072": {
+    "isoNumeric": "072",
+    "isoAlpha2": "BW",
+    "nameZh": "波札那",
+    "nameEn": "Botswana",
+    "continent": "africa",
+    "regionZh": "南部非洲",
+    "flagEmoji": "🇧🇼",
+    "coverage": "full",
+    "coverageNoteZh": "主要幹線公路與城鎮有官方街景，靠左行駛且常見白色貨車",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "854": {
+    "isoNumeric": "854",
+    "isoAlpha2": "BF",
+    "nameZh": "布吉納法索",
+    "nameEn": "Burkina Faso",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇧🇫",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "108": {
+    "isoNumeric": "108",
+    "isoAlpha2": "BI",
+    "nameZh": "蒲隆地",
+    "nameEn": "Burundi",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇧🇮",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "132": {
+    "isoNumeric": "132",
+    "isoAlpha2": "CV",
+    "nameZh": "維德角",
+    "nameEn": "Cabo Verde",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇨🇻",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "120": {
+    "isoNumeric": "120",
+    "isoAlpha2": "CM",
+    "nameZh": "喀麥隆",
+    "nameEn": "Cameroon",
+    "continent": "africa",
+    "regionZh": "中部非洲",
+    "flagEmoji": "🇨🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "140": {
+    "isoNumeric": "140",
+    "isoAlpha2": "CF",
+    "nameZh": "中非共和國",
+    "nameEn": "Central African Republic",
+    "continent": "africa",
+    "regionZh": "中部非洲",
+    "flagEmoji": "🇨🇫",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "148": {
+    "isoNumeric": "148",
+    "isoAlpha2": "TD",
+    "nameZh": "查德",
+    "nameEn": "Chad",
+    "continent": "africa",
+    "regionZh": "中部非洲",
+    "flagEmoji": "🇹🇩",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母",
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母、阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "174": {
+    "isoNumeric": "174",
+    "isoAlpha2": "KM",
+    "nameZh": "葛摩",
+    "nameEn": "Comoros",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇰🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "178": {
+    "isoNumeric": "178",
+    "isoAlpha2": "CG",
+    "nameZh": "剛果共和國",
+    "nameEn": "Republic of the Congo",
+    "continent": "africa",
+    "regionZh": "中部非洲",
+    "flagEmoji": "🇨🇬",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "180": {
+    "isoNumeric": "180",
+    "isoAlpha2": "CD",
+    "nameZh": "剛果民主共和國",
+    "nameEn": "DR Congo",
+    "continent": "africa",
+    "regionZh": "中部非洲",
+    "flagEmoji": "🇨🇩",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "384": {
+    "isoNumeric": "384",
+    "isoAlpha2": "CI",
+    "nameZh": "象牙海岸",
+    "nameEn": "Côte d'Ivoire",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇨🇮",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "262": {
+    "isoNumeric": "262",
+    "isoAlpha2": "DJ",
+    "nameZh": "吉布地",
+    "nameEn": "Djibouti",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇩🇯",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母",
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母、阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "818": {
+    "isoNumeric": "818",
+    "isoAlpha2": "EG",
+    "nameZh": "埃及",
+    "nameEn": "Egypt",
+    "continent": "africa",
+    "regionZh": "北部非洲",
+    "flagEmoji": "🇪🇬",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅金字塔與少數古蹟區有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "226": {
+    "isoNumeric": "226",
+    "isoAlpha2": "GQ",
+    "nameZh": "赤道幾內亞",
+    "nameEn": "Equatorial Guinea",
+    "continent": "africa",
+    "regionZh": "中部非洲",
+    "flagEmoji": "🇬🇶",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "232": {
+    "isoNumeric": "232",
+    "isoAlpha2": "ER",
+    "nameZh": "厄利垂亞",
+    "nameEn": "Eritrea",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇪🇷",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "吉茲字母",
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：吉茲字母、阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "748": {
+    "isoNumeric": "748",
+    "isoAlpha2": "SZ",
+    "nameZh": "史瓦帝尼",
+    "nameEn": "Eswatini",
+    "continent": "africa",
+    "regionZh": "南部非洲",
+    "flagEmoji": "🇸🇿",
+    "coverage": "full",
+    "coverageNoteZh": "主要公路與城鎮有官方街景，靠左行駛且地形多山",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "231": {
+    "isoNumeric": "231",
+    "isoAlpha2": "ET",
+    "nameZh": "衣索比亞",
+    "nameEn": "Ethiopia",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇪🇹",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "吉茲字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：吉茲字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "266": {
+    "isoNumeric": "266",
+    "isoAlpha2": "GA",
+    "nameZh": "加彭",
+    "nameEn": "Gabon",
+    "continent": "africa",
+    "regionZh": "中部非洲",
+    "flagEmoji": "🇬🇦",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "270": {
+    "isoNumeric": "270",
+    "isoAlpha2": "GM",
+    "nameZh": "甘比亞",
+    "nameEn": "Gambia",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇬🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "324": {
+    "isoNumeric": "324",
+    "isoAlpha2": "GN",
+    "nameZh": "幾內亞",
+    "nameEn": "Guinea",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇬🇳",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "624": {
+    "isoNumeric": "624",
+    "isoAlpha2": "GW",
+    "nameZh": "幾內亞比索",
+    "nameEn": "Guinea-Bissau",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇬🇼",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "426": {
+    "isoNumeric": "426",
+    "isoAlpha2": "LS",
+    "nameZh": "賴索托",
+    "nameEn": "Lesotho",
+    "continent": "africa",
+    "regionZh": "南部非洲",
+    "flagEmoji": "🇱🇸",
+    "coverage": "full",
+    "coverageNoteZh": "主要公路有官方街景，高山草原地形與靠左行駛",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "430": {
+    "isoNumeric": "430",
+    "isoAlpha2": "LR",
+    "nameZh": "賴比瑞亞",
+    "nameEn": "Liberia",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇱🇷",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "434": {
+    "isoNumeric": "434",
+    "isoAlpha2": "LY",
+    "nameZh": "利比亞",
+    "nameEn": "Libya",
+    "continent": "africa",
+    "regionZh": "北部非洲",
+    "flagEmoji": "🇱🇾",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "450": {
+    "isoNumeric": "450",
+    "isoAlpha2": "MG",
+    "nameZh": "馬達加斯加",
+    "nameEn": "Madagascar",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇲🇬",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅少數國家公園與海岸景點有 Trekker 徒步街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "454": {
+    "isoNumeric": "454",
+    "isoAlpha2": "MW",
+    "nameZh": "馬拉威",
+    "nameEn": "Malawi",
+    "continent": "africa",
+    "regionZh": "南部非洲",
+    "flagEmoji": "🇲🇼",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "466": {
+    "isoNumeric": "466",
+    "isoAlpha2": "ML",
+    "nameZh": "馬利",
+    "nameEn": "Mali",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇲🇱",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅廷巴克圖與少數文化遺產有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "478": {
+    "isoNumeric": "478",
+    "isoAlpha2": "MR",
+    "nameZh": "茅利塔尼亞",
+    "nameEn": "Mauritania",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇲🇷",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "480": {
+    "isoNumeric": "480",
+    "isoAlpha2": "MU",
+    "nameZh": "模里西斯",
+    "nameEn": "Mauritius",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇲🇺",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "504": {
+    "isoNumeric": "504",
+    "isoAlpha2": "MA",
+    "nameZh": "摩洛哥",
+    "nameEn": "Morocco",
+    "continent": "africa",
+    "regionZh": "北部非洲",
+    "flagEmoji": "🇲🇦",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "提非納文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、提非納文、拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "508": {
+    "isoNumeric": "508",
+    "isoAlpha2": "MZ",
+    "nameZh": "莫三比克",
+    "nameEn": "Mozambique",
+    "continent": "africa",
+    "regionZh": "南部非洲",
+    "flagEmoji": "🇲🇿",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "516": {
+    "isoNumeric": "516",
+    "isoAlpha2": "NA",
+    "nameZh": "納米比亞",
+    "nameEn": "Namibia",
+    "continent": "africa",
+    "regionZh": "南部非洲",
+    "flagEmoji": "🇳🇦",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋（非官方 Ari 覆蓋除外）",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "562": {
+    "isoNumeric": "562",
+    "isoAlpha2": "NE",
+    "nameZh": "尼日",
+    "nameEn": "Niger",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇳🇪",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "646": {
+    "isoNumeric": "646",
+    "isoAlpha2": "RW",
+    "nameZh": "盧安達",
+    "nameEn": "Rwanda",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇷🇼",
+    "coverage": "limited",
+    "coverageNoteZh": "吉佳利市區與部分公路有官方低畫質街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "654": {
+    "isoNumeric": "654",
+    "isoAlpha2": "SH",
+    "nameZh": "聖赫勒拿",
+    "nameEn": "Saint Helena",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇸🇭",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "678": {
+    "isoNumeric": "678",
+    "isoAlpha2": "ST",
+    "nameZh": "聖多美普林西比",
+    "nameEn": "São Tomé and Príncipe",
+    "continent": "africa",
+    "regionZh": "中部非洲",
+    "flagEmoji": "🇸🇹",
+    "coverage": "limited",
+    "coverageNoteZh": "近年新增有限官方街景，可見白色街景車與熱帶火山島景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "690": {
+    "isoNumeric": "690",
+    "isoAlpha2": "SC",
+    "nameZh": "塞席爾",
+    "nameEn": "Seychelles",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇸🇨",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "694": {
+    "isoNumeric": "694",
+    "isoAlpha2": "SL",
+    "nameZh": "獅子山",
+    "nameEn": "Sierra Leone",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇸🇱",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "706": {
+    "isoNumeric": "706",
+    "isoAlpha2": "SO",
+    "nameZh": "索馬利亞",
+    "nameEn": "Somalia",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇸🇴",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母",
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母、阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "name:Somaliland": {
+    "isoNumeric": "name:Somaliland",
+    "isoAlpha2": "XS",
+    "nameZh": "索馬利蘭",
+    "nameEn": "Somaliland",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🏳️",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母",
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母、阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "728": {
+    "isoNumeric": "728",
+    "isoAlpha2": "SS",
+    "nameZh": "南蘇丹",
+    "nameEn": "South Sudan",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇸🇸",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "729": {
+    "isoNumeric": "729",
+    "isoAlpha2": "SD",
+    "nameZh": "蘇丹",
+    "nameEn": "Sudan",
+    "continent": "africa",
+    "regionZh": "北部非洲",
+    "flagEmoji": "🇸🇩",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "834": {
+    "isoNumeric": "834",
+    "isoAlpha2": "TZ",
+    "nameZh": "坦尚尼亞",
+    "nameEn": "Tanzania",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇹🇿",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅吉力馬札羅山與國家公園有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "768": {
+    "isoNumeric": "768",
+    "isoAlpha2": "TG",
+    "nameZh": "多哥",
+    "nameEn": "Togo",
+    "continent": "africa",
+    "regionZh": "西部非洲",
+    "flagEmoji": "🇹🇬",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "800": {
+    "isoNumeric": "800",
+    "isoAlpha2": "UG",
+    "nameZh": "烏干達",
+    "nameEn": "Uganda",
+    "continent": "africa",
+    "regionZh": "東部非洲",
+    "flagEmoji": "🇺🇬",
+    "coverage": "limited",
+    "coverageNoteZh": "坎帕拉與周邊城鎮有官方街景，靠左行駛且為白色車頭",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "732": {
+    "isoNumeric": "732",
+    "isoAlpha2": "EH",
+    "nameZh": "西撒哈拉",
+    "nameEn": "Western Sahara",
+    "continent": "africa",
+    "regionZh": "北部非洲",
+    "flagEmoji": "🇪🇭",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "894": {
+    "isoNumeric": "894",
+    "isoAlpha2": "ZM",
+    "nameZh": "尚比亞",
+    "nameEn": "Zambia",
+    "continent": "africa",
+    "regionZh": "南部非洲",
+    "flagEmoji": "🇿🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "716": {
+    "isoNumeric": "716",
+    "isoAlpha2": "ZW",
+    "nameZh": "辛巴威",
+    "nameEn": "Zimbabwe",
+    "continent": "africa",
+    "regionZh": "南部非洲",
+    "flagEmoji": "🇿🇼",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "004": {
+    "isoNumeric": "004",
+    "isoAlpha2": "AF",
+    "nameZh": "阿富汗",
+    "nameEn": "Afghanistan",
+    "continent": "asia",
+    "regionZh": "南亞 / 中亞",
+    "flagEmoji": "🇦🇫",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "051": {
+    "isoNumeric": "051",
+    "isoAlpha2": "AM",
+    "nameZh": "亞美尼亞",
+    "nameEn": "Armenia",
+    "continent": "asia",
+    "regionZh": "西亞 / 高加索",
+    "flagEmoji": "🇦🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "亞美尼亞字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：亞美尼亞字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "031": {
+    "isoNumeric": "031",
+    "isoAlpha2": "AZ",
+    "nameZh": "亞塞拜然",
+    "nameEn": "Azerbaijan",
+    "continent": "asia",
+    "regionZh": "西亞 / 高加索",
+    "flagEmoji": "🇦🇿",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "048": {
+    "isoNumeric": "048",
+    "isoAlpha2": "BH",
+    "nameZh": "巴林",
+    "nameEn": "Bahrain",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇧🇭",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "064": {
+    "isoNumeric": "064",
+    "isoAlpha2": "BT",
+    "nameZh": "不丹",
+    "nameEn": "Bhutan",
+    "continent": "asia",
+    "regionZh": "南亞",
+    "flagEmoji": "🇧🇹",
+    "coverage": "full",
+    "coverageNoteZh": "主要山區公路與城鎮覆蓋，靠左行駛且有藏傳佛教建築",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "宗卡文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：宗卡文、拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "086": {
+    "isoNumeric": "086",
+    "isoAlpha2": "IO",
+    "nameZh": "英屬印度洋領地",
+    "nameEn": "British Indian Ocean Territory",
+    "continent": "asia",
+    "regionZh": "南亞",
+    "flagEmoji": "🇮🇴",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅少數珊瑚島嶼有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "096": {
+    "isoNumeric": "096",
+    "isoAlpha2": "BN",
+    "nameZh": "汶萊",
+    "nameEn": "Brunei",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇧🇳",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母",
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母、阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "156": {
+    "isoNumeric": "156",
+    "isoAlpha2": "CN",
+    "nameZh": "中國",
+    "nameEn": "China",
+    "continent": "asia",
+    "regionZh": "東亞",
+    "flagEmoji": "🇨🇳",
+    "coverage": "trekker",
+    "coverageNoteZh": "無官方 Google 道路街景，僅極少數博物館與景點有 Trekker",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "簡體中文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：簡體中文",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "196": {
+    "isoNumeric": "196",
+    "isoAlpha2": "CY",
+    "nameZh": "賽普勒斯",
+    "nameEn": "Cyprus",
+    "continent": "asia",
+    "regionZh": "西亞 / 地中海",
+    "flagEmoji": "🇨🇾",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "希臘字母",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：希臘字母、拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "name:N. Cyprus": {
+    "isoNumeric": "name:N. Cyprus",
+    "isoAlpha2": "XC",
+    "nameZh": "北賽普勒斯",
+    "nameEn": "Northern Cyprus",
+    "continent": "asia",
+    "regionZh": "西亞 / 地中海",
+    "flagEmoji": "🏳️",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "268": {
+    "isoNumeric": "268",
+    "isoAlpha2": "GE",
+    "nameZh": "喬治亞",
+    "nameEn": "Georgia",
+    "continent": "asia",
+    "regionZh": "西亞 / 高加索",
+    "flagEmoji": "🇬🇪",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "喬治亞字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：喬治亞字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "344": {
+    "isoNumeric": "344",
+    "isoAlpha2": "HK",
+    "nameZh": "香港",
+    "nameEn": "Hong Kong",
+    "continent": "asia",
+    "regionZh": "東亞",
+    "flagEmoji": "🇭🇰",
+    "coverage": "full",
+    "coverageNoteZh": "全境市區與郊區廣泛覆蓋，靠左行駛與繁體中文/英文路牌",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "繁體中文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：繁體中文、拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "name:Indian Ocean Ter.": {
+    "isoNumeric": "name:Indian Ocean Ter.",
+    "isoAlpha2": "IO",
+    "nameZh": "印度洋領地",
+    "nameEn": "Indian Ocean Territories",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇦🇺",
+    "coverage": "trekker",
+    "coverageNoteZh": "聖誕島與科科斯群島有部分 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "364": {
+    "isoNumeric": "364",
+    "isoAlpha2": "IR",
+    "nameZh": "伊朗",
+    "nameEn": "Iran",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇮🇷",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "波斯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：波斯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "368": {
+    "isoNumeric": "368",
+    "isoAlpha2": "IQ",
+    "nameZh": "伊拉克",
+    "nameEn": "Iraq",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇮🇶",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅巴格達國家博物館等極少數室內 Trekker",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "414": {
+    "isoNumeric": "414",
+    "isoAlpha2": "KW",
+    "nameZh": "科威特",
+    "nameEn": "Kuwait",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇰🇼",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "418": {
+    "isoNumeric": "418",
+    "isoAlpha2": "LA",
+    "nameZh": "寮國",
+    "nameEn": "Laos",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇱🇦",
+    "coverage": "limited",
+    "coverageNoteZh": "永珍、龍坡邦等主要城市有有限官方街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "寮文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：寮文",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "422": {
+    "isoNumeric": "422",
+    "isoAlpha2": "LB",
+    "nameZh": "黎巴嫩",
+    "nameEn": "Lebanon",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇱🇧",
+    "coverage": "limited",
+    "coverageNoteZh": "近年新增有限官方街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "446": {
+    "isoNumeric": "446",
+    "isoAlpha2": "MO",
+    "nameZh": "澳門",
+    "nameEn": "Macao",
+    "continent": "asia",
+    "regionZh": "東亞",
+    "flagEmoji": "🇲🇴",
+    "coverage": "full",
+    "coverageNoteZh": "全境高度覆蓋，靠左行駛與繁體中文/葡萄牙文雙語路牌",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "繁體中文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：繁體中文、拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "462": {
+    "isoNumeric": "462",
+    "isoAlpha2": "MV",
+    "nameZh": "馬爾地夫",
+    "nameEn": "Maldives",
+    "continent": "asia",
+    "regionZh": "南亞",
+    "flagEmoji": "🇲🇻",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅少數度假島嶼有 Trekker 水下與海灘街景",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母",
+      "塔納文"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母、塔納文",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "104": {
+    "isoNumeric": "104",
+    "isoAlpha2": "MM",
+    "nameZh": "緬甸",
+    "nameEn": "Myanmar",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇲🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "緬甸文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：緬甸文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "524": {
+    "isoNumeric": "524",
+    "isoAlpha2": "NP",
+    "nameZh": "尼泊爾",
+    "nameEn": "Nepal",
+    "continent": "asia",
+    "regionZh": "南亞",
+    "flagEmoji": "🇳🇵",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅珠穆朗瑪峰基地營與加德滿都古蹟有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "天城文"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：天城文",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "408": {
+    "isoNumeric": "408",
+    "isoAlpha2": "KP",
+    "nameZh": "北韓",
+    "nameEn": "North Korea",
+    "continent": "asia",
+    "regionZh": "東亞",
+    "flagEmoji": "🇰🇵",
+    "coverage": "none",
+    "coverageNoteZh": "無任何官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "韓文諺文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：韓文諺文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "512": {
+    "isoNumeric": "512",
+    "isoAlpha2": "OM",
+    "nameZh": "阿曼",
+    "nameEn": "Oman",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇴🇲",
+    "coverage": "full",
+    "coverageNoteZh": "2024 年新增官方 Gen 4 街景，常見白色皮卡與沙漠山脈",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "586": {
+    "isoNumeric": "586",
+    "isoAlpha2": "PK",
+    "nameZh": "巴基斯坦",
+    "nameEn": "Pakistan",
+    "continent": "asia",
+    "regionZh": "南亞",
+    "flagEmoji": "🇵🇰",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅拉合爾古堡等少數文化遺產有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "烏爾都文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：烏爾都文、拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "275": {
+    "isoNumeric": "275",
+    "isoAlpha2": "PS",
+    "nameZh": "巴勒斯坦",
+    "nameEn": "Palestine",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇵🇸",
+    "coverage": "limited",
+    "coverageNoteZh": "約旦河西岸部分道路與城市有覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "634": {
+    "isoNumeric": "634",
+    "isoAlpha2": "QA",
+    "nameZh": "卡達",
+    "nameEn": "Qatar",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇶🇦",
+    "coverage": "limited",
+    "coverageNoteZh": "杜哈與 2022 世界盃球場周邊有官方街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文、拉丁字母",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "682": {
+    "isoNumeric": "682",
+    "isoAlpha2": "SA",
+    "nameZh": "沙烏地阿拉伯",
+    "nameEn": "Saudi Arabia",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇸🇦",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "name:Siachen Glacier": {
+    "isoNumeric": "name:Siachen Glacier",
+    "isoAlpha2": "XZ",
+    "nameZh": "錫亞琴冰川",
+    "nameEn": "Siachen Glacier",
+    "continent": "asia",
+    "regionZh": "南亞",
+    "flagEmoji": "🏔️",
+    "coverage": "none",
+    "coverageNoteZh": "高海拔爭議冰川地區，無街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "702": {
+    "isoNumeric": "702",
+    "isoAlpha2": "SG",
+    "nameZh": "新加坡",
+    "nameEn": "Singapore",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇸🇬",
+    "coverage": "full",
+    "coverageNoteZh": "全島覆蓋極高，靠左行駛、英文路牌與雙黃/單黃線",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母",
+      "中文",
+      "淡米爾文"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母、中文、淡米爾文",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "760": {
+    "isoNumeric": "760",
+    "isoAlpha2": "SY",
+    "nameZh": "敘利亞",
+    "nameEn": "Syria",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇸🇾",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "762": {
+    "isoNumeric": "762",
+    "isoAlpha2": "TJ",
+    "nameZh": "塔吉克",
+    "nameEn": "Tajikistan",
+    "continent": "asia",
+    "regionZh": "中亞",
+    "flagEmoji": "🇹🇯",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：西里爾字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "626": {
+    "isoNumeric": "626",
+    "isoAlpha2": "TL",
+    "nameZh": "東帝汶",
+    "nameEn": "Timor-Leste",
+    "continent": "asia",
+    "regionZh": "東南亞",
+    "flagEmoji": "🇹🇱",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "795": {
+    "isoNumeric": "795",
+    "isoAlpha2": "TM",
+    "nameZh": "土庫曼",
+    "nameEn": "Turkmenistan",
+    "continent": "asia",
+    "regionZh": "中亞",
+    "flagEmoji": "🇹🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "860": {
+    "isoNumeric": "860",
+    "isoAlpha2": "UZ",
+    "nameZh": "烏茲別克",
+    "nameEn": "Uzbekistan",
+    "continent": "asia",
+    "regionZh": "中亞",
+    "flagEmoji": "🇺🇿",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母",
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母、西里爾字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "887": {
+    "isoNumeric": "887",
+    "isoAlpha2": "YE",
+    "nameZh": "葉門",
+    "nameEn": "Yemen",
+    "continent": "asia",
+    "regionZh": "西亞",
+    "flagEmoji": "🇾🇪",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "阿拉伯文"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：阿拉伯文",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "248": {
+    "isoNumeric": "248",
+    "isoAlpha2": "AX",
+    "nameZh": "奧蘭群島",
+    "nameEn": "Åland Islands",
+    "continent": "europe",
+    "regionZh": "北歐",
+    "flagEmoji": "🇦🇽",
+    "coverage": "full",
+    "coverageNoteZh": "芬蘭屬自治島嶼，全境使用瑞典語路牌與紅色花崗岩柏油路",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "008": {
+    "isoNumeric": "008",
+    "isoAlpha2": "AL",
+    "nameZh": "阿爾巴尼亞",
+    "nameEn": "Albania",
+    "continent": "europe",
+    "regionZh": "南歐 / 巴爾幹",
+    "flagEmoji": "🇦🇱",
+    "coverage": "full",
+    "coverageNoteZh": "雙藍條車牌、阿爾巴尼亞語 (ë, ç) 與常見天空裂縫",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "020": {
+    "isoNumeric": "020",
+    "isoAlpha2": "AD",
+    "nameZh": "安道爾",
+    "nameEn": "Andorra",
+    "continent": "europe",
+    "regionZh": "西歐",
+    "flagEmoji": "🇦🇩",
+    "coverage": "full",
+    "coverageNoteZh": "庇里牛斯山谷小國，使用加泰隆尼亞語與無藍條白底黃框車牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "112": {
+    "isoNumeric": "112",
+    "isoAlpha2": "BY",
+    "nameZh": "白俄羅斯",
+    "nameEn": "Belarus",
+    "continent": "europe",
+    "regionZh": "東歐",
+    "flagEmoji": "🇧🇾",
+    "coverage": "limited",
+    "coverageNoteZh": "僅明斯克市中心極少數路段有官方覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：西里爾字母",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "070": {
+    "isoNumeric": "070",
+    "isoAlpha2": "BA",
+    "nameZh": "波士尼亞與赫塞哥維納",
+    "nameEn": "Bosnia and Herzegovina",
+    "continent": "europe",
+    "regionZh": "南歐 / 巴爾幹",
+    "flagEmoji": "🇧🇦",
+    "coverage": "limited",
+    "coverageNoteZh": "2024 年新增官方街景，常見巴爾幹山區與無藍條短車牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母",
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母、西里爾字母",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "191": {
+    "isoNumeric": "191",
+    "isoAlpha2": "HR",
+    "nameZh": "克羅埃西亞",
+    "nameEn": "Croatia",
+    "continent": "europe",
+    "regionZh": "南歐 / 巴爾幹",
+    "flagEmoji": "🇭🇷",
+    "coverage": "full",
+    "coverageNoteZh": "亞得里亞海沿岸與內陸廣泛覆蓋，歐盟藍條車牌與石灰岩地形",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "208": {
+    "isoNumeric": "208",
+    "isoAlpha2": "DK",
+    "nameZh": "丹麥",
+    "nameEn": "Denmark",
+    "continent": "europe",
+    "regionZh": "北歐",
+    "flagEmoji": "🇩🇰",
+    "coverage": "full",
+    "coverageNoteZh": "全境極平坦覆蓋，使用 ø/æ/å、白色長虛線邊線與藍底白字低矮路名牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "233": {
+    "isoNumeric": "233",
+    "isoAlpha2": "EE",
+    "nameZh": "愛沙尼亞",
+    "nameEn": "Estonia",
+    "continent": "europe",
+    "regionZh": "北歐 / 波羅的海",
+    "flagEmoji": "🇪🇪",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋，使用愛沙尼亞語 (õ, ä, ö, ü) 與白色長實線邊線",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "234": {
+    "isoNumeric": "234",
+    "isoAlpha2": "FO",
+    "nameZh": "法羅群島",
+    "nameEn": "Faroe Islands",
+    "continent": "europe",
+    "regionZh": "北歐",
+    "flagEmoji": "🇫🇴",
+    "coverage": "full",
+    "coverageNoteZh": "北大西洋火山島群，翠綠無樹草坡與羊群",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "831": {
+    "isoNumeric": "831",
+    "isoAlpha2": "GG",
+    "nameZh": "根西島",
+    "nameEn": "Guernsey",
+    "continent": "europe",
+    "regionZh": "西歐",
+    "flagEmoji": "🇬🇬",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "348": {
+    "isoNumeric": "348",
+    "isoAlpha2": "HU",
+    "nameZh": "匈牙利",
+    "nameEn": "Hungary",
+    "continent": "europe",
+    "regionZh": "中歐",
+    "flagEmoji": "🇭🇺",
+    "coverage": "full",
+    "coverageNoteZh": "Holey Pole 孔洞桿、ő/ű 字母與白底綠字/藍字路牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "833": {
+    "isoNumeric": "833",
+    "isoAlpha2": "IM",
+    "nameZh": "曼島",
+    "nameEn": "Isle of Man",
+    "continent": "europe",
+    "regionZh": "西歐",
+    "flagEmoji": "🇮🇲",
+    "coverage": "full",
+    "coverageNoteZh": "靠左行駛，前後車牌帶有紅色識別條與三曲腿標誌",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "832": {
+    "isoNumeric": "832",
+    "isoAlpha2": "JE",
+    "nameZh": "澤西島",
+    "nameEn": "Jersey",
+    "continent": "europe",
+    "regionZh": "西歐",
+    "flagEmoji": "🇯🇪",
+    "coverage": "full",
+    "coverageNoteZh": "靠左行駛，英式路牌與窄巷石牆",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "name:Kosovo": {
+    "isoNumeric": "name:Kosovo",
+    "isoAlpha2": "XK",
+    "nameZh": "科索沃",
+    "nameEn": "Kosovo",
+    "continent": "europe",
+    "regionZh": "南歐 / 巴爾幹",
+    "flagEmoji": "🇽🇰",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母",
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母、西里爾字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "428": {
+    "isoNumeric": "428",
+    "isoAlpha2": "LV",
+    "nameZh": "拉脫維亞",
+    "nameEn": "Latvia",
+    "continent": "europe",
+    "regionZh": "北歐 / 波羅的海",
+    "flagEmoji": "🇱🇻",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋，拉脫維亞語 (ā, ē, ī, ū, š, ž) 與紅白護柱",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "438": {
+    "isoNumeric": "438",
+    "isoAlpha2": "LI",
+    "nameZh": "列支敦斯登",
+    "nameEn": "Liechtenstein",
+    "continent": "europe",
+    "regionZh": "中歐",
+    "flagEmoji": "🇱🇮",
+    "coverage": "limited",
+    "coverageNoteZh": "阿爾卑斯袖珍公國，全黑底白字車牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "440": {
+    "isoNumeric": "440",
+    "isoAlpha2": "LT",
+    "nameZh": "立陶宛",
+    "nameEn": "Lithuania",
+    "continent": "europe",
+    "regionZh": "北歐 / 波羅的海",
+    "flagEmoji": "🇱🇹",
+    "coverage": "full",
+    "coverageNoteZh": "全境覆蓋，立陶宛語 (ą, ę, į, ų, ū, ė) 與白底紅黑反光護柱",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "442": {
+    "isoNumeric": "442",
+    "isoAlpha2": "LU",
+    "nameZh": "盧森堡",
+    "nameEn": "Luxembourg",
+    "continent": "europe",
+    "regionZh": "西歐",
+    "flagEmoji": "🇱🇺",
+    "coverage": "full",
+    "coverageNoteZh": "全黃底車牌、法語/德語/盧森堡語混用與紅黃雙色路牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "807": {
+    "isoNumeric": "807",
+    "isoAlpha2": "MK",
+    "nameZh": "北馬其頓",
+    "nameEn": "North Macedonia",
+    "continent": "europe",
+    "regionZh": "南歐 / 巴爾幹",
+    "flagEmoji": "🇲🇰",
+    "coverage": "full",
+    "coverageNoteZh": "西里爾字母與拉丁字母並用，乾燥山區與紅色條紋小車牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：西里爾字母、拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "470": {
+    "isoNumeric": "470",
+    "isoAlpha2": "MT",
+    "nameZh": "馬爾他",
+    "nameEn": "Malta",
+    "continent": "europe",
+    "regionZh": "南歐 / 地中海",
+    "flagEmoji": "🇲🇹",
+    "coverage": "full",
+    "coverageNoteZh": "靠左行駛、英語與馬爾他語雙語、米黃色石灰岩建築",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "498": {
+    "isoNumeric": "498",
+    "isoAlpha2": "MD",
+    "nameZh": "摩爾多瓦",
+    "nameEn": "Moldova",
+    "continent": "europe",
+    "regionZh": "東歐",
+    "flagEmoji": "🇲🇩",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "492": {
+    "isoNumeric": "492",
+    "isoAlpha2": "MC",
+    "nameZh": "摩納哥",
+    "nameEn": "Monaco",
+    "continent": "europe",
+    "regionZh": "西歐",
+    "flagEmoji": "🇲🇨",
+    "coverage": "full",
+    "coverageNoteZh": "地中海山坡奢華建築、藍白短車牌與法語路牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "499": {
+    "isoNumeric": "499",
+    "isoAlpha2": "ME",
+    "nameZh": "蒙特內哥羅",
+    "nameEn": "Montenegro",
+    "continent": "europe",
+    "regionZh": "南歐 / 巴爾幹",
+    "flagEmoji": "🇲🇪",
+    "coverage": "full",
+    "coverageNoteZh": "喀斯特石灰岩峽谷、紅旗天線/車身與常見天空裂縫",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母",
+      "西里爾字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母、西里爾字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "674": {
+    "isoNumeric": "674",
+    "isoAlpha2": "SM",
+    "nameZh": "聖馬利諾",
+    "nameEn": "San Marino",
+    "continent": "europe",
+    "regionZh": "南歐",
+    "flagEmoji": "🇸🇲",
+    "coverage": "full",
+    "coverageNoteZh": "義大利境內山城國，白底藍字車牌與義式路標",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "688": {
+    "isoNumeric": "688",
+    "isoAlpha2": "RS",
+    "nameZh": "塞爾維亞",
+    "nameEn": "Serbia",
+    "continent": "europe",
+    "regionZh": "南歐 / 巴爾幹",
+    "flagEmoji": "🇷🇸",
+    "coverage": "full",
+    "coverageNoteZh": "西里爾與拉丁字母混用，無歐盟十二星的窄藍條車牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "西里爾字母",
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：西里爾字母、拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "703": {
+    "isoNumeric": "703",
+    "isoAlpha2": "SK",
+    "nameZh": "斯洛伐克",
+    "nameEn": "Slovakia",
+    "continent": "europe",
+    "regionZh": "中歐",
+    "flagEmoji": "🇸🇰",
+    "coverage": "full",
+    "coverageNoteZh": "雙橘條護柱（同捷克）與斯洛伐克語 (ä, ô, ĺ, ŕ)",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "705": {
+    "isoNumeric": "705",
+    "isoAlpha2": "SI",
+    "nameZh": "斯洛維尼亞",
+    "nameEn": "Slovenia",
+    "continent": "europe",
+    "regionZh": "中歐 / 南歐",
+    "flagEmoji": "🇸🇮",
+    "coverage": "full",
+    "coverageNoteZh": "綠色小字或紅點邊框車牌、阿爾卑斯木屋與黃底/藍底路牌",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "336": {
+    "isoNumeric": "336",
+    "isoAlpha2": "VA",
+    "nameZh": "梵蒂岡",
+    "nameEn": "Vatican City",
+    "continent": "europe",
+    "regionZh": "南歐",
+    "flagEmoji": "🇻🇦",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅聖伯多祿廣場與博物館有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "660": {
+    "isoNumeric": "660",
+    "isoAlpha2": "AI",
+    "nameZh": "安圭拉",
+    "nameEn": "Anguilla",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇦🇮",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "028": {
+    "isoNumeric": "028",
+    "isoAlpha2": "AG",
+    "nameZh": "安地卡及巴布達",
+    "nameEn": "Antigua and Barbuda",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇦🇬",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "533": {
+    "isoNumeric": "533",
+    "isoAlpha2": "AW",
+    "nameZh": "阿魯巴",
+    "nameEn": "Aruba",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇦🇼",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "044": {
+    "isoNumeric": "044",
+    "isoAlpha2": "BS",
+    "nameZh": "巴哈馬",
+    "nameEn": "Bahamas",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇧🇸",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "052": {
+    "isoNumeric": "052",
+    "isoAlpha2": "BB",
+    "nameZh": "巴貝多",
+    "nameEn": "Barbados",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇧🇧",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "084": {
+    "isoNumeric": "084",
+    "isoAlpha2": "BZ",
+    "nameZh": "貝里斯",
+    "nameEn": "Belize",
+    "continent": "north_america",
+    "regionZh": "中美洲",
+    "flagEmoji": "🇧🇿",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "060": {
+    "isoNumeric": "060",
+    "isoAlpha2": "BM",
+    "nameZh": "百慕達",
+    "nameEn": "Bermuda",
+    "continent": "north_america",
+    "regionZh": "北美洲",
+    "flagEmoji": "🇧🇲",
+    "coverage": "full",
+    "coverageNoteZh": "靠左行駛、粉紅或白色石牆與窄小英式道路",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "092": {
+    "isoNumeric": "092",
+    "isoAlpha2": "VG",
+    "nameZh": "英屬維京群島",
+    "nameEn": "British Virgin Islands",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇻🇬",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "136": {
+    "isoNumeric": "136",
+    "isoAlpha2": "KY",
+    "nameZh": "開曼群島",
+    "nameEn": "Cayman Islands",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇰🇾",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "188": {
+    "isoNumeric": "188",
+    "isoAlpha2": "CR",
+    "nameZh": "哥斯大黎加",
+    "nameEn": "Costa Rica",
+    "continent": "north_america",
+    "regionZh": "中美洲",
+    "flagEmoji": "🇨🇷",
+    "coverage": "limited",
+    "coverageNoteZh": "近年新增有限官方街景與 Trekker",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "僅有部分城市或特定公路的有限官方 Google 街景覆蓋。"
+    ],
+    "clues": []
+  },
+  "192": {
+    "isoNumeric": "192",
+    "isoAlpha2": "CU",
+    "nameZh": "古巴",
+    "nameEn": "Cuba",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇨🇺",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "531": {
+    "isoNumeric": "531",
+    "isoAlpha2": "CW",
+    "nameZh": "古拉索",
+    "nameEn": "Curaçao",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇨🇼",
+    "coverage": "full",
+    "coverageNoteZh": "荷屬加勒比島嶼，黑色車頂架街景車與彩色荷式建築",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "212": {
+    "isoNumeric": "212",
+    "isoAlpha2": "DM",
+    "nameZh": "多米尼克",
+    "nameEn": "Dominica",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇩🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "214": {
+    "isoNumeric": "214",
+    "isoAlpha2": "DO",
+    "nameZh": "多明尼加",
+    "nameEn": "Dominican Republic",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇩🇴",
+    "coverage": "full",
+    "coverageNoteZh": "聖多明哥與聖地牙哥有官方街景，可見黑色/白色車頂架",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "222": {
+    "isoNumeric": "222",
+    "isoAlpha2": "SV",
+    "nameZh": "薩爾瓦多",
+    "nameEn": "El Salvador",
+    "continent": "north_america",
+    "regionZh": "中美洲",
+    "flagEmoji": "🇸🇻",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "304": {
+    "isoNumeric": "304",
+    "isoAlpha2": "GL",
+    "nameZh": "格陵蘭",
+    "nameEn": "Greenland",
+    "continent": "north_america",
+    "regionZh": "北美洲 / 北極",
+    "flagEmoji": "🇬🇱",
+    "coverage": "full",
+    "coverageNoteZh": "彩色木屋、冰山峽灣與雪地車/船隻街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "308": {
+    "isoNumeric": "308",
+    "isoAlpha2": "GD",
+    "nameZh": "格瑞那達",
+    "nameEn": "Grenada",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇬🇩",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "332": {
+    "isoNumeric": "332",
+    "isoAlpha2": "HT",
+    "nameZh": "海地",
+    "nameEn": "Haiti",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇭🇹",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "340": {
+    "isoNumeric": "340",
+    "isoAlpha2": "HN",
+    "nameZh": "宏都拉斯",
+    "nameEn": "Honduras",
+    "continent": "north_america",
+    "regionZh": "中美洲",
+    "flagEmoji": "🇭🇳",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "388": {
+    "isoNumeric": "388",
+    "isoAlpha2": "JM",
+    "nameZh": "牙買加",
+    "nameEn": "Jamaica",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇯🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "500": {
+    "isoNumeric": "500",
+    "isoAlpha2": "MS",
+    "nameZh": "蒙哲臘",
+    "nameEn": "Montserrat",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇲🇸",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "558": {
+    "isoNumeric": "558",
+    "isoAlpha2": "NI",
+    "nameZh": "尼加拉瓜",
+    "nameEn": "Nicaragua",
+    "continent": "north_america",
+    "regionZh": "中美洲",
+    "flagEmoji": "🇳🇮",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "591": {
+    "isoNumeric": "591",
+    "isoAlpha2": "PA",
+    "nameZh": "巴拿馬",
+    "nameEn": "Panama",
+    "continent": "north_america",
+    "regionZh": "中美洲",
+    "flagEmoji": "🇵🇦",
+    "coverage": "full",
+    "coverageNoteZh": "巴拿馬城與運河幹線覆蓋，可見白色皮卡或車頂天線",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "630": {
+    "isoNumeric": "630",
+    "isoAlpha2": "PR",
+    "nameZh": "波多黎各",
+    "nameEn": "Puerto Rico",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇵🇷",
+    "coverage": "full",
+    "coverageNoteZh": "西班牙文路牌搭配美式黃色菱形標誌與無前車牌車輛",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "652": {
+    "isoNumeric": "652",
+    "isoAlpha2": "BL",
+    "nameZh": "聖巴瑟米",
+    "nameEn": "Saint Barthélemy",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇧🇱",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "659": {
+    "isoNumeric": "659",
+    "isoAlpha2": "KN",
+    "nameZh": "聖克里斯多福及尼維斯",
+    "nameEn": "Saint Kitts and Nevis",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇰🇳",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "662": {
+    "isoNumeric": "662",
+    "isoAlpha2": "LC",
+    "nameZh": "聖露西亞",
+    "nameEn": "Saint Lucia",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇱🇨",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "663": {
+    "isoNumeric": "663",
+    "isoAlpha2": "MF",
+    "nameZh": "法屬聖馬丁",
+    "nameEn": "Saint Martin",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇲🇫",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "666": {
+    "isoNumeric": "666",
+    "isoAlpha2": "PM",
+    "nameZh": "聖皮埃與密克隆",
+    "nameEn": "Saint Pierre and Miquelon",
+    "continent": "north_america",
+    "regionZh": "北美洲",
+    "flagEmoji": "🇵🇲",
+    "coverage": "full",
+    "coverageNoteZh": "法屬北美島嶼，法語路牌搭配北美木造彩色房屋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "670": {
+    "isoNumeric": "670",
+    "isoAlpha2": "VC",
+    "nameZh": "聖文森及格瑞那丁",
+    "nameEn": "Saint Vincent and the Grenadines",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇻🇨",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "534": {
+    "isoNumeric": "534",
+    "isoAlpha2": "SX",
+    "nameZh": "荷屬聖馬丁",
+    "nameEn": "Sint Maarten",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇸🇽",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "780": {
+    "isoNumeric": "780",
+    "isoAlpha2": "TT",
+    "nameZh": "千里達及托巴哥",
+    "nameEn": "Trinidad and Tobago",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇹🇹",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "796": {
+    "isoNumeric": "796",
+    "isoAlpha2": "TC",
+    "nameZh": "土克斯及開科斯群島",
+    "nameEn": "Turks and Caicos Islands",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇹🇨",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "850": {
+    "isoNumeric": "850",
+    "isoAlpha2": "VI",
+    "nameZh": "美屬維京群島",
+    "nameEn": "U.S. Virgin Islands",
+    "continent": "north_america",
+    "regionZh": "加勒比海",
+    "flagEmoji": "🇻🇮",
+    "coverage": "full",
+    "coverageNoteZh": "全美唯一「靠左行駛」領地，搭配白色皮卡車斗與美式路標",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "068": {
+    "isoNumeric": "068",
+    "isoAlpha2": "BO",
+    "nameZh": "玻利維亞",
+    "nameEn": "Bolivia",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇧🇴",
+    "coverage": "full",
+    "coverageNoteZh": "安地斯高原與拉巴斯紅磚斜坡，無前車牌規定或常見白車",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "238": {
+    "isoNumeric": "238",
+    "isoAlpha2": "FK",
+    "nameZh": "福克蘭群島",
+    "nameEn": "Falkland Islands",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇫🇰",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "328": {
+    "isoNumeric": "328",
+    "isoAlpha2": "GY",
+    "nameZh": "蓋亞那",
+    "nameEn": "Guyana",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇬🇾",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋（南美少數靠左行駛英語國）",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "600": {
+    "isoNumeric": "600",
+    "isoAlpha2": "PY",
+    "nameZh": "巴拉圭",
+    "nameEn": "Paraguay",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇵🇾",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "239": {
+    "isoNumeric": "239",
+    "isoAlpha2": "GS",
+    "nameZh": "南喬治亞與南桑威奇群島",
+    "nameEn": "South Georgia and the South Sandwich Islands",
+    "continent": "south_america",
+    "regionZh": "南美洲 / 南大西洋",
+    "flagEmoji": "🇬🇸",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅企鵝棲息地有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "740": {
+    "isoNumeric": "740",
+    "isoAlpha2": "SR",
+    "nameZh": "蘇利南",
+    "nameEn": "Suriname",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇸🇷",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋（南美少數靠左行駛荷語國）",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "862": {
+    "isoNumeric": "862",
+    "isoAlpha2": "VE",
+    "nameZh": "委內瑞拉",
+    "nameEn": "Venezuela",
+    "continent": "south_america",
+    "regionZh": "南美洲",
+    "flagEmoji": "🇻🇪",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "016": {
+    "isoNumeric": "016",
+    "isoAlpha2": "AS",
+    "nameZh": "美屬薩摩亞",
+    "nameEn": "American Samoa",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇦🇸",
+    "coverage": "full",
+    "coverageNoteZh": "全島覆蓋，靠右行駛、白色皮卡車與熱帶火山海灘",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "184": {
+    "isoNumeric": "184",
+    "isoAlpha2": "CK",
+    "nameZh": "庫克群島",
+    "nameEn": "Cook Islands",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇨🇰",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "242": {
+    "isoNumeric": "242",
+    "isoAlpha2": "FJ",
+    "nameZh": "斐濟",
+    "nameEn": "Fiji",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇫🇯",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "258": {
+    "isoNumeric": "258",
+    "isoAlpha2": "PF",
+    "nameZh": "法屬玻里尼西亞",
+    "nameEn": "French Polynesia",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇵🇫",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "316": {
+    "isoNumeric": "316",
+    "isoAlpha2": "GU",
+    "nameZh": "關島",
+    "nameEn": "Guam",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇬🇺",
+    "coverage": "full",
+    "coverageNoteZh": "全島覆蓋，美式路標、靠右行駛與銀色車頂架天線",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "296": {
+    "isoNumeric": "296",
+    "isoAlpha2": "KI",
+    "nameZh": "吉里巴斯",
+    "nameEn": "Kiribati",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇰🇮",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "584": {
+    "isoNumeric": "584",
+    "isoAlpha2": "MH",
+    "nameZh": "馬紹爾群島",
+    "nameEn": "Marshall Islands",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇲🇭",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "583": {
+    "isoNumeric": "583",
+    "isoAlpha2": "FM",
+    "nameZh": "密克羅尼西亞",
+    "nameEn": "Micronesia",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇫🇲",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "520": {
+    "isoNumeric": "520",
+    "isoAlpha2": "NR",
+    "nameZh": "諾魯",
+    "nameEn": "Nauru",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇳🇷",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "540": {
+    "isoNumeric": "540",
+    "isoAlpha2": "NC",
+    "nameZh": "新喀里多尼亞",
+    "nameEn": "New Caledonia",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇳🇨",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "570": {
+    "isoNumeric": "570",
+    "isoAlpha2": "NU",
+    "nameZh": "紐埃",
+    "nameEn": "Niue",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇳🇺",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "574": {
+    "isoNumeric": "574",
+    "isoAlpha2": "NF",
+    "nameZh": "諾福克島",
+    "nameEn": "Norfolk Island",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇳🇫",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "580": {
+    "isoNumeric": "580",
+    "isoAlpha2": "MP",
+    "nameZh": "北馬里亞納群島",
+    "nameEn": "Northern Mariana Islands",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇲🇵",
+    "coverage": "full",
+    "coverageNoteZh": "塞班與天寧島覆蓋，美式路標與熱帶海島風情",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "擁有官方 Google 街景覆蓋，在 GeoGuessr 世界地圖中可能會出現。"
+    ],
+    "clues": []
+  },
+  "585": {
+    "isoNumeric": "585",
+    "isoAlpha2": "PW",
+    "nameZh": "帛琉",
+    "nameEn": "Palau",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇵🇼",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "598": {
+    "isoNumeric": "598",
+    "isoAlpha2": "PG",
+    "nameZh": "巴布亞紐幾內亞",
+    "nameEn": "Papua New Guinea",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇵🇬",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "612": {
+    "isoNumeric": "612",
+    "isoAlpha2": "PN",
+    "nameZh": "皮特凱恩群島",
+    "nameEn": "Pitcairn Islands",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇵🇳",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅少數島上小徑有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "882": {
+    "isoNumeric": "882",
+    "isoAlpha2": "WS",
+    "nameZh": "薩摩亞",
+    "nameEn": "Samoa",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇼🇸",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "090": {
+    "isoNumeric": "090",
+    "isoAlpha2": "SB",
+    "nameZh": "索羅門群島",
+    "nameEn": "Solomon Islands",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇸🇧",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "776": {
+    "isoNumeric": "776",
+    "isoAlpha2": "TO",
+    "nameZh": "東加",
+    "nameEn": "Tonga",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇹🇴",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "548": {
+    "isoNumeric": "548",
+    "isoAlpha2": "VU",
+    "nameZh": "萬那杜",
+    "nameEn": "Vanuatu",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇻🇺",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅火山與少數海岸景點有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "876": {
+    "isoNumeric": "876",
+    "isoAlpha2": "WF",
+    "nameZh": "瓦利斯和富圖納",
+    "nameEn": "Wallis and Futuna",
+    "continent": "oceania",
+    "regionZh": "大洋洲",
+    "flagEmoji": "🇼🇫",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "010": {
+    "isoNumeric": "010",
+    "isoAlpha2": "AQ",
+    "nameZh": "南極洲",
+    "nameEn": "Antarctica",
+    "continent": "oceania",
+    "regionZh": "南極洲",
+    "flagEmoji": "🇦🇶",
+    "coverage": "trekker",
+    "coverageNoteZh": "僅麥克默多站、南極點與企鵝棲息地有 Trekker 街景",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "無一般道路街景車覆蓋，僅少數景點或步道有 Trekker 徒步街景。"
+    ],
+    "clues": []
+  },
+  "260": {
+    "isoNumeric": "260",
+    "isoAlpha2": "TF",
+    "nameZh": "法屬南部和南極領地",
+    "nameEn": "French Southern Territories",
+    "continent": "oceania",
+    "regionZh": "南極洲 / 南印度洋",
+    "flagEmoji": "🇹🇫",
+    "coverage": "none",
+    "coverageNoteZh": "目前無官方 Google 街景覆蓋",
+    "tier": "none",
+    "drivingSide": "right",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠右行駛 (RHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  },
+  "334": {
+    "isoNumeric": "334",
+    "isoAlpha2": "HM",
+    "nameZh": "赫德島和麥克唐納群島",
+    "nameEn": "Heard Island and McDonald Islands",
+    "continent": "oceania",
+    "regionZh": "南極洲 / 南印度洋",
+    "flagEmoji": "🇭🇲",
+    "coverage": "none",
+    "coverageNoteZh": "無人居住火山島，無街景覆蓋",
+    "tier": "none",
+    "drivingSide": "left",
+    "scripts": [
+      "拉丁字母"
+    ],
+    "quickSummary": [
+      "靠左行駛 (LHT) · 主要使用文字：拉丁字母",
+      "目前無官方 Google 街景覆蓋，在標準官方街景題庫中幾乎不會出現。"
+    ],
+    "clues": []
+  }
+}

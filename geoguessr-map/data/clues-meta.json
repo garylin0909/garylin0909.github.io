@@ -1,0 +1,83 @@
+[
+  {
+    "id": "poles",
+    "nameZh": "電線桿",
+    "nameEn": "Utility Poles",
+    "icon": "⚡",
+    "color": "#f59e0b",
+    "descriptionZh": "觀察電線桿材質（木頭/水泥/鋼鐵）、孔洞排列（Holey Pole）、警示條紋、變壓器位置與頂部橫擔形狀。",
+    "order": 1
+  },
+  {
+    "id": "signs",
+    "nameZh": "路標與號誌",
+    "nameEn": "Road Signs & Chevrons",
+    "icon": "🚸",
+    "color": "#ef4444",
+    "descriptionZh": "辨識警告標誌形狀與底色（黃色菱形 vs 紅框三角）、優先路權菱形、行人標誌條紋數量與彎道反光牌 (Chevron)。",
+    "order": 2
+  },
+  {
+    "id": "bollards",
+    "nameZh": "護柱與反光柱",
+    "nameEn": "Bollards",
+    "icon": "📍",
+    "color": "#ec4899",
+    "descriptionZh": "路邊防撞反光柱是歐洲與大洋洲的秒殺神器，注意頂部斜切角度、黑頂設計與反光片顏色形狀。",
+    "order": 3
+  },
+  {
+    "id": "markings",
+    "nameZh": "道路標線",
+    "nameEn": "Road Markings",
+    "icon": "🛣️",
+    "color": "#38bdf8",
+    "descriptionZh": "比較中線與邊線顏色（白/黃）、北歐短虛線邊線、南美雙實線差異以及日本白色菱形等路面特殊記號。",
+    "order": 4
+  },
+  {
+    "id": "plates",
+    "nameZh": "車牌特徵",
+    "nameEn": "License Plates",
+    "icon": "🚗",
+    "color": "#8b5cf6",
+    "descriptionZh": "雖經模糊處理，仍可辨識歐盟左藍條、義/阿雙藍條、英/荷/哥黃牌、比利時紅字與南美 Mercosur 頂藍條。",
+    "order": 5
+  },
+  {
+    "id": "car_meta",
+    "nameZh": "街景車特徵",
+    "nameEn": "Google Car Meta",
+    "icon": "📷",
+    "color": "#10b981",
+    "descriptionZh": "透過車頂架、迦納黑膠帶、肯亞涉水呼吸管、蒙古帆布綁帶、跟隨警車與天線世代快速鎖定國家。",
+    "order": 6
+  },
+  {
+    "id": "driving",
+    "nameZh": "行駛方向",
+    "nameEn": "Driving Side",
+    "icon": "↔️",
+    "color": "#14b8a6",
+    "descriptionZh": "區分靠左行駛 (LHT) 與靠右行駛 (RHT)，全球約三分之一國家靠左，是最快排除大洲與鄰國的線索。",
+    "order": 7
+  },
+  {
+    "id": "language",
+    "nameZh": "文字與語言",
+    "nameEn": "Script & Language",
+    "icon": "🔤",
+    "color": "#6366f1",
+    "descriptionZh": "辨別西里爾字母變體、北歐 ø/å/ä、中歐變音符號 č/ř/ł、東亞漢字假名諺文與東南亞特殊文字。",
+    "order": 8
+  },
+  {
+    "id": "environment",
+    "nameZh": "建築與地貌",
+    "nameEn": "Architecture & Landscape",
+    "icon": "🏔️",
+    "color": "#84cc16",
+    "descriptionZh": "結合紅土顏色、屋頂材質、紅磚或木屋風格、植被（尤加利樹/油棕/白樺林）與地形氣候做綜合判斷。",
+    "order": 9
+  }
+]
