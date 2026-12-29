@@ -9,14 +9,14 @@
   --text-dim: #71809a;
   --accent: #72d9c0;
   --accent-strong: #43c5a6;
-  --tier-s: #1e6b5e;
-  --tier-s-hover: #278576;
-  --tier-a: #1f4d73;
-  --tier-a-hover: #296394;
-  --tier-b: #2b3c5e;
-  --tier-b-hover: #384e7a;
-  --tier-none: #151f33;
-  --tier-none-hover: #1e2d48;
+  --tier-s: #189b7c;
+  --tier-s-hover: #22b895;
+  --tier-a: #256eb8;
+  --tier-a-hover: #3182d6;
+  --tier-b: #5b4d96;
+  --tier-b-hover: #6f60b0;
+  --tier-none: #1a2438;
+  --tier-none-hover: #253350;
   --learned: #3ad29f;
   --gold: #f5c451;
   font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", sans-serif;
@@ -281,22 +281,22 @@ input {
 
 .country-path.tier-S {
   fill: var(--tier-s);
-  stroke: #3aa390;
+  stroke: #5eead4;
 }
 
 .country-path.tier-A {
   fill: var(--tier-a);
-  stroke: #3a75a3;
+  stroke: #7cc0ff;
 }
 
 .country-path.tier-B {
   fill: var(--tier-b);
-  stroke: #496391;
+  stroke: #a594f9;
 }
 
 .country-path.tier-none {
   fill: var(--tier-none);
-  stroke: #263552;
+  stroke: #2d3f5e;
 }
 
 .country-path.tier-S:hover {
@@ -324,21 +324,26 @@ input {
 
 .country-path.is-learned {
   stroke: var(--learned);
-  stroke-width: calc(1.25px / var(--map-scale, 1));
+  stroke-width: calc(1.35px / var(--map-scale, 1));
 }
 
 .country-path.is-highlighted {
-  stroke: var(--gold);
-  stroke-width: calc(1.5px / var(--map-scale, 1));
+  fill: #d99b26;
+  stroke: #fde68a;
+  stroke-width: calc(1.6px / var(--map-scale, 1));
+}
+
+.country-path.is-highlighted:hover {
+  fill: #ebad38;
 }
 
 .country-path.is-dimmed {
-  opacity: 0.2;
+  opacity: 0.14;
 }
 
 .country-path.is-selected {
-  fill: #2a8a78;
-  stroke: var(--accent);
+  fill: #2dd4bf;
+  stroke: #ffffff;
   stroke-width: calc(1.9px / var(--map-scale, 1));
   opacity: 1;
 }
@@ -375,7 +380,7 @@ input {
 }
 
 .country-callout.tier-B .callout-dot {
-  fill: #8aa3d1;
+  fill: #a594f9;
 }
 
 .country-callout.tier-none .callout-dot {
@@ -394,11 +399,13 @@ input {
 }
 
 .country-callout.is-highlighted .callout-dot {
-  fill: var(--gold);
+  fill: #fbbf24;
+  stroke: #ffffff;
+  stroke-width: 1.1px;
 }
 
 .country-callout.is-dimmed {
-  opacity: 0.2;
+  opacity: 0.14;
 }
 
 .country-callout.is-selected .callout-dot {
@@ -485,27 +492,32 @@ input {
 
 .swatch-s {
   background: var(--tier-s);
-  border-color: #3aa390;
+  border-color: #5eead4;
 }
 
 .swatch-a {
   background: var(--tier-a);
-  border-color: #3a75a3;
+  border-color: #7cc0ff;
 }
 
 .swatch-b {
   background: var(--tier-b);
-  border-color: #496391;
+  border-color: #a594f9;
 }
 
 .swatch-none {
   background: var(--tier-none);
-  border-color: #263552;
+  border-color: #2d3f5e;
 }
 
 .swatch-learned {
   background: transparent;
   border: 2px solid var(--learned);
+}
+
+.swatch-highlight {
+  background: #d99b26;
+  border-color: #fde68a;
 }
 
 /* Desktop Hover Tooltip */
