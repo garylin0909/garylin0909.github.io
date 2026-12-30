@@ -145,14 +145,44 @@ async function startMainThread(reason) {
   }
 }
 
+function createStreamWriter(onText) {
+  const decoder = new TextDecoder("utf-8", { fatal: false });
+  return {
+    isatty: true,
+    write(buffer) {
+      const text = decoder.decode(buffer, { stream: true });
+      if (text) onText(text);
+      return buffer.length;
+    },
+    flush() {
+      const text = decoder.decode();
+      if (text) onText(text);
+    },
+  };
+}
+
+function flushMainStreams(stdoutWriter, stderrWriter) {
+  try {
+    mainPyodide.runPython("import sys\nfor s in (sys.stdout, sys.stderr):\n    if s and hasattr(s, 'flush'): s.flush()");
+  } catch { /* Ignore flush errors if streams were closed or replaced. */ }
+  stdoutWriter.flush();
+  stderrWriter.flush();
+}
+
 async function runInMainThread(id, code, stdin) {
   const inputLines = stdin ? stdin.replace(/\r\n?/g, "\n").split("\n") : [];
-  mainPyodide.setStdout({ batched: (line) => appendOutput(`${line}\n`) });
-  mainPyodide.setStderr({ batched: (line) => appendOutput(`${line}\n`) });
+  const stdoutWriter = createStreamWriter(appendOutput);
+  const stderrWriter = createStreamWriter(appendOutput);
+  mainPyodide.setStdout(stdoutWriter);
+  mainPyodide.setStderr(stderrWriter);
   mainPyodide.setStdin({ stdin: () => inputLines.length ? `${inputLines.shift()}\n` : null, autoEOF: false });
   try {
     await mainPyodide.loadPackagesFromImports(code);
-    await mainPyodide.runPythonAsync(code);
+    try {
+      await mainPyodide.runPythonAsync(code);
+    } finally {
+      flushMainStreams(stdoutWriter, stderrWriter);
+    }
   } catch (error) {
     appendOutput(`錯誤：${error}\n`);
   } finally {

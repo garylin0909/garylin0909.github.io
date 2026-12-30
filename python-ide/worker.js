@@ -15,21 +15,51 @@ async function initialize() {
   }
 }
 
+function createStreamWriter(onText) {
+  const decoder = new TextDecoder("utf-8", { fatal: false });
+  return {
+    isatty: true,
+    write(buffer) {
+      const text = decoder.decode(buffer, { stream: true });
+      if (text) onText(text);
+      return buffer.length;
+    },
+    flush() {
+      const text = decoder.decode();
+      if (text) onText(text);
+    },
+  };
+}
+
+function flushStreams(stdoutWriter, stderrWriter) {
+  try {
+    pyodide.runPython("import sys\nfor s in (sys.stdout, sys.stderr):\n    if s and hasattr(s, 'flush'): s.flush()");
+  } catch { /* Ignore flush errors if streams were closed or replaced. */ }
+  stdoutWriter.flush();
+  stderrWriter.flush();
+}
+
 self.onmessage = async ({ data }) => {
   if (data.type !== "run" || !pyodide || activeRunId !== null) return;
   activeRunId = data.runId;
   const sendOutput = (text) => postMessage({ type: "output", runId: data.runId, text });
   const inputLines = data.stdin ? data.stdin.replace(/\r\n?/g, "\n").split("\n") : [];
+  const stdoutWriter = createStreamWriter(sendOutput);
+  const stderrWriter = createStreamWriter(sendOutput);
 
-  pyodide.setStdout({ batched: (line) => sendOutput(`${line}\n`) });
-  pyodide.setStderr({ batched: (line) => sendOutput(`${line}\n`) });
+  pyodide.setStdout(stdoutWriter);
+  pyodide.setStderr(stderrWriter);
   pyodide.setStdin({ stdin: () => inputLines.length ? `${inputLines.shift()}\n` : null, autoEOF: false });
 
   try {
     postMessage({ type: "loading", message: "檢查所需套件…" });
     await pyodide.loadPackagesFromImports(data.code);
     postMessage({ type: "loading", message: "執行中…" });
-    await pyodide.runPythonAsync(data.code);
+    try {
+      await pyodide.runPythonAsync(data.code);
+    } finally {
+      flushStreams(stdoutWriter, stderrWriter);
+    }
     postMessage({ type: "done", runId: data.runId });
   } catch (error) {
     postMessage({ type: "error", runId: data.runId, message: String(error) });
